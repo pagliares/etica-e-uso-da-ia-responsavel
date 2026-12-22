@@ -67,3 +67,12 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - Vale para todo `slides.qmd`, sem marcação, por `recursos/slides-alinhamento.lua`.
 - Onde o justificado abriria vãos grandes, o modelo hifeniza as palavras em português. Se nem assim resolver, aquele parágrafo fica à esquerda.
 - Trechos em inglês fora do itálico devem ser marcados com `[texto]{lang=en}`, para não serem hifenizados como português.
+
+## 2026-12-22 · Slides das aulas 3 e 4
+
+**Em avaliação.** Mesmo formato das aulas 1 e 2.
+
+- **Aula 3:** IA como capacidade de agir sem inteligência; o banco de Bostrom e Yudkowsky, com uma tabela fictícia para a turma auditar; o caso real é a investigação do *The Markup* sobre crédito imobiliário nos Estados Unidos (2021).
+- **Aula 4:** os cinco princípios, aplicados ao algoritmo de saúde estudado por Obermeyer e outros (2019). O discurso ético vazio usa o conselho de ética do Google (2019), do qual Floridi fez parte, e a mudança dos princípios de IA da empresa (2025).
+- As ideias de Floridi vêm de artigos dele com o mesmo conteúdo, citados nos slides. Falta comparar com os capítulos 1, 2, 4 e 5 do livro.
+- O caso do exercício 1 é apresentado na aula 4 como está no enunciado, que continua como rascunho. Se o enunciado mudar, mudar também os slides.

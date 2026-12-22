@@ -1,0 +1,407 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 03 · Por que a IA levanta questões éticas?"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Por que a IA levanta questões éticas? {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 03
+:::
+
+## Roteiro da aula
+
+- O que é IA? Agir sem ser inteligente
+- De onde vêm as questões éticas
+- O caso do banco que nega financiamentos
+- Aconteceu de verdade: crédito imobiliário nos Estados Unidos
+- O que exigir de uma IA que decide sobre pessoas
+
+## Para começar
+
+**Do estudo em casa (5 min).** Você escreveu um exemplo de algo legal, mas não ético. Três voluntários contam o seu em uma frase. A turma diz que lente usaria: **consequências**, **deveres** ou **virtudes**.
+
+**A pergunta que ficou da aula 2:**
+
+> Se um algoritmo não tem consciência nem vergonha, por que a IA levanta questões éticas?
+
+# O que é IA? {background-color="#08292a"}
+
+## Isto é IA?
+
+**Responda com a mão levantada: sim, não ou depende.**
+
+:::: {.columns}
+::: {.column width="50%"}
+1. O filtro de *spam* do e-mail
+2. Uma calculadora
+3. O aplicativo que escolhe a rota no trânsito
+:::
+::: {.column width="50%"}
+4. Uma máquina de lavar louça
+5. Um *chatbot* que escreve textos
+6. A lista de vídeos sugeridos para você
+:::
+::::
+
+**Para discutir:** que regra você usou para separar um caso do outro? A máquina precisa **pensar** para entrar na lista?
+
+## Uma definição de 1955
+
+O nome “inteligência artificial” vem de uma proposta de pesquisa de John McCarthy e três colegas. O problema, para eles, era:
+
+> fazer uma máquina se comportar de um modo que seria chamado de inteligente **se** um ser humano se comportasse assim.
+
+- Repare no **“se”**. A frase fala do comportamento, e não do que se passa dentro da máquina.
+- Para o filósofo Luciano Floridi, isso não quer dizer que a máquina **seja** inteligente.
+
+::: {.legenda-figura}
+Tradução minha. Fonte: FLORIDI, L. What the Near Future of Artificial Intelligence Could Be. *Philosophy & Technology*, v. 32, 2019.
+:::
+
+## A lava-louças e o cadarço
+
+Ela limpa os pratos tão bem quanto nós, e ninguém a chama de inteligente.
+
+| Tarefa | Exige muitos passos? | Exige habilidade? | Quem faz melhor? |
+|:--------------------|:----------------:|:----------------:|:------------------|
+| Lavar a louça | Sim | Pouca | A máquina |
+| Amarrar o cadarço | Não | Muita | A pessoa |
+
+- Floridi resume: a **dificuldade** é inimiga das máquinas, e a **complexidade** é amiga delas.
+- A máquina resolve a tarefa **de outro jeito**. O resultado é parecido, mas o caminho não.
+
+::: {.legenda-figura}
+Fonte: FLORIDI, L. What the Near Future of Artificial Intelligence Could Be. *Philosophy & Technology*, v. 32, 2019.
+:::
+
+## Agir sem inteligência
+
+A ideia central de Floridi: a IA separou a **capacidade de agir com sucesso** da **necessidade de ser inteligente**.
+
+Um sistema de IA **age** porque:
+
+- **interage** com o mundo: recebe dados e produz um efeito;
+- tem alguma **autonomia**: muda de estado sem que alguém mande a cada passo;
+- **se adapta**: muda o modo de responder a partir dos dados.
+
+Nada disso exige entender, querer ou se importar.
+
+::: {.legenda-figura}
+Fontes: FLORIDI, L. AI as Agency Without Intelligence. *Philosophy & Technology*, v. 36, 2023; FLORIDI, L.; SANDERS, J. W. On the Morality of Artificial Agents. *Minds and Machines*, v. 14, 2004.
+:::
+
+## O exemplo do *chatbot*
+
+Um modelo de linguagem trabalha com a **forma** do texto: calcula, a partir de muitos textos, que palavras combinam com as anteriores.
+
+- Escreve bem e responde rápido, sobre quase tudo.
+- Também pode **inventar** respostas e referências, com o mesmo tom seguro.
+- Ele não mente como uma pessoa mente, porque não sabe que está errado.
+
+**Pergunta para a turma:** se ele inventa uma referência e você a entrega num trabalho, quem errou?
+
+::: {.legenda-figura}
+Com base em FLORIDI, L. AI as Agency Without Intelligence. *Philosophy & Technology*, v. 36, 2023. Voltamos ao tema na aula 12.
+:::
+
+## Quem se adapta a quem?
+
+Na indústria, o robô funciona bem porque o espaço em volta foi **preparado para ele**. Floridi chama isso de criar um **envelope**.
+
+- Fazemos o mesmo no dia a dia, muitas vezes sem notar.
+- Exemplo: escrever o currículo com as palavras que o programa de seleção procura, e não com as que melhor contam a sua história.
+
+::: {.callout-tip appearance="simple"}
+**Uma primeira questão ética:** estamos adaptando a máquina às pessoas, ou as pessoas à máquina?
+:::
+
+::: {.legenda-figura}
+A ideia de envelope é de FLORIDI, *Philosophy & Technology*, v. 32, 2019. O exemplo do currículo é meu.
+:::
+
+# De onde vêm as questões éticas {background-color="#08292a"}
+
+## Se ela não pensa, qual é o problema?
+
+O problema é justamente este: ela **age sobre pessoas** sem entender o que faz.
+
+| O que a IA tem | A questão que aparece |
+|:------------------------------------|:------------------------------------------|
+| Decide ou influencia decisões | Quem pode dizer “não” a alguém, e com que motivo? |
+| Aprende com o passado | E se o passado foi injusto? |
+| Atua em grande escala | Um erro pequeno atinge quantas pessoas? |
+| Pode ser difícil de entender | Como contestar o que ninguém explica? |
+| Não sente culpa nem vergonha | Quem responde pelo dano? |
+
+## As pessoas em volta do sistema
+
+:::: {.columns}
+::: {.column width="33%"}
+**Quem cria**
+
+Escolhe os dados, o objetivo e o que conta como acerto.
+:::
+::: {.column width="33%"}
+**Quem usa**
+
+Decide onde aplicar o sistema e se confia no resultado.
+:::
+::: {.column width="33%"}
+**Quem é afetado**
+
+Vive com a decisão. Muitas vezes nem sabe que o sistema existe.
+:::
+::::
+
+A IA não faz escolhas morais, mas está **cheia de escolhas** que alguém fez. No algoritmo das notas da aula 1, alguém decidiu que o histórico da escola contaria.
+
+**Como cientista de dados, você vai estar no primeiro grupo.** E é o terceiro que costuma faltar na reunião.
+
+## Atividade: quem fez isso?
+
+Frases como “o sistema negou” escondem as pessoas.
+
+**Em duplas (5 min).** Reescrevam cada frase com uma pessoa ou uma organização como sujeito:
+
+1. “O sistema negou o seu pedido.”
+2. “O algoritmo errou a sua nota.”
+3. “A plataforma derrubou o seu vídeo.”
+
+**Um começo:** “O banco decidiu usar um programa que…”
+
+**Para discutir:** o que muda quando a frase tem um responsável?
+
+::: {.legenda-figura}
+Frases fictícias, escritas para a disciplina.
+:::
+
+# O banco que nega financiamentos {background-color="#08292a"}
+
+## O caso
+
+Bostrom e Yudkowsky imaginam um banco que usa um algoritmo para aprovar **hipotecas**, um crédito para comprar a casa.
+
+- Um candidato recusado diz que o sistema discrimina pessoas negras.
+- O banco nega: o algoritmo **não recebe a raça** de ninguém.
+- Mesmo assim, a aprovação de pessoas negras vem caindo.
+- Num teste com candidatos de **qualificação igual**, o algoritmo aceita os brancos e recusa os negros.
+
+**Antes de seguir:** como isso é possível?
+
+::: {.legenda-figura}
+Situação hipotética de BOSTROM, N.; YUDKOWSKY, E. The Ethics of Artificial Intelligence, 2014.
+:::
+
+## Atividade: você é o auditor
+
+**Em duplas (8 min).** Que informação parece decidir o resultado? Que pares de pedidos mostram isso?
+
+| Pedido | Renda mensal | Renda já comprometida | Bairro | Resultado |
+|:----:|:---------:|:----------------:|:-----:|:-----------|
+| 1 | R$ 4.000 | 10% | A | Aprovado |
+| 2 | R$ 4.000 | 10% | B | Negado |
+| 3 | R$ 6.500 | 20% | A | Aprovado |
+| 4 | R$ 6.500 | 20% | B | Negado |
+| 5 | R$ 3.000 | 35% | A | Negado |
+| 6 | R$ 9.000 | 5% | B | Negado |
+
+::: {.legenda-figura}
+Dados fictícios, criados para a disciplina.
+:::
+
+## O que a tabela sugere
+
+- Os pares **1 e 2** e **3 e 4** só diferem no bairro, e o resultado muda.
+- O pedido **6** tem a maior renda e a menor dívida, e foi negado.
+- Se a maioria das pessoas negras da cidade mora no bairro B, a regra atinge esse grupo **sem citar a raça**.
+
+::: {.callout-note appearance="simple"}
+**Variável substituta** (em inglês, *proxy*): um dado que carrega informação sobre outro. Tirar a coluna “raça” não adianta quando o bairro conta quase a mesma história.
+:::
+
+**Cuidado:** seis pedidos dão uma pista, e não uma prova. Uma auditoria precisa de muitos casos.
+
+## Como o passado entra no modelo
+
+![](ciclo-dados.svg){fig-alt="Decisões antigas, feitas por pessoas, ensinam o modelo; ele aprende o padrão e o repete nas novas decisões, que viram dados do próximo treino." width="92%"}
+
+- Ninguém precisa **querer** discriminar. Basta treinar com decisões que já eram injustas.
+- Quem teve o pedido negado não gera um histórico de bom pagador, e o modelo **não descobre que errou**.
+
+## Dá para descobrir o motivo?
+
+:::: {.columns}
+::: {.column width="52%"}
+![](arvore-credito.svg){fig-alt="Árvore de decisão: se a renda é menor que 4 mil reais, negar; se é maior, pergunta se a pessoa mora no bairro B; se sim, negar; se não, aprovar." width="100%"}
+:::
+::: {.column width="48%"}
+**Numa árvore de decisão**, dá para ler a regra e achar o problema: o bairro.
+
+**Numa rede neural**, a decisão sai de muitos números combinados. Pode ser quase impossível dizer **por que** um pedido foi negado.
+:::
+::::
+
+A escolha da técnica também é uma **escolha ética**: ela define quem vai conseguir conferir a decisão.
+
+::: {.legenda-figura}
+Árvore fictícia. A comparação entre as técnicas é de BOSTROM e YUDKOWSKY, 2014.
+:::
+
+## Aconteceu de verdade?
+
+**Estados Unidos, dados de 2019.** Jornalistas do *The Markup* analisaram mais de 2 milhões de pedidos de crédito para a compra da casa.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+80%
+:::
+a mais de chance de recusa para candidatos **negros**, comparados a brancos com finanças parecidas.
+:::
+::: {.column width="66%"}
+- Para candidatos indígenas, 70% a mais. Para asiáticos, 50%. Para latinos, 40%.
+- A comparação levou em conta **17 fatores**, como renda e dívida.
+- Na prática, programas de computador pesam muito nessas decisões, e as fórmulas dos principais **não são públicas**.
+:::
+::::
+
+::: {.legenda-figura}
+Fonte: *The Markup*, The Secret Bias Hidden in Mortgage-Approval Algorithms, 25/08/2021.
+:::
+
+## O que os dados não dizem
+
+:::: {.columns}
+::: {.column width="50%"}
+**A resposta do setor**
+
+Faltava a **nota de crédito** de cada pessoa. Sozinhos, os números não explicam as diferenças.
+:::
+::: {.column width="50%"}
+**A resposta dos jornalistas**
+
+O governo **retira** a nota dos dados públicos. O órgão regulador, que tem acesso a ela, também achou diferenças.
+:::
+::::
+
+- O estudo mostra uma **diferença**, e não a causa de cada recusa.
+- As decisões dos principais programas não estão nos dados públicos e ficaram **de fora** da análise.
+- Só foi possível fazer a pergunta porque **parte dos dados é pública**.
+
+::: {.legenda-figura}
+Fonte: *The Markup*, 25/08/2021.
+:::
+
+## Atividade: as três lentes no banco
+
+**Em grupos de três ou quatro (12 min).** Voltem ao banco do caso hipotético. O gerente diz: “O algoritmo reduziu os calotes, e não usamos a raça.”
+
+| Lente | Pergunta |
+|:------------------|:---------------------------------------------------------|
+| **Consequências** | Quem ganha com menos calotes? Quem paga a conta? |
+| **Deveres** | O banco aceitaria essa regra se estivesse do outro lado? |
+| **Virtudes** | O que faria um gerente justo ao ver a queda nas aprovações? |
+
+Cada grupo escreve **uma resposta ao gerente**, em até três frases, e lê para a turma.
+
+# O que exigir da IA {background-color="#08292a"}
+
+## Seis exigências
+
+Quando um algoritmo assume uma tarefa social, deve cumprir o que se cobra de uma pessoa nessa função.
+
+| Exigência | A pergunta |
+|:-----------------------------|:--------------------------------------------------|
+| **Responsabilidade** | Quem responde se der errado? |
+| **Transparência** | Dá para entender por que decidiu assim? |
+| **Auditabilidade** | Alguém de fora consegue conferir? |
+| **Incorruptibilidade** | Resiste a quem tenta enganá-lo? |
+| **Previsibilidade** | Casos iguais recebem respostas iguais? |
+| **Não desamparar inocentes** | Quem foi prejudicado tem a quem recorrer? |
+
+::: {.legenda-figura}
+Lista de BOSTROM e YUDKOWSKY, 2014, que os autores dizem ser incompleta. As perguntas são minhas.
+:::
+
+## Resistir a quem tenta enganar
+
+:::: {.columns}
+::: {.column width="36%"}
+::: {.numero-grande}
+84,8%
+:::
+dos quadros filmados de um carro em movimento foram lidos errado.
+:::
+::: {.column width="64%"}
+Em 2018, pesquisadores colaram adesivos pretos e brancos numa placa real de **“Pare”**.
+
+- Uma pessoa ainda via “Pare”.
+- O classificador via um **limite de velocidade**.
+- Era um teste de pesquisa, e não um carro à venda.
+:::
+::::
+
+Um sistema bom no dia a dia pode falhar quando alguém **quer** que ele falhe.
+
+::: {.legenda-figura}
+Fonte: EYKHOLT, K. et al. Robust Physical-World Attacks on Deep Learning Visual Classification. CVPR, 2018.
+:::
+
+## “Foi o sistema”
+
+Bostrom e Yudkowsky fazem um alerta: quem teme levar a culpa por uma decisão difícil pode **preferir culpar a IA**, mesmo quando tem o poder de mudar o resultado.
+
+- O atendente culpa o sistema. O gerente culpa o fornecedor. O fornecedor culpa os dados.
+- No fim, ninguém responde, e a pessoa prejudicada fica sem saída.
+
+::: {.callout-important appearance="simple"}
+**A IA pode agir sem inteligência. Ela não pode responder pelo que fez.** Quem responde são pessoas e organizações.
+:::
+
+## Atividade: o banco passa no teste?
+
+**Em duplas (8 min).** Escolham **duas** das seis exigências que o banco mais descumpre. Para cada uma:
+
+1. Que **fato do caso** mostra a falha?
+2. Que **mudança concreta** o banco deveria fazer?
+
+**Exemplo de resposta:** “Auditabilidade. O banco só afirmou que não usa a raça, e não mostrou nenhum teste. Deveria comparar, todo ano, as aprovações de grupos com qualificação igual, e publicar o resultado.”
+
+## O que fica de hoje
+
+- A IA **age sem ser inteligente**: não entende o que faz.
+- As questões éticas vêm das **pessoas**: de quem cria, de quem usa e de quem é afetado.
+- Tirar um dado sensível **não garante** justiça, porque outros dados podem contar a mesma história.
+- De quem decide sobre pessoas, exigimos transparência, auditoria e alguém que responda.
+
+**Na próxima aula:** cinco princípios para uma IA responsável, e como reconhecer um discurso ético vazio.
+
+## Para casa
+
+No mínimo **1h40**, até 22/08:
+
+- **Ler** o capítulo de Magrani, Silva e Viola sobre ética e responsabilidade da IA, em Frazão e Mulholland (1h).
+- **Listar** cinco sistemas de IA que você usou na semana e quem é afetado por cada um (40 min).
+
+::: {.callout-tip appearance="simple"}
+Traga a lista: a **aula 4** começa por ela. Pense também em quem é afetado **sem usar** o sistema.
+:::
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
