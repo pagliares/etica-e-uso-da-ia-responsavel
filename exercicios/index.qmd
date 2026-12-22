@@ -21,5 +21,5 @@ Preparei um [mapa de progresso](../mapa-de-progresso.pdf){download="etica-ia-map
 :::
 
 ::: {.callout-warning}
-Enunciados em elaboração. Os detalhes podem mudar até a data de lançamento de cada exercício.
+Os enunciados dos exercícios 2 e 3 estão em elaboração. Os detalhes podem mudar até a data de lançamento de cada um.
 :::

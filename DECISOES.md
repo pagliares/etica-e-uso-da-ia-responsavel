@@ -76,3 +76,7 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Aula 4:** os cinco princípios, aplicados ao algoritmo de saúde estudado por Obermeyer e outros (2019). O discurso ético vazio usa o conselho de ética do Google (2019), do qual Floridi fez parte, e a mudança dos princípios de IA da empresa (2025).
 - As ideias de Floridi vêm de artigos dele com o mesmo conteúdo, citados nos slides. Falta comparar com os capítulos 1, 2, 4 e 5 do livro.
 - O caso do exercício 1 é apresentado na aula 4 como está no enunciado, que continua como rascunho. Se o enunciado mudar, mudar também os slides.
+
+## 2026-12-22 · Exercício 1: enunciado aprovado
+
+**Decidido.** O enunciado e os critérios do exercício 1 estão aprovados, no site e nos slides da aula 4. Substitui a observação da entrada "Slides das aulas 3 e 4" de que ele era rascunho. Os exercícios 2 e 3 e o seminário continuam como rascunho.
