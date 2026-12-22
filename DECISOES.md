@@ -120,3 +120,7 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Aula 12:** por que a IA inventa, como verificar, autoria, dados pessoais em *prompts* e declaração de uso. O caso brasileiro são as decisões inexistentes citadas num processo do TST (2026). O exercício 3 é apresentado como está no enunciado, que continua como rascunho.
 - A declaração de uso tem quatro partes, as mesmas do exercício 3: ferramenta, finalidade, o que foi verificado, o que foi mantido e mudado.
 - Se os enunciados do seminário ou do exercício 3 mudarem, mudar também os slides 30 a 32 da aula 11 e 27, 31 e 32 da aula 12.
+
+## 2026-12-22 · Exercício 3 e seminário: enunciados aprovados
+
+**Decidido.** Os enunciados e os critérios do exercício 3 e do seminário estão aprovados, no site e nos slides das aulas 11 e 12. Substitui a observação da entrada "Slides das aulas 11 e 12" de que eram rascunho. Com isso, nenhum enunciado continua como rascunho.

@@ -3,10 +3,6 @@ title: "Seminário"
 subtitle: "Análise ética de um sistema real, em grupo · 3,0 pontos"
 ---
 
-::: {.callout-warning}
-Rascunho do enunciado.
-:::
-
 ## Objetivo
 
 Em grupos de **até 4 integrantes**, escolher um sistema real que use dados ou IA para decidir sobre pessoas, de preferência no Brasil, e apresentar à turma uma análise ética dele.
