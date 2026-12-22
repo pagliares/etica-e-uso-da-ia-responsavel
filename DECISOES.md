@@ -98,3 +98,7 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Aula 8:** o que é um modelo; opacidade, escala e dano, com o caso da professora Sarah Wysocki e a crítica a O'Neil; três motivos para a caixa ser preta; explicação contrafactual, com um modelo de pontos fictício. O caso brasileiro é a nota de crédito (STJ, 2014).
 - A revisão de decisões automatizadas (LGPD, art. 20) fica para a aula 9.
 - Os casos foram conferidos em fontes públicas, citadas nos slides. Falta comparar com os livros: ver as pendências em `MAPA_FONTES.md`.
+
+## 2026-12-22 · Exercício 2: enunciado aprovado
+
+**Decidido.** O enunciado e os critérios do exercício 2 estão aprovados, no site e nos slides da aula 7. Substitui a observação da entrada "Slides das aulas 7 e 8" de que ele era rascunho. O exercício 3 e o seminário continuam como rascunho.
