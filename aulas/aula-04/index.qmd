@@ -11,7 +11,7 @@ Beneficência, não maleficência, autonomia, justiça e explicabilidade; o risc
 
 ## Materiais
 
-Vou publicar os slides aqui antes da aula.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-04-slides.pdf"}
 
 ## Entregas
 

@@ -1,0 +1,408 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 04 · Princípios para uma IA responsável"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Princípios para uma IA responsável {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 04
+:::
+
+## Roteiro da aula
+
+- De onde vêm os princípios
+- Cinco princípios: beneficência, não maleficência, autonomia, justiça e explicabilidade
+- Um caso real: o algoritmo que escolhia pacientes
+- Quando os princípios entram em conflito
+- O risco do discurso ético vazio
+- Lançamento do exercício 1
+
+## Para começar
+
+**Pegue a lista que você fez em casa:** cinco sistemas de IA da semana e quem é afetado por cada um.
+
+**Em duplas (8 min):**
+
+1. Escolham **um** sistema da lista de vocês.
+2. Alguém é afetado **sem usar** o sistema e sem saber dele?
+3. Completem: “Este sistema seria mais responsável se…”
+
+Guardem a frase. No fim da aula, vamos ver que **princípio** está por trás dela.
+
+# De onde vêm os princípios {background-color="#08292a"}
+
+## Muitos documentos, poucas ideias
+
+Nos últimos anos, governos, empresas e universidades publicaram listas de princípios para a IA.
+
+:::: {.columns}
+::: {.column width="30%"}
+::: {.numero-grande}
+47 → 5
+:::
+princípios
+:::
+::: {.column width="70%"}
+- Floridi e Cowls compararam **seis documentos**, com **47 princípios** no total, e os reuniram em **cinco**.
+- Em 2021, os 193 Estados-membros da **Unesco** adotaram uma recomendação sobre a ética da IA.
+:::
+::::
+
+::: {.legenda-figura}
+Fontes: FLORIDI, L.; COWLS, J. A Unified Framework of Five Principles for AI in Society. *Harvard Data Science Review*, 2019; UNESCO, *Metodologia de avaliação de prontidão*, 2023.
+:::
+
+## Uma herança da medicina
+
+Quatro dos cinco princípios vêm da **bioética**, a ética da medicina e da pesquisa com pessoas. Eles foram organizados por Tom Beauchamp e James Childress.
+
+- Médico e paciente também têm uma relação **desigual**: um sabe muito mais do que o outro e decide coisas graves.
+- Com a IA acontece algo parecido, entre quem cria o sistema e quem é afetado por ele.
+- Faltava um princípio para um agente que **decide sem que se entenda como**. É o quinto: a explicabilidade.
+
+::: {.legenda-figura}
+A origem dos princípios está em FLORIDI e COWLS, 2019. A comparação com a relação entre médico e paciente é minha.
+:::
+
+## Os cinco princípios
+
+![](cinco-principios.svg){fig-alt="Beneficência, não maleficência, autonomia e justiça, apoiadas na explicabilidade: entender como funciona e saber quem responde." width="96%"}
+
+A explicabilidade **sustenta** os outros quatro: sem ela, não dá para cobrar nenhum deles.
+
+::: {.legenda-figura}
+Com base em FLORIDI e COWLS, 2019. Desenho feito para a disciplina.
+:::
+
+# Princípio por princípio {background-color="#08292a"}
+
+## 1. Beneficência
+
+**A pergunta:** que bem este sistema faz, e para quem?
+
+- Promover o bem-estar, preservar a dignidade das pessoas e cuidar do planeta.
+- **Exemplo:** um aplicativo que descreve em voz alta o que a câmera do celular vê, para quem não enxerga.
+- **Cuidado:** “é bom para a empresa” não basta. Às vezes, a pergunta certa é se o sistema **precisa existir**.
+
+::: {.legenda-figura}
+Definição com base em FLORIDI e COWLS, 2019. Os exemplos deste e dos próximos quatro slides são meus, salvo indicação.
+:::
+
+## 2. Não maleficência
+
+**A pergunta:** que mal este sistema pode causar, mesmo sem querer?
+
+- Evitar danos: proteger a **privacidade** e a **segurança**, e conhecer os limites do que o sistema consegue fazer.
+- **Exemplo:** antes de lançar um *chatbot* de saúde, testar o que ele responde a alguém em perigo.
+- **Cuidado:** não é o mesmo que beneficência. Um sistema pode fazer bem a muitos e, ainda assim, ferir alguns.
+
+## 3. Autonomia
+
+**A pergunta:** as pessoas continuam podendo decidir?
+
+- Escolhemos **o que delegar** à máquina, e podemos **voltar atrás**.
+- **Exemplo:** o piloto pode desligar o piloto automático.
+- **Cuidado:** um botão de “recusar” escondido não é escolha. Uma sugestão que ninguém tem tempo de conferir também acaba virando decisão.
+
+::: {.legenda-figura}
+O exemplo do piloto é de FLORIDI e COWLS, 2019.
+:::
+
+## 4. Justiça
+
+**A pergunta:** quem fica com os benefícios e quem fica com os danos?
+
+- Evitar a discriminação injusta, corrigir erros do passado e **repartir os benefícios**.
+- **Exemplo:** testar se o reconhecimento de voz entende igualmente bem os sotaques de todo o país.
+- **Cuidado:** “tratar todos igual” pode manter uma desigualdade antiga. Lembre o banco da aula 3: a regra era a mesma para todos.
+
+## 5. Explicabilidade
+
+Ela junta duas perguntas:
+
+:::: {.columns}
+::: {.column width="50%"}
+**Como funciona?**
+
+É a **inteligibilidade**: a explicação precisa servir a quem a recebe. O especialista e a pessoa afetada precisam de explicações diferentes.
+:::
+::: {.column width="50%"}
+**Quem responde por isso?**
+
+É a **responsabilização**: uma pessoa ou organização que presta contas e corrige o erro.
+:::
+::::
+
+- **Exemplo:** “O pedido foi negado porque a parcela passa de 30% da sua renda. Para pedir revisão, fale com…”
+- **Cuidado:** entregar o código-fonte não é explicar.
+
+## Os cinco, lado a lado
+
+| Princípio | A pergunta | Sinal de alerta |
+|:----------------------|:------------------------------------|:------------------------------------|
+| **Beneficência** | Que bem faz, e para quem? | Só a empresa ganha |
+| **Não maleficência** | Que mal pode causar? | Ninguém testou o que dá errado |
+| **Autonomia** | As pessoas podem decidir? | Não dá para recusar nem voltar atrás |
+| **Justiça** | Quem ganha e quem perde? | O erro cai sempre no mesmo grupo |
+| **Explicabilidade** | Como funciona? Quem responde? | “Foi o sistema” |
+
+Princípios e lentes se completam: os princípios dizem **o que olhar**, e as lentes da aula 2 ajudam a **justificar** o que pesa mais.
+
+# Um caso: quem recebe mais cuidado? {background-color="#08292a"}
+
+## O algoritmo que escolhia pacientes
+
+Nos Estados Unidos, um programa de computador ajudava a escolher que pacientes receberiam **cuidado extra**.
+
+- O objetivo era bom: dar mais atenção a quem mais precisa.
+- O programa dava uma **nota de risco** a cada paciente. **Não usava a raça.**
+- Um estudo de 2019 comparou pacientes com a **mesma nota**: os negros estavam bem **mais doentes** que os brancos.
+
+**Pergunta para a turma:** a aula 3 dá uma pista. O que pode ter acontecido?
+
+::: {.legenda-figura}
+Fontes: OBERMEYER, Z. et al. Dissecting racial bias in an algorithm used to manage the health of populations. *Science*, v. 366, 2019; NBC News, 2019.
+:::
+
+## O que o programa media
+
+O programa previa o **custo** do paciente, como se custo fosse o mesmo que **doença**.
+
+:::: {.columns}
+::: {.column width="42%"}
+::: {.numero-grande}
+17,7% → 46,5%
+:::
+seria a mudança na parcela de pacientes **negros** com direito ao cuidado extra, se a distorção fosse corrigida.
+:::
+::: {.column width="58%"}
+- O acesso à saúde é desigual, e se gasta **menos** com pacientes negros que têm as mesmas doenças.
+- Gastar menos virou “estar mais saudável”.
+- O programa acertava o que media: o custo. O erro estava na **escolha do que medir**.
+:::
+::::
+
+::: {.legenda-figura}
+Fonte: OBERMEYER et al., *Science*, 2019.
+:::
+
+## Atividade: um grupo, um princípio
+
+**Em cinco grupos (12 min).** Cada grupo recebe **um** princípio e responde com **fatos do caso**:
+
+| Princípio | Para começar |
+|:----------------------|:----------------------------------------------------------|
+| **Beneficência** | O programa fazia algum bem? A quem? |
+| **Não maleficência** | Que dano houve? Alguém poderia ter percebido antes? |
+| **Autonomia** | O que pacientes e médicos podiam saber ou decidir? |
+| **Justiça** | Quem perdeu a vaga, e por quê? |
+| **Explicabilidade** | Que explicação daria para dar ao paciente? Quem responde? |
+
+No fim, cada grupo diz se o princípio foi **respeitado**, **violado** ou se **falta informação**.
+
+## O que cada princípio pode mostrar
+
+::: {style="font-size: 0.92em;"}
+- **Beneficência:** o objetivo era bom, e parte dos pacientes foi ajudada.
+- **Não maleficência:** gente doente ficou sem o cuidado extra. Ninguém quis esse dano, mas ele era possível de medir.
+- **Autonomia:** faltam informações. Os pacientes sabiam da nota? Os médicos podiam discordar dela?
+- **Justiça:** com a mesma doença, um grupo precisava estar **pior** para receber a mesma nota.
+- **Explicabilidade:** só quando pesquisadores olharam **o que o programa previa** foi possível entender a falha.
+:::
+
+::: {.legenda-figura}
+Leituras possíveis, minhas, para comparar com as dos grupos. Não são um gabarito.
+:::
+
+## Dava para consertar?
+
+**Dava.** Os pesquisadores trocaram o que o programa previa: em vez de só o custo, uma medida que também considera a **saúde**.
+
+:::: {.columns}
+::: {.column width="30%"}
+::: {.numero-grande}
+84%
+:::
+de redução na distorção, no teste.
+:::
+::: {.column width="70%"}
+- O problema não era “a tecnologia”. Era uma **escolha de projeto**, feita por pessoas, que podia ser outra.
+- Só apareceu porque alguém de fora teve **acesso aos dados** e fez a pergunta.
+:::
+::::
+
+**Para pensar:** quantos sistemas parecidos nunca foram examinados?
+
+::: {.legenda-figura}
+Fonte: EurekAlert!, divulgação do estudo de OBERMEYER et al., 24/10/2019.
+:::
+
+# Quando os princípios entram em conflito {background-color="#08292a"}
+
+## Não dá para ter tudo?
+
+**Em duplas (8 min).** Que princípios estão em conflito em cada situação? Qual deveria pesar mais?
+
+1. Um sensor avisa a família quando um idoso sai de casa sozinho. Ele não quer ser monitorado.
+2. O modelo mais preciso para achar um tumor não consegue explicar o resultado. O que explica erra um pouco mais.
+3. Para proteger crianças, um aplicativo passa a exigir a foto do rosto de todos os usuários.
+
+::: {.legenda-figura}
+Situações fictícias, criadas para a disciplina.
+:::
+
+## Como decidir no conflito
+
+Os princípios **não vêm em ordem de importância**, e nenhuma fórmula resolve por você. O roteiro da aula 2 ajuda:
+
+1. **Fatos:** o que se sabe e o que falta saber?
+2. **Afetados:** quem perde se este princípio ceder?
+3. **Alternativas:** existe uma opção que respeite os dois?
+4. **Decisão:** que princípio pesa mais **neste caso**, e por quê?
+5. **Argumento contrário:** o que diria quem discorda?
+
+**Exemplo:** o idoso pode usar um botão que **ele** aciona, em vez de um sensor que o vigia.
+
+# O discurso ético vazio {background-color="#08292a"}
+
+## Cinco jeitos de parecer ético
+
+| O risco | O que acontece |
+|:--------------------------------|:-----------------------------------------------------|
+| **Escolher sob medida** (*shopping*) | Adotar os princípios que já combinam com o que se faz |
+| **Maquiar** (*bluewashing*) | Anunciar mais ética do que se pratica |
+| **Fazer *lobby*** (*lobbying*) | Usar a autorregulação para adiar ou enfraquecer a lei |
+| **Exportar o problema** (*dumping*) | Fazer em outro país o que não seria aceito no seu |
+| **Esquivar-se** (*shirking*) | Fazer cada vez menos onde a cobrança é menor |
+
+**Para discutir:** qual deles você já viu numa propaganda?
+
+::: {.legenda-figura}
+Fonte: FLORIDI, L. Translating Principles into Practices of Digital Ethics. *Philosophy & Technology*, v. 32, 2019. A tradução dos nomes é minha.
+:::
+
+## O conselho que durou nove dias
+
+- **26/03/2019:** o Google anuncia um conselho externo de ética da IA.
+- Mais de **2.300 funcionários** pedem a saída de uma integrante, que acusam de ser contra pessoas LGBTQ e imigrantes. Um membro desiste.
+- **04/04/2019:** a empresa encerra o conselho: ele “não pode funcionar como queríamos”.
+
+Entre os membros estava **Luciano Floridi**, autor do nosso livro-texto, que tinha decidido ficar.
+
+**Para discutir:** um conselho que só opina ajuda ou enfeita?
+
+::: {.legenda-figura}
+Fontes: CNBC, 04/04/2019; *MIT Technology Review*, 05/04/2019. Tradução minha.
+:::
+
+## A promessa que mudou
+
+:::: {.columns}
+::: {.column width="50%"}
+**Antes**
+
+O Google prometia **não** criar IA para armas nem para vigilância que violasse normas internacionais.
+:::
+::: {.column width="50%"}
+**Desde fevereiro de 2025**
+
+A promessa saiu do texto, que agora fala em respeitar o direito internacional e os direitos humanos.
+:::
+::::
+
+**A justificativa:** as democracias devem liderar o avanço da IA, com empresas e governos trabalhando juntos, também pela segurança nacional.
+
+**Para discutir:** um princípio que a própria empresa pode apagar é um compromisso?
+
+::: {.legenda-figura}
+Fonte: Al Jazeera, 05/02/2025.
+:::
+
+## Discurso ou compromisso?
+
+| Discurso vazio | Compromisso que dá para cobrar |
+|:----------------------------------------|:------------------------------------------------|
+| “Levamos a ética a sério.” | Diz **o que** será feito e **até quando** |
+| “Nossa IA é justa.” | Mostra **como mediu** e publica o resultado |
+| “Você está no controle.” | Tem um botão de recusar fácil de achar |
+| “Contamos com um comitê de ética.” | O comitê pode **barrar** um projeto |
+| “Em caso de dúvida, fale conosco.” | Diz **quem responde** e em que prazo |
+
+A pergunta que resolve quase tudo: **como alguém de fora descobriria que isso não foi cumprido?**
+
+::: {.legenda-figura}
+Frases fictícias, escritas para a disciplina.
+:::
+
+## Atividade: conserte a frase
+
+> “Nossa inteligência artificial é ética, justa e centrada no ser humano.”
+
+**Em duplas (8 min).** Vocês trabalham no banco da aula 3. Transformem a frase em **um compromisso que dá para cobrar**, com:
+
+- o **princípio** que ela atende;
+- a **ação**, o **prazo** e **quem responde**;
+- como alguém de fora confere.
+
+**Um começo:** “Todo ano, a diretoria de crédito vai publicar…”
+
+::: {.legenda-figura}
+Frase fictícia, escrita para a disciplina.
+:::
+
+# Exercício 1 {background-color="#08292a"}
+
+## Um dilema, uma posição
+
+Uma universidade quer usar um sistema que prevê, pelas notas e pelo acesso ao Moodle, quem corre risco de abandonar o curso. A coordenação ligaria para os alunos apontados. Eles **não seriam avisados** de que o sistema existe.
+
+1. Liste **quem é afetado**, dentro e fora da universidade.
+2. Analise o caso com **cada um dos cinco princípios**.
+3. **Escolha uma posição:** usar, não usar ou usar com condições. Justifique.
+4. Apresente o **melhor argumento contrário** e responda a ele.
+
+::: {.legenda-figura}
+Caso fictício, criado para a disciplina.
+:::
+
+## Entrega e dicas
+
+- **Individual**, em PDF de até uma página e meia, pelo **Moodle**, até o início da **aula 5 (Seg 30/08, 19h)**.
+- O enunciado completo e os critérios estão no site, em **Exercícios**.
+- O tempo previsto é **1h40**: é o estudo em casa desta semana.
+
+| Em vez de… | Prefira… |
+|:----------------------------------|:-----------------------------------------------------|
+| “O sistema fere a autonomia.” | “Fere a autonomia **porque** os alunos não são avisados.” |
+| Ignorar quem discorda | Responder ao **melhor** argumento de quem discorda |
+
+Pode usar IA, desde que **declare** o uso e diga o que **verificou**.
+
+## O que fica de hoje
+
+- Cinco princípios: **beneficência**, **não maleficência**, **autonomia**, **justiça** e **explicabilidade**.
+- Eles não decidem por você: mostram o que olhar e o que está em conflito.
+- Um princípio só vale se alguém de fora puder **cobrar**.
+
+**Volte à frase do começo da aula:** que princípio está por trás dela? Dá para cobrar?
+
+**Na próxima aula:** privacidade e vigilância. O que se perde quando tudo é registrado?
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
