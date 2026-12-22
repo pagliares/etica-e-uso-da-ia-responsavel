@@ -1,0 +1,459 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 06 · Tirar o nome basta?"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Tirar o nome basta? {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 06
+:::
+
+## Roteiro da aula
+
+- Dados “anônimos”: um caso que virou lição
+- **Laboratório:** encontrar pessoas numa tabela sem nomes
+- Aconteceu aqui: os dados dos estudantes brasileiros
+- O que a LGPD chama de anônimo
+- Privacidade com ruído: a regra da moeda
+
+## Para começar
+
+**Pegue as três permissões que surpreenderam você** no seu celular.
+
+**Em duplas (5 min).** Para cada permissão:
+
+1. O aplicativo **precisa** dela para funcionar?
+2. Se a informação saísse dali, para onde **não** deveria ir?
+
+Muitas políticas de privacidade respondem assim:
+
+> “Compartilhamos com parceiros apenas dados anônimos.”
+
+Hoje vamos testar essa frase.
+
+::: {.legenda-figura}
+Frase fictícia, escrita para a disciplina.
+:::
+
+# Sem nome, sem problema? {background-color="#08292a"}
+
+## O seu palpite
+
+Uma faculdade perguntou aos alunos o motivo da última consulta médica. Vai publicar a tabela **sem os nomes**:
+
+| curso | bairro | nascimento | motivo |
+|:-------------|:-----------------|:---------------|:------------|
+| Contábeis | Lagoa | 2008-10-07 | Gripe |
+| Contábeis | Alto da Serra | 2003-02-09 | Rotina |
+| Dados | Boa Vista | 2004-04-15 | Rotina |
+| Atuária | Alto da Serra | 2006-01-31 | Insônia |
+
+**Responda com a mão levantada:** pode publicar? **Sim**, **não** ou **depende**.
+
+Guarde a sua resposta. No fim do laboratório, votamos de novo.
+
+::: {.legenda-figura}
+Dados fictícios, criados para a disciplina. A tabela completa tem 148 pessoas.
+:::
+
+## O governador e a estudante
+
+**Massachusetts, Estados Unidos, anos 1990.** Dados de saúde de servidores públicos foram liberados para pesquisa, **sem nome nem endereço**.
+
+- Ficaram na tabela o **sexo**, a **data de nascimento** e o **CEP**.
+- A estudante Latanya Sweeney comprou, por uns 20 dólares, uma lista de eleitores com os mesmos três dados **e o nome**.
+- Só um eleitor tinha os três dados do **governador**, William Weld. Ela achou o registro médico dele.
+
+**Para discutir:** cada tabela, sozinha, parecia inofensiva. E juntas?
+
+::: {.legenda-figura}
+Fontes: *Differential Privacy Overview and Fundamental Techniques*, arXiv 2411.04710, 2024; EFF, 2009.
+:::
+
+## O problema está no encontro
+
+![](duas-tabelas.svg){fig-alt="A pesquisa de saúde tem curso, motivo da consulta, bairro e data de nascimento. A lista da corrida tem nome, bairro e data de nascimento. As duas se ligam pelo bairro e pela data." width="88%"}
+
+Quem publica controla **a própria tabela**. Não controla as **outras** que já existem, nem as que ainda vão existir.
+
+::: {.legenda-figura}
+Tabelas fictícias, as mesmas do laboratório.
+:::
+
+## Três tipos de coluna
+
+| Tipo | O que faz | Exemplos |
+|:--------------------------|:---------------------------------|:-----------------------------|
+| **Identificador** | Aponta direto para a pessoa | Nome, CPF, matrícula |
+| **Quase-identificador** | Aponta quando **se junta** a outros | Bairro, nascimento, curso |
+| **Dado sensível** | Conta algo que pode causar dano | Doença, religião, voto |
+
+- Tirar o nome cuida só da **primeira linha** desta tabela.
+- Nos Estados Unidos, **sexo, data de nascimento e CEP** bastam para apontar uma única pessoa em **63% a 87%** dos casos.
+
+**Para discutir:** e a placa do carro, que tipo de coluna é?
+
+::: {.legenda-figura}
+Estimativas com o censo de 1990 (87%, SWEENEY, 2000) e o de 2000 (63%, GOLLE, 2006).
+:::
+
+# Laboratório {background-color="#08292a"}
+
+## Prepare o ambiente
+
+1. Abra a página da **aula 6** no site da disciplina.
+2. Clique em **Abrir no Colab** e entre com a sua conta Google.
+3. Clique na primeira célula de código e aperte **Shift+Enter**.
+4. Se aparecer um aviso de que o notebook não é do Google, escolha **Executar assim mesmo**.
+
+Trabalhem **em duplas**, num computador só. Quem tem menos prática fica com o teclado.
+
+::: {.callout-note appearance="simple"}
+**O código está pronto.** Você só muda algo onde estiver escrito **Sua vez**. O que vale hoje é interpretar o resultado.
+:::
+
+## A sua missão
+
+Você trabalha na faculdade. Antes de publicar a tabela, pediram a você que **tentasse quebrar** a proteção.
+
+| Passo | O que fazer | Tempo |
+|:-----:|:-----------------------------------------------------|:------:|
+| 0 e 1 | Abrir a tabela e contar quem é **único** | 10 min |
+| 2 e 3 | Encontrar uma pessoa; depois, muitas | 10 min |
+| 4 | Proteger a tabela e procurar a falha que sobrou | 15 min |
+
+**Uma regra:** testar a proteção com dados fictícios é um serviço. Fazer o mesmo com colegas de verdade é uma **violação**. A técnica é igual, e o que muda é o que você faz com ela.
+
+## Passo 1 · Quem é único? {.codigo-compacto}
+
+```python
+contar_unicas(pesquisa, ["curso", "bairro"])
+contar_unicas(pesquisa, ["curso", "bairro", "ano"])
+contar_unicas(pesquisa, ["bairro", "nascimento"])
+```
+
+| Colunas que alguém conhece | Pessoas únicas, de 148 |
+|:-----------------------------------------------|:-----------------------:|
+| Curso | 0 |
+| Curso e bairro | 1 |
+| Curso, bairro e **ano** de nascimento | 56 |
+| Bairro e **data completa** de nascimento | **146** |
+
+Cada coluna parece inofensiva. **Juntas**, elas funcionam quase como um nome.
+
+**Para discutir:** quem conhece o seu bairro e a sua data de nascimento?
+
+## Passos 2 e 3 · De quem é a linha? {.codigo-compacto}
+
+```python
+cruzamento = corrida.merge(pesquisa, on=["bairro", "nascimento"])
+```
+
+:::: {.columns}
+::: {.column width="32%"}
+::: {.numero-grande}
+28
+:::
+dos **40** inscritos na corrida foram achados na pesquisa de saúde.
+:::
+::: {.column width="68%"}
+- **Marina** contou o bairro e o aniversário para os colegas. A insônia, não.
+- **Caio** aparece em **duas** linhas: gripe e ansiedade. A tabela não diz qual é a dele.
+- O cruzamento dá uma **pista forte**, e não uma prova. Um engano também causa dano: atribui a alguém a doença de outra pessoa.
+:::
+::::
+
+**Para discutir:** a corrida fez algo errado ao publicar a lista de inscritos?
+
+::: {.legenda-figura}
+Pessoas e dados fictícios.
+:::
+
+## Passo 4 · Deixar menos exato
+
+| Antes | Depois |
+|:----------------------------|:-------------------------------|
+| Bairro: Lagoa | Zona: Sul |
+| Nascimento: 2007-03-14 | Faixa: 2006 a 2008 |
+
+- **Resultado:** ninguém mais é único. O menor grupo tem **5 pessoas**.
+- Essa ideia tem nome: **k-anonimato**. Cada pessoa fica num grupo de pelo menos *k* pessoas iguais, contando ela. Aqui, *k* = 5.
+- **O preço:** a tabela já não diz em que **bairro** a ansiedade é mais comum. Se a faculdade queria abrir um posto de atendimento, perdeu essa informação.
+
+**Antes de seguir:** agora pode publicar?
+
+## A falha que sobrou
+
+Alunos de **Atuária**, da zona **Sul**, nascidos de **2003 a 2005**:
+
+| curso | zona | faixa | motivo |
+|:-------------|:----------|:------------------|:------------|
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+
+Não sei qual linha é a sua. **E não preciso saber.** Estar escondido num grupo não protege quando o grupo inteiro tem a mesma resposta.
+
+::: {.legenda-figura}
+Dados fictícios.
+:::
+
+## Vote de novo
+
+**A faculdade pode publicar a tabela?** Sim, não ou depende.
+
+**Com a turma (5 min):**
+
+- Quem mudou de ideia, e em que passo?
+- Quem corre **mais risco**: quem se parece com todo mundo ou quem é **diferente** da maioria?
+- Que princípio da aula 4 a faculdade descumpriria se publicasse a primeira versão?
+
+::: {.callout-tip appearance="simple"}
+**Uma pergunta que vem antes de todas:** a faculdade precisava mesmo da data de nascimento completa? O dado que não foi coletado não vaza.
+:::
+
+# Aconteceu aqui {background-color="#08292a"}
+
+## Os dados dos estudantes brasileiros
+
+O Inep, que faz o Enem e os censos da educação, publicava dados de cada estudante, **sem o nome**. A UFMG testou a proteção.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+80%
+:::
+dos universitários de 2018, no máximo, podiam ser **reidentificados**.
+:::
+::: {.column width="66%"}
+- Bastavam a **data de nascimento** completa e o **curso**. São uns **8,6 milhões** de pessoas.
+- Só com o dia e o ano do nascimento e o curso, já eram até 39%.
+- É o mesmo teste que você fez no passo 1, numa tabela de verdade.
+:::
+::::
+
+::: {.legenda-figura}
+Dados do Censo da Educação Superior de 2018. Fonte: Inep, Nota Técnica nº 5/2021/DEED.
+:::
+
+## Proteger também tem preço
+
+Em **fevereiro de 2022**, o Inep trocou os dados detalhados por versões reduzidas.
+
+:::: {.columns}
+::: {.column width="50%"}
+**O Inep**
+
+A LGPD não permitia manter no ar dados que identificam alunos.
+:::
+::: {.column width="50%"}
+**33 entidades da sociedade civil**
+
+Foi um retrocesso na transparência, com prejuízo à **pesquisa**.
+:::
+::::
+
+- Dados detalhados também ajudam a **cobrar o governo**.
+- Para a Controladoria-Geral da União (CGU), dizer que a base não é anônima **não basta** para deixar de publicá-la.
+
+::: {.legenda-figura}
+Fonte: CGU, nota técnica sobre os microdados do Inep, 2022. O primeiro item é um comentário meu.
+:::
+
+## Atividade: publicar ou guardar?
+
+**Em grupos de três ou quatro (8 min).** Vocês decidem o destino dos dados dos estudantes. Escolham **uma** saída:
+
+| Saída | Quem ganha? | Quem perde? |
+|:--------------------------------------------------|:----------:|:----------:|
+| 1. Publicar tudo, sem os nomes | ? | ? |
+| 2. Publicar só totais por município | ? | ? |
+| 3. Liberar os detalhes só a pesquisadores, numa sala segura | ? | ? |
+| 4. Não publicar | ? | ? |
+
+Defendam a escolha com **dois princípios** da aula 4: um que ela atende e um que ela **sacrifica**.
+
+## E se não houver data nem bairro?
+
+**2006.** A Netflix publicou notas de filmes dadas por **500 mil** assinantes, sem nomes.
+
+:::: {.columns}
+::: {.column width="30%"}
+::: {.numero-grande}
+99%
+:::
+dos registros eram únicos com **oito notas** e as datas aproximadas.
+:::
+::: {.column width="70%"}
+- Duas das oito notas podiam até estar **erradas**, e as datas, com 14 dias de diferença.
+- Com avaliações públicas do site IMDb, pesquisadores acharam **duas pessoas**, com forte evidência.
+- O **gosto** também identifica você.
+:::
+::::
+
+**Para discutir:** que mal faz saberem os filmes que você viu?
+
+::: {.legenda-figura}
+Fonte: NARAYANAN, A.; SHMATIKOV, V. How To Break Anonymity of the Netflix Prize Dataset, 2006.
+:::
+
+## O que a lei chama de anônimo
+
+| Na LGPD | O que é | A lei se aplica? |
+|:----------------------------|:-----------------------------------------|:----------------:|
+| **Dado pessoal** (art. 5º, I) | De pessoa identificada **ou identificável** | Sim |
+| **Pseudonimizado** (art. 13) | Só volta à pessoa com uma informação guardada **à parte** | Sim |
+| **Anonimizado** (art. 12) | O titular **não pode ser identificado** | Em regra, não |
+
+- Se dá para desfazer com **esforços razoáveis**, não é anônimo. A lei olha o **custo**, o **tempo** e a tecnologia disponível.
+- No laboratório, custou uma linha de código. A tabela sem nomes era de **dados pessoais**.
+- Trocar o nome por um código, como “Aluno 017”, é pseudonimizar.
+
+::: {.legenda-figura}
+Fonte: Lei nº 13.709/2018 (LGPD), arts. 5º, I, III e XI, 12 e 13, § 4º. Quadro simplificado.
+:::
+
+# Privacidade com ruído {background-color="#08292a"}
+
+## Uma pergunta incômoda
+
+Quero saber que **parte da turma** já fingiu ter lido um texto pedido em aula.
+
+- Se eu perguntar diretamente, muita gente não vai dizer a verdade.
+- Se eu prometer anonimato, vocês acabaram de ver quanto isso vale.
+
+**E se cada um puder responder sem que ninguém, nem eu, saiba se é verdade?**
+
+É uma ideia de **1965**, do estatístico Stanley Warner, criada para pesquisas sobre assuntos delicados.
+
+::: {.legenda-figura}
+Fonte: WARNER, S. L. Randomized Response: A Survey Technique for Eliminating Evasive Answer Bias, 1965. A versão com duas moedas, usada a seguir, é posterior.
+:::
+
+## A regra da moeda
+
+![](regra-moeda.svg){fig-alt="Primeira moeda: se der cara, responda a verdade. Se der coroa, jogue de novo: cara, diga sim; coroa, diga não." width="78%" .nostretch}
+
+Metade da turma, em média, responde a **verdade**. A outra metade responde o que a **segunda moeda** mandar.
+
+Se perguntarem por que você disse “sim”, a resposta é sempre a mesma: **“foi a moeda”**.
+
+## Atividade: a turma e a moeda
+
+**Com a turma (8 min).** A pergunta é:
+
+> “Você já fingiu ter lido um texto pedido em aula?”
+
+1. Jogue a sua moeda **sem mostrar** a ninguém e siga a regra. Sem moeda, sorteie no celular.
+2. Ao meu sinal, quem tem “sim” levanta a mão. Contamos juntos.
+3. Quantos “sins” vieram da verdade, e quantos da moeda? **Deem um palpite** antes da conta.
+
+## A conta que recupera o total
+
+Imagine **100 pessoas**, das quais 30 já fingiram.
+
+| Quem | Quantas | Dizem “sim” |
+|:----------------------------------------------|:-------:|:-----------:|
+| Tiraram **cara** e dizem a verdade | 50 | 15 |
+| Tiraram **coroa** e deixam a segunda moeda responder | 50 | 25 |
+| **Total** | **100** | **40** |
+
+Eu só vejo os **40**. Para voltar aos 30:
+
+- Tiro os 25 que vieram da moeda: 40 − 25 = **15**.
+- Só metade respondeu a verdade, então dobro: 2 × 15 = **30**.
+
+**Agora com a turma:** estimativa = 2 × (parte que disse “sim” − 25%).
+
+## Por que funciona, e quanto custa
+
+:::: {.columns}
+::: {.column width="46%"}
+| Pessoas | Cinco estimativas |
+|:-------:|:--------------------------:|
+| 40 | 25, 45, 30, 25, 40 |
+| 400 | 31, 28, 27, 29, 32 |
+| 4.000 | 29, 29, 29, 28, 32 |
+| 40.000 | 30, 30, 30, 30, 29 |
+:::
+::: {.column width="54%"}
+- **Protege cada um:** um “sim” pode ser só a moeda.
+- **Revela o conjunto:** com muita gente, os erros se compensam.
+- **Tem um custo:** com pouca gente, o número balança demais.
+:::
+::::
+
+Mais ruído dá mais privacidade e **menos precisão**. Alguém precisa escolher quanto. Teste em casa, no **passo 5** do notebook.
+
+::: {.legenda-figura}
+Simulação com o código do laboratório. Estimativas em %, para um valor real de 30%.
+:::
+
+## Privacidade diferencial
+
+A moeda é um exemplo simples de uma ideia maior:
+
+> O resultado deve ser quase o mesmo, **com ou sem** os seus dados.
+
+- Participar quase não aumenta o seu risco, **mesmo que** exista outra tabela por aí.
+- Já foi usada no **Chrome** (2014), no **iPhone** (2016) e no **censo dos Estados Unidos** (2020).
+- **Limite:** ela não impede conclusões sobre **o seu grupo**, nem decide se a pergunta deveria ser feita.
+
+::: {.legenda-figura}
+Definição informal. Fontes: entrevista de Kearns e Roth a *Knowledge at Wharton*; arXiv 2411.04710, 2024.
+:::
+
+## Atividade: conserte a promessa
+
+> “Compartilhamos com parceiros apenas dados anônimos.”
+
+**Em duplas (5 min).** Reescrevam a frase do começo da aula para que ela **possa ser cobrada**. Digam:
+
+- **que colunas** saem e quais ficam menos exatas;
+- **quem testou** a proteção, e como;
+- o que acontece se alguém for **reidentificado**.
+
+::: {.legenda-figura}
+Frase fictícia. O exercício retoma o “conserte a frase” da aula 4.
+:::
+
+## O que fica de hoje
+
+- Tirar o nome **não basta**: bairro, data e curso, juntos, apontam para uma pessoa.
+- O risco depende também das **outras tabelas** que existem.
+- Dados menos exatos protegem mais e **informam menos**. O ruído também tem esse preço.
+- Quanto de cada um é uma **escolha ética**, e não só técnica. A melhor proteção começa por **não coletar** o que não é necessário.
+
+**Na próxima aula:** “Li e aceito os termos.” O que torna um consentimento verdadeiro?
+
+## Para casa
+
+No mínimo **1h40**, até 19/09:
+
+- **Refazer o laboratório** no Colab, com calma, incluindo o passo 5 (1h).
+- **Responder em um parágrafo:** que colunas você tiraria ou mudaria na tabela, e o que se perde com isso? (40 min)
+
+::: {.callout-important appearance="simple"}
+Use só as tabelas **fictícias** do laboratório. Não coloque no Colab dados de colegas, de familiares ou de qualquer outra pessoa.
+:::
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>

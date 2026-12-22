@@ -11,7 +11,7 @@ O que se perde quando tudo é registrado; publicidade dirigida e perfis.
 
 ## Materiais
 
-Vou publicar os slides aqui antes da aula.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-05-slides.pdf"}
 
 ## Entregas
 

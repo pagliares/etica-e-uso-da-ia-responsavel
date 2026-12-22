@@ -80,3 +80,12 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 ## 2026-12-22 · Exercício 1: enunciado aprovado
 
 **Decidido.** O enunciado e os critérios do exercício 1 estão aprovados, no site e nos slides da aula 4. Substitui a observação da entrada "Slides das aulas 3 e 4" de que ele era rascunho. Os exercícios 2 e 3 e o seminário continuam como rascunho.
+
+## 2026-12-22 · Slides das aulas 5 e 6 e laboratório
+
+**Em avaliação.** Mesmo formato das aulas anteriores.
+
+- **Aula 5:** três ideias de privacidade (ser deixado em paz, ter controle, respeitar o contexto); o efeito de se saber vigiado; publicidade dirigida e perfis. Os casos brasileiros são as câmeras do metrô de São Paulo (ViaQuatro) e o CPF na farmácia (RaiaDrogasil).
+- **Aula 6:** laboratório com duas tabelas fictícias, em que os alunos reidentificam pessoas, protegem a tabela e encontram a falha que sobra. O caso brasileiro são os microdados do Inep. A privacidade com ruído é feita em sala com moedas.
+- O notebook lê as tabelas da branch `main` no GitHub: só funciona no Colab depois da publicação. Os números citados nos slides vêm dessas tabelas. Se elas mudarem, conferir os slides.
+- Os casos foram conferidos em fontes públicas, citadas nos slides. Falta comparar com O'Neil cap. 4 e Kearns e Roth cap. 1.
