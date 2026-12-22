@@ -89,3 +89,12 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Aula 6:** laboratório com duas tabelas fictícias, em que os alunos reidentificam pessoas, protegem a tabela e encontram a falha que sobra. O caso brasileiro são os microdados do Inep. A privacidade com ruído é feita em sala com moedas.
 - O notebook lê as tabelas da branch `main` no GitHub: só funciona no Colab depois da publicação. Os números citados nos slides vêm dessas tabelas. Se elas mudarem, conferir os slides.
 - Os casos foram conferidos em fontes públicas, citadas nos slides. Falta comparar com O'Neil cap. 4 e Kearns e Roth cap. 1.
+
+## 2026-12-22 · Slides das aulas 7 e 8
+
+**Em avaliação.** Mesmo formato das aulas anteriores.
+
+- **Aula 7:** o consentimento em quatro perguntas (livre, informado, inequívoco, para uma finalidade), dados sensíveis, crianças e telas que induzem o "aceito". Os casos brasileiros são a coleta de íris do projeto World e o uso de postagens pela Meta para treinar IA. O exercício 2 é apresentado como está no enunciado, que continua como rascunho: se ele mudar, mudar também os slides.
+- **Aula 8:** o que é um modelo; opacidade, escala e dano, com o caso da professora Sarah Wysocki e a crítica a O'Neil; três motivos para a caixa ser preta; explicação contrafactual, com um modelo de pontos fictício. O caso brasileiro é a nota de crédito (STJ, 2014).
+- A revisão de decisões automatizadas (LGPD, art. 20) fica para a aula 9.
+- Os casos foram conferidos em fontes públicas, citadas nos slides. Falta comparar com os livros: ver as pendências em `MAPA_FONTES.md`.

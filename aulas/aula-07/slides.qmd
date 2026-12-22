@@ -1,0 +1,515 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 07 · Consentimento de verdade"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Consentimento de verdade {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 07
+:::
+
+## Roteiro da aula
+
+- “Li e aceito”: o que acontece de fato
+- O que a LGPD chama de consentimento
+- Dados sensíveis e o caso da íris
+- Crianças e adolescentes
+- Telas que empurram o “sim”
+- Lançamento do exercício 2
+
+## Para começar
+
+Na aula 6, a proteção estava **nos dados**: que colunas tirar, que ruído pôr. Hoje ela está **na pessoa**, que pode dizer sim ou não.
+
+**Em duplas (8 min).** Lembrem a última vez em que cada um tocou em **“Aceito”**:
+
+1. O que vocês aceitaram? Escrevam em **uma frase**.
+2. O que teria acontecido se tivessem **recusado**?
+3. Se quisessem voltar atrás hoje, **saberiam como**?
+
+**Com a turma:** quem conseguiu responder às três?
+
+# “Li e aceito” {background-color="#08292a"}
+
+## A rede que pedia o primeiro filho
+
+Pesquisadores convidaram **543 universitários** americanos a entrar numa rede social nova. Era falsa: queriam ver **quem lia os termos**.
+
+:::: {.columns}
+::: {.column width="30%"}
+::: {.numero-grande}
+98%
+:::
+não notaram as cláusulas absurdas.
+:::
+::: {.column width="70%"}
+- Uma cláusula entregava à empresa o **primeiro filho** do usuário.
+- Outra permitia repassar os dados a **empregadores** e a espiões do governo.
+- **74%** pularam a política de privacidade, porque havia um botão de entrada rápida.
+:::
+::::
+
+::: {.legenda-figura}
+Fontes: OBAR, J.; OELDORF-HIRSCH, A. The Biggest Lie on the Internet. *Information, Communication & Society*, 2018; UConn Today, 2016.
+:::
+
+## De quem é a culpa?
+
+:::: {.columns}
+::: {.column width="50%"}
+**O que as pessoas fizeram**
+
+Quem abriu a política de privacidade ficou nela, em média, **73 segundos**.
+:::
+::: {.column width="50%"}
+**O que seria preciso**
+
+Ler aquele texto inteiro levaria cerca de **meia hora**.
+:::
+::::
+
+- Faça a conta: 20 aplicativos, meia hora cada um, são **10 horas** de leitura. E os textos mudam.
+- Ninguém lê porque quase ninguém **conseguiria** ler.
+
+**Para discutir:** se todos sabem que ninguém lê, o “li e aceito” serve para informar quem usa ou para proteger a empresa?
+
+::: {.legenda-figura}
+Fonte dos tempos: OBAR e OELDORF-HIRSCH, 2018. A conta dos 20 aplicativos é minha.
+:::
+
+## O que o consentimento faz
+
+O consentimento tem uma força especial: ele muda o **significado** do mesmo ato.
+
+| O ato | Com consentimento | Sem consentimento |
+|:-------------------------------|:-------------------|:-------------------|
+| Levar o carro do vizinho | Empréstimo | Furto |
+| Entrar na casa de alguém | Visita | Invasão |
+| Cortar o corpo de alguém | Cirurgia | Agressão |
+| Registrar onde você está | Serviço de mapa | **?** |
+
+Por isso ele não pode ser só um botão. Se o “sim” não for de verdade, o ato **volta a ser** o da última coluna.
+
+::: {.legenda-figura}
+Quadro e exemplos meus.
+:::
+
+# O que a lei chama de consentimento {background-color="#08292a"}
+
+## A definição da LGPD
+
+> “manifestação **livre**, **informada** e **inequívoca** pela qual o titular concorda com o tratamento de seus dados pessoais para uma **finalidade determinada**”
+>
+> — Lei nº 13.709/2018 (LGPD), art. 5º, XII
+
+- **Titular** é a pessoa de quem os dados falam: você.
+- **Tratamento** é qualquer coisa que se faça com os dados: coletar, guardar, usar, repassar, apagar.
+- A frase tem **quatro exigências**. Se faltar uma, o sim não vale.
+
+::: {.legenda-figura}
+Destaques meus.
+:::
+
+## Quatro perguntas
+
+| O consentimento é… | A pergunta | Falha quando… |
+|:----------------------|:------------------------------|:-------------------------------------|
+| **Livre** | Eu podia dizer não? | Recusar custa caro demais |
+| **Informado** | Eu entendi o que vai acontecer? | O importante está na página 30 |
+| **Inequívoco** | Eu fiz algo que mostra o meu sim? | A caixa já vinha marcada |
+| **Para uma finalidade** | Sim para quê, exatamente? | “Para melhorar a sua experiência” |
+
+Guarde este quadro: ele serve para o **exercício 2** e para a prova.
+
+::: {.legenda-figura}
+As exigências são do art. 5º, XII, da LGPD. As perguntas e os exemplos são meus.
+:::
+
+## O que mais a lei garante
+
+- **Autorização genérica é nula.** Não vale um “sim” para tudo (art. 8º, § 4º).
+- **Informação enganosa anula o sim.** O mesmo vale se ela não for clara (art. 9º, § 1º).
+- **Quem prova é a empresa.** Cabe a ela mostrar que o consentimento foi obtido como a lei manda (art. 8º, § 2º).
+- **Dá para voltar atrás** a qualquer momento, por um caminho **gratuito e facilitado** (art. 8º, § 5º).
+
+**Para discutir:** entrar levou um toque. Quantos toques leva para sair?
+
+::: {.legenda-figura}
+Fonte: Lei nº 13.709/2018 (LGPD).
+:::
+
+## Atividade: vale ou não vale?
+
+**Em duplas (10 min).** Qual das **quatro exigências** falha, se alguma falhar?
+
+1. “Ao continuar navegando, você concorda com a nossa política.”
+2. O aplicativo de lanterna só abre se puder ler os seus contatos.
+3. A academia pede uma foto para a catraca. Quem não quer usa cartão.
+4. O chefe pede que todos “autorizem, se quiserem” o acesso ao celular pessoal.
+5. “Aceito receber ofertas.” A caixa vem **vazia** e é opcional.
+
+::: {.legenda-figura}
+Situações fictícias, criadas para a disciplina.
+:::
+
+## O que cada caso pode mostrar
+
+| Caso | Leitura possível |
+|:-------------------|:-------------------------------------------------------------|
+| 1. Navegar | Não é **inequívoco**: rolar a página não é dizer sim |
+| 2. Lanterna | Não é **livre**: exige um dado de que a função não precisa |
+| 3. Catraca | Mais perto de valer: há **alternativa real** |
+| 4. Chefe | Dificilmente é **livre**: quem diz não ao chefe se arrisca |
+| 5. Ofertas | Vale: há ação, finalidade clara e nenhuma punição |
+
+**Repare:** nos casos 2 e 4, o problema não está no texto. Está no **poder** de quem pede.
+
+::: {.legenda-figura}
+Leituras minhas, para comparar com as das duplas. Não são decisões da Justiça nem da ANPD.
+:::
+
+## Nem tudo depende do seu sim
+
+O consentimento é **uma** das dez hipóteses em que a LGPD permite tratar dados (art. 7º). Outras cinco:
+
+| Hipótese | Exemplo |
+|:-------------------------------|:--------------------------------------------------|
+| **Cumprir um contrato** | A loja usa o seu endereço para entregar a compra |
+| **Obrigação legal** | A empresa informa o seu salário à Receita |
+| **Proteger a vida** | O hospital vê os dados de quem chega desmaiado |
+| **Proteger o crédito** | A nota que indica o risco de calote (aula 8) |
+| **Legítimo interesse** | O banco analisa compras para achar fraudes |
+
+**Cuidado:** dispensar o seu sim **não dispensa** o resto da lei. A finalidade precisa ser clara, e os dados, só os necessários.
+
+::: {.legenda-figura}
+Fonte: LGPD, arts. 6º e 7º, caput e § 6º. Os exemplos são meus.
+:::
+
+# Dados sensíveis {background-color="#08292a"}
+
+## O dado que pode virar arma
+
+::::: {style="font-size: 0.91em;"}
+A LGPD protege mais os dados que facilitam a **discriminação**:
+
+:::: {.columns}
+::: {.column width="50%"}
+- origem racial ou étnica
+- religião
+- opinião política
+- filiação a sindicato
+:::
+::: {.column width="50%"}
+- saúde
+- vida sexual
+- genética
+- **biometria**: digital, rosto, íris
+:::
+::::
+
+- O sim precisa ser também **específico e destacado**. “Legítimo interesse” **não serve**.
+- O dado comum que **revela** um sensível também pode contar: as compras na farmácia (aula 5).
+:::::
+
+::: {.legenda-figura}
+Fonte: LGPD, arts. 5º, II, e 11, I e § 1º. Lista resumida: a lei inclui também a filiação a organização religiosa, filosófica ou política.
+:::
+
+## Aconteceu aqui: a íris à venda
+
+::::: {style="font-size: 0.96em;"}
+**São Paulo, novembro de 2024.** O projeto World passou a fotografar a **íris** das pessoas, para provar que cada conta é humana.
+
+:::: {.columns}
+::: {.column width="36%"}
+::: {.numero-grande}
+400 mil
+:::
+pessoas, ou mais, participaram.
+:::
+::: {.column width="64%"}
+- Em troca, criptomoedas: de **R$ 300 a R$ 700**.
+- Muitos postos ficavam na **periferia**, perto do metrô.
+- Uma senha vazada se troca. **Uma íris, não.**
+:::
+::::
+
+**Antes de seguir:** as pessoas foram porque quiseram. O consentimento foi **livre**?
+:::::
+
+::: {.legenda-figura}
+Fontes: MPSP, 21/07/2026; ANPD, votos do Circuito Deliberativo nº 3/2025. O comentário sobre a senha é meu.
+:::
+
+## O que cada lado disse
+
+:::: {.columns}
+::: {.column width="50%"}
+**A empresa**
+
+Ninguém era obrigado. Dava para usar o aplicativo sem ceder a íris. A moeda era um incentivo, como num programa de fidelidade. A imagem virava um código, e os dados não ficavam guardados.
+:::
+::: {.column width="50%"}
+**A ANPD**
+
+O pagamento **interfere na vontade**, ainda mais de quem precisa do dinheiro. Com biometria, a escolha é grave e **não dá para desfazer**. E muitos não sabiam para que a imagem servia.
+:::
+::::
+
+**Para discutir:** proibir o pagamento **protege** a pessoa pobre ou decide **no lugar dela**?
+
+::: {.legenda-figura}
+Resumo meu. Fonte: ANPD, votos do Circuito Deliberativo nº 3/2025. A empresa é a Tools for Humanity.
+:::
+
+## Como o caso está hoje
+
+- **Janeiro de 2025:** a ANPD manda parar de **pagar** pela íris. A empresa recorre e perde, em fevereiro.
+- **Agosto de 2025:** a ANPD rejeita uma nova versão, em que o prêmio vinha de **indicar** outras pessoas. Para ela, mudou a forma, e não a essência.
+- **Julho de 2026:** o Ministério Público de São Paulo vai à Justiça. Pede que os dados sejam **apagados** e uma indenização coletiva de **R$ 240 milhões**.
+
+A empresa afirma que respeita a LGPD.
+
+::: {.legenda-figura}
+Fontes: ANPD, votos dos Circuitos Deliberativos nº 3 e nº 17/2025; Estadão, 06/08/2025; MPSP, 21/07/2026. Não achei decisão judicial na consulta de dez. 2026.
+:::
+
+## Atividade: até onde é livre?
+
+**Em grupos de três ou quatro (12 min).** O que torna o “sim” **mais** ou **menos** livre? Deem uma nota de 0 (nada livre) a 5 (livre).
+
+| A situação | Nota |
+|:-----------------------------------------------------------------------|:---:|
+| 1. R$ 600 pela íris, para quem perdeu o emprego | |
+| 2. R$ 600 pela íris, para quem ganha bem | |
+| 3. Uma pesquisa médica paga só a passagem de ônibus | |
+| 4. O condomínio só abre o portão por reconhecimento facial | |
+| 5. A farmácia dá 30% de desconto a quem informa o CPF | |
+
+**Depois:** 1 e 2 têm a mesma oferta. Se a nota mudou, **o que mudou**?
+
+::: {.legenda-figura}
+Situações fictícias, criadas para a disciplina. A primeira se inspira no caso World.
+:::
+
+# Crianças e adolescentes {background-color="#08292a"}
+
+## Quem diz sim por uma criança?
+
+A LGPD tem um artigo só para elas (art. 14). A regra principal é o **melhor interesse** da criança e do adolescente.
+
+- **Até 12 anos incompletos:** no consentimento, quem diz sim é **um dos pais ou o responsável**, de forma específica e em destaque.
+- **Jogos e aplicativos** não podem exigir mais dados do que o necessário.
+- A explicação deve ser **simples**, para a criança entender.
+
+Em 2023, a ANPD esclareceu que o consentimento não é a única hipótese possível. Em **todas**, o melhor interesse vem primeiro.
+
+::: {.legenda-figura}
+Fontes: LGPD, art. 14; Enunciado CD/ANPD nº 1, de 22/05/2023; ECA, art. 2º (idade).
+:::
+
+## O que mudou em 2026
+
+::::: {style="font-size: 0.93em;"}
+O **ECA Digital** (aula 5) não depende só do “sim” dos pais:
+
+- **Redes sociais:** até os **16 anos**, a conta fica ligada à de um responsável.
+- **Conteúdo proibido para menores:** clicar em “tenho 18 anos” **não basta** mais.
+- **Privacidade:** a configuração **mais protetora** já vem ligada.
+- **Telas:** não podem ser feitas para enfraquecer a autonomia de quem usa.
+
+**Para discutir:** e se, para saber a idade de **alguns**, o serviço pedir dados de **todos**?
+:::::
+
+::: {.legenda-figura}
+Fonte: Lei nº 15.211/2025, arts. 7º, 9º, 18, § 2º, e 24. O dado usado para verificar a idade não pode ter outro uso (art. 13).
+:::
+
+## Atividade: explique a uma criança
+
+> “Coletamos identificadores do dispositivo e dados de interação para fins de personalização e compartilhamento com parceiros.”
+
+**Em duplas (8 min).** Reescrevam para uma criança de **10 anos**, em até **três frases curtas**. Ela precisa entender:
+
+1. **o que** o jogo anota sobre ela;
+2. **para quem** ele conta;
+3. **como dizer não**.
+
+**Leiam em voz alta.** Você deixaria seu irmão mais novo aceitar?
+
+::: {.legenda-figura}
+Frase fictícia, escrita para a disciplina.
+:::
+
+# Telas que empurram o “sim” {background-color="#08292a"}
+
+## Dois avisos, a mesma pergunta
+
+![](dois-avisos.svg){fig-alt="Dois avisos de cookies. No primeiro, o botão Aceitar tudo é grande e colorido, e a opção de recusar é um texto pequeno e apagado, chamado Gerenciar preferências. No segundo, os botões Aceitar e Recusar têm o mesmo tamanho, e o aviso diz para que servem os cookies." width="92%"}
+
+**Para discutir:** os dois avisos pedem consentimento. Em qual deles o “sim” quer dizer alguma coisa?
+
+::: {.legenda-figura}
+Telas fictícias, desenhadas para a disciplina. *Cookies* são pequenos arquivos que o site grava no seu navegador e que podem servir para reconhecer você.
+:::
+
+## Os truques têm nome
+
+São os **padrões manipulativos** (em inglês, *dark patterns*): telas feitas para levar você a escolher o que **a empresa** quer.
+
+| O truque | Como aparece |
+|:---------------------------|:--------------------------------------------------|
+| **Esconder** a saída | “Recusar” fica três telas adiante |
+| **Cansar** | A mesma pergunta volta toda semana, até você ceder |
+| **Decidir por você** | Tudo já vem ligado |
+| **Constranger** | “Não, prefiro pagar mais caro” |
+| **Confundir** | “Desmarque para não deixar de receber” |
+
+**Com a turma:** qual deles você encontrou **esta semana**?
+
+::: {.legenda-figura}
+Nomes e exemplos meus, simplificados.
+:::
+
+## O botão faz diferença?
+
+::::: {style="font-size: 0.93em;"}
+**Faz.** Um estudo de **2020** testou avisos de *cookies* diferentes.
+
+:::: {.columns}
+::: {.column width="36%"}
+::: {.numero-grande}
++22 a 23
+:::
+pontos percentuais de “aceito” sem o **“recusar tudo”** na primeira tela.
+:::
+::: {.column width="64%"}
+- Só **11,8%** de 680 avisos em sites britânicos cumpriam o mínimo legal, segundo os autores.
+- **Cuidado:** o teste teve só **40 participantes**.
+:::
+::::
+
+No Brasil, a ANPD recomenda o botão **“rejeitar”** já no primeiro aviso.
+:::::
+
+::: {.legenda-figura}
+Fonte: NOUWENS, M. et al. Dark Patterns after the GDPR. *CHI*, 2020; ANPD, *Guia orientativo: cookies e proteção de dados pessoais*, 2022.
+:::
+
+## Aconteceu aqui: a saída escondida
+
+**Junho de 2024.** A Meta passou a prever o uso de postagens do Facebook e do Instagram para treinar IA.
+
+- **Não pediu consentimento**: alegou legítimo interesse. Quem não quisesse teria de **se opor**.
+- No Instagram, uma análise contou **oito passos** para se opor. Na Europa, **três**.
+- Em **2 de julho**, a ANPD suspendeu o uso. Apontou falta de informação clara e “obstáculos excessivos e não justificados”, entre outros problemas.
+
+
+::: {.legenda-figura}
+A Meta disse que cumpria a lei e que a decisão era um retrocesso. Fontes: Agência Gov, 02/07/2024; Migalhas, 07/2024 (coluna sobre o caso, que traz a contagem dos passos, e notícia).
+:::
+
+## O que mudou no fim
+
+Em **30 de agosto de 2024**, a ANPD liberou o uso, **com condições**:
+
+- avisar cada pessoa por e-mail e no aplicativo, e **esperar 30 dias**;
+- oferecer um **formulário simples** para se opor, inclusive a quem não tem conta;
+- **não usar** dados de contas de menores de 18 anos, até nova decisão.
+
+**Para discutir:** neste caso, o silêncio vale como “pode usar”. Isso é mais justo do que era antes, ou deveria ser preciso **perguntar primeiro**?
+
+::: {.legenda-figura}
+Fontes: Tecnoblog e Mobile Time, 30/08/2024.
+:::
+
+## Atividade: conserte a tela
+
+> **Quase lá!** Ative tudo para uma experiência incrível.<br>**[ ATIVAR TUDO ]** *talvez mais tarde*
+
+**Em duplas (10 min).** O aplicativo quer a sua **localização** e os seus **contatos**. Desenhem uma nova tela, que passe nas **quatro perguntas**:
+
+- dá para **dizer não** e continuar usando?
+- está claro **o quê**, **para quê** e **com quem**?
+- o “sim” é uma **ação**, uma para cada finalidade?
+
+Troquem com outra dupla e procurem um **truque** que sobrou.
+
+::: {.legenda-figura}
+Tela fictícia, criada para a disciplina.
+:::
+
+## O consentimento basta?
+
+Imagine uma tela perfeita. Ainda sobram três problemas:
+
+- **O peso fica com você.** São centenas de escolhas, e a empresa só precisa que você se canse **uma** vez.
+- **Seus dados falam de outros.** Ao liberar os contatos, você decide por quem **não foi perguntado**.
+- **Há coisas que o “sim” não conserta.** Nem todo acordo é justo só porque alguém assinou.
+
+::: {.callout-tip appearance="simple"}
+Lembre Kant, na aula 2: não tratar ninguém **apenas como meio**. O consentimento é uma forma de respeitar isso, mas não é a única.
+:::
+
+::: {.legenda-figura}
+Reflexão minha, para fechar a discussão.
+:::
+
+# Exercício 2 {background-color="#08292a"}
+
+## O que eu aceitei?
+
+1. Ache a **política de privacidade** de um aplicativo que você usa toda semana.
+2. Responda, citando a **frase da política**:
+
+| Pergunta | Na LGPD |
+|:--------------------------------------------------------|:---------------|
+| Que dados ele coleta? Algum é sensível? | Art. 5º |
+| Para que ele usa esses dados? | Arts. 6º e 7º |
+| Com quem os dados são compartilhados? | Art. 18 |
+| Como retirar o consentimento? | Art. 8º |
+| Como pedir acesso aos dados ou a eliminação deles? | Art. 18 |
+
+3. Conclua: o seu consentimento foi **livre**, **informado** e **inequívoco**?
+
+## Entrega e dicas
+
+- **Individual**, em PDF, pelo **Moodle**, até o início da **aula 8 (Seg 27/09, 19h)**.
+- É o estudo em casa da semana: **1h40**. Enunciado no site, em **Exercícios**.
+
+| Se acontecer… | Faça assim |
+|:------------------------------------|:---------------------------------------------------|
+| Você não achou a resposta | Escreva “não encontrei”. Também é um resultado |
+| A política alega outra hipótese, e não o consentimento | Diga qual, e se isso ficou claro para você |
+| O texto é longo | Procure por “compartilha”, “parceiros”, “excluir” |
+
+Não inclua *prints* com dados pessoais. Pode usar IA, desde que **declare** e **verifique**.
+
+## O que fica de hoje
+
+- Consentir é dizer um sim **livre**, **informado** e **inequívoco**, para uma **finalidade determinada**. E poder voltar atrás.
+- Dados sensíveis e crianças pedem **mais cuidado**.
+- O desenho da tela muda a resposta. Uma tela pode **respeitar** ou **fabricar** um sim.
+- O consentimento importa, mas não resolve tudo sozinho.
+
+**Na próxima aula:** você aceitou, e o sistema decidiu sobre você. Dá para saber **por quê**?
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
