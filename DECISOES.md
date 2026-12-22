@@ -110,3 +110,13 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Aula 9:** os direitos do titular em cinco perguntas; o art. 20 da LGPD (revisão e explicação); a pessoa que só carimba; o veto à revisão humana. O caso brasileiro é o do motorista desligado do aplicativo 99 (STJ, 2024). A segunda metade é a revisão para a prova, com dois casos fictícios: um em sala e outro para casa.
 - **Aula 10:** só orientações para o dia da prova. As questões e o gabarito não entram neste repositório, que é público.
 - Proposta para a prova: 90 minutos, sem consulta, em três partes (questões curtas, 4; um sistema que decide, 3; um dilema, 3). Se mudar, mudar os slides 29 da aula 9 e 3 a 5 da aula 10.
+
+## 2026-12-22 · Slides das aulas 11 e 12
+
+**Em avaliação.** Mesmo formato das aulas anteriores.
+
+- **Aula 11:** como uma lista de recomendações é montada; persuadir, coagir e manipular; o botão “Eu votei” do Facebook (2010); a ética que vai além da lei, de Floridi. O caso brasileiro são as regras do TSE para a IA nas eleições de 2026, contadas sem citar candidatos nem partidos. O seminário é apresentado como está no enunciado, que continua como rascunho.
+- **Prévia da autoavaliação (aula 11):** oito minutos, por escrito e sem nota. O texto fica com o aluno.
+- **Aula 12:** por que a IA inventa, como verificar, autoria, dados pessoais em *prompts* e declaração de uso. O caso brasileiro são as decisões inexistentes citadas num processo do TST (2026). O exercício 3 é apresentado como está no enunciado, que continua como rascunho.
+- A declaração de uso tem quatro partes, as mesmas do exercício 3: ferramenta, finalidade, o que foi verificado, o que foi mantido e mudado.
+- Se os enunciados do seminário ou do exercício 3 mudarem, mudar também os slides 30 a 32 da aula 11 e 27, 31 e 32 da aula 12.

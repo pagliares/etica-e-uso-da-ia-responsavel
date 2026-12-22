@@ -1,0 +1,440 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 12 · Usar IA generativa com responsabilidade"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Usar IA generativa com responsabilidade {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 12
+:::
+
+## Roteiro da aula
+
+- Por que a IA inventa
+- Verificar antes de confiar
+- De quem é o texto? Autoria e aprendizagem
+- O que não colar num *prompt*
+- Declarar o uso, nos estudos e no trabalho
+- Lançamento do exercício 3
+
+## Para começar
+
+**Responda com a mão levantada.** Neste mês, você usou IA para…
+
+1. entender uma matéria?
+2. escrever ou revisar um texto?
+3. pedir um conselho pessoal?
+
+**Em duplas (5 min):** contem uma vez em que a resposta estava **errada**. Como vocês **descobriram**? Se nunca aconteceu, por que será?
+
+Na aula 3, ficou uma pergunta: se o *chatbot* inventa uma referência e você a entrega, **quem errou**? Hoje vamos responder.
+
+# Por que ela inventa? {background-color="#08292a"}
+
+## Completar a frase
+
+Um modelo de linguagem calcula **que palavras combinam** com as anteriores. Ele sempre tem uma continuação, saiba ou não:
+
+![](proxima-palavra.svg){fig-alt="Duas frases para completar. Em A capital de Minas Gerais é, Belo Horizonte tem 96 por cento. Em O TCC de Ana Souza, de 2019, é, muitos títulos têm chances pequenas e parecidas." width="100%"}
+
+À direita, qualquer título **soa bem**. O tom da resposta é tão seguro quanto o da esquerda.
+
+::: {.legenda-figura}
+Porcentagens, títulos e pessoa fictícios. Esquema simplificado: o modelo trabalha com pedaços de palavras, e muitas ferramentas hoje também consultam a internet.
+:::
+
+## O aluno que nunca deixa em branco
+
+Numa prova, chutar pode dar ponto, e deixar em branco dá zero. Segundo a OpenAI, os modelos são avaliados **do mesmo jeito** e aprendem a chutar.
+
+| Teste de perguntas factuais | Acertou | Errou | “Não sei” |
+|:-------------------------------------|:-------:|:-------:|:-------:|
+| Modelo mais antigo | 24% | **75%** | 1% |
+| Modelo mais novo | 22% | **26%** | 52% |
+
+- O antigo acerta **um pouco mais**, mas erra quase três vezes mais.
+- A resposta inventada com tom seguro é chamada de **alucinação**.
+
+**Para discutir:** qual dos dois você preferiria como **médico**?
+
+::: {.legenda-figura}
+Fonte: OpenAI, *Why language models hallucinate*, 2025 (o4-mini e gpt-5-thinking-mini, teste SimpleQA). Dados da própria empresa.
+:::
+
+## Com que frequência ela erra?
+
+Em **2025**, jornalistas de **18 países** avaliaram mais de 3 mil respostas de quatro assistentes sobre **notícias**.
+
+:::: {.columns}
+::: {.column width="32%"}
+::: {.numero-grande}
+45%
+:::
+das respostas tinham pelo menos **um problema grave**.
+:::
+::: {.column width="68%"}
+- Em **31%**, o problema era a **fonte**: faltava, estava errada ou não dizia aquilo.
+- Em **20%**, havia erro sério de **fato**, como detalhes inventados ou informação velha.
+- **Cuidado:** é um retrato de 2025.
+:::
+::::
+
+**Repare:** o erro mais comum está justo na **fonte**.
+
+::: {.legenda-figura}
+Fonte: União Europeia de Radiodifusão (EBU) e BBC, *News Integrity in AI Assistants*, out. 2025.
+:::
+
+## Quatro jeitos de errar
+
+| O erro | Exemplo | Como pegar |
+|:------------------------------|:-----------------------------------|:---------------------------------|
+| **Inventou** | Um livro que não existe | Procure no catálogo ou na editora |
+| **Envelheceu** | Uma lei que já mudou | Veja a data e o texto em vigor |
+| **A fonte não diz isso** | O *link* existe, mas trata de outra coisa | Abra e **leia o trecho** |
+| **Deixou de fora** | Só conta um lado da disputa | Pergunte: quem discordaria? |
+
+O quarto é o mais difícil: **tudo o que está escrito é verdade**, e mesmo assim engana.
+
+::: {.legenda-figura}
+Quadro meu, para orientar a verificação. Exemplos genéricos.
+:::
+
+# Verificar antes de confiar {background-color="#08292a"}
+
+## Aconteceu aqui: as decisões que não existiam
+
+::::: {style="font-size: 0.95em;"}
+**Tribunal Superior do Trabalho, 2026.** Um trabalhador morreu numa queda, e a família pediu indenização. A empresa citou, na defesa, decisões anteriores.
+
+- Várias **não existiam**. Uma tinha data **posterior à aposentadoria** do ministro que a teria escrito.
+- O tribunal não as achou nos registros e apontou **possível uso de IA**.
+- Multou a **empresa** e o **advogado**. Quem verifica é **quem assina**.
+
+**Para discutir:** quem mais foi prejudicado?
+:::::
+
+::: {.legenda-figura}
+Fonte: *Convergência Digital*, 10/03/2026, sobre decisão da Sexta Turma do TST. Multa de 1% do valor da causa para cada um.
+:::
+
+## Como verificar
+
+1. **Separe** a resposta em afirmações. Uma frase pode ter três.
+2. **Escolha** as que importam: números, datas, nomes, leis, citações.
+3. **Vá à fonte**, fora da ferramenta: a lei, o livro, o artigo, o site oficial.
+4. **Leia o trecho.** Ele diz mesmo aquilo?
+5. **Decida:** correta, incorreta ou **não verificável**.
+
+::: {.callout-important appearance="simple"}
+**Perguntar “tem certeza?” à própria IA não é verificar.** Ela pode confirmar um erro, ou desistir de um acerto.
+:::
+
+**Não achou em lugar nenhum?** Não use. “Não verificável” também é um resultado.
+
+## Atividade: ache o que está errado
+
+> “A LGPD foi aprovada em **2018** (1). O artigo 20 garante que toda decisão automatizada seja revista **por uma pessoa** (2). Se você pedir a declaração completa dos seus dados, a empresa tem até **15 dias** para responder (3). Segundo Souza e Lima (2022), **73%** dos brasileiros já pediram essa revisão (4).”
+
+**Em duplas (8 min).** Usem as anotações da aula 9 e a LGPD, no site do Planalto, mas **não** a IA.
+
+1. Cada afirmação é **correta**, **incorreta** ou **não verificável**?
+2. **Onde** vocês conferiram? Qual delas engana mais?
+
+::: {.legenda-figura}
+Resposta fictícia, escrita por mim no estilo de um *chatbot*.
+:::
+
+## O que a verificação mostra
+
+| Afirmação | Fonte consultada | Resultado |
+|:------------------------------|:----------------------------|:------------------------------------|
+| 1. É de 2018 | Lei nº 13.709/**2018** | **Correta** |
+| 2. Por uma pessoa | LGPD, art. 20 | **Incorreta**: não garante |
+| 3. Até 15 dias | LGPD, art. 19, II | **Correta** |
+| 4. Souza e Lima, 73% | Busca pelos autores | **Não verificável** |
+
+- A segunda engana porque **quase** é verdade: o artigo existe e trata do assunto.
+- A quarta engana porque tem **cara de ciência**: autores, ano e número.
+
+**Esta tabela é o coração do exercício 3.**
+
+::: {.legenda-figura}
+Souza e Lima (2022) é uma referência que eu inventei para esta atividade.
+:::
+
+# De quem é o texto? {background-color="#08292a"}
+
+## A IA pode ser autora?
+
+> “Autor é a **pessoa física** criadora de obra literária, artística ou científica.”
+>
+> — Lei nº 9.610/1998, art. 11 (destaque meu)
+
+- **Na educação:** a responsabilidade **não passa** para a IA.
+- **Na pesquisa:** o CNPq proíbe apresentar texto de IA **como se fosse humano**.
+
+**A pergunta da aula 3:** quem entrega, **responde**. Ser autor é poder defender o que está escrito.
+
+::: {.legenda-figura}
+Fontes: Resolução CNE/CP nº 1/2026, art. 10, § 1º; Portaria CNPq nº 2.664/2026, art. 9º. De quem é uma obra feita quase só por IA ainda se discute.
+:::
+
+## Ajuda ou muleta?
+
+::::: {style="font-size: 0.95em;"}
+Quase **mil alunos** do ensino médio treinaram matemática com e sem IA. Depois, fizeram a prova **sem ela**.
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.numero-grande}
++48%
+:::
+nas notas do **treino**, com um *chatbot* comum.
+:::
+::: {.column width="50%"}
+::: {.numero-grande}
+−17%
+:::
+na **prova**, em relação a quem nunca teve acesso.
+:::
+::::
+
+Outro *chatbot*, preparado para **ensinar**, evitou quase toda a perda.
+
+**Para discutir:** como **pedir** ajuda à IA de um jeito que faça você pensar?
+:::::
+
+::: {.legenda-figura}
+Fonte: BASTANI, H. et al. Generative AI without guardrails can harm learning. *PNAS*, v. 122, 2025. Um estudo, numa matéria e com uma ferramenta.
+:::
+
+## Atividade: até onde é seu?
+
+**Em duplas (7 min).** Ordenem do **mais** ao **menos** aceitável num trabalho desta disciplina e tracem uma linha: daqui para baixo, **o texto não é meu**.
+
+| | O que a pessoa fez |
+|:--:|:------------------------------------------------------------------|
+| A | Escreveu tudo e pediu à IA que apontasse erros de português |
+| B | Pediu que a IA fizesse perguntas sobre a matéria, para estudar |
+| C | Fez tópicos, e a IA transformou em texto corrido |
+| D | Pediu o texto pronto e trocou algumas palavras |
+| E | Pediu três argumentos contrários e respondeu a cada um |
+
+**Depois:** quais deles precisam ser **declarados**? Declarar torna o caso D aceitável?
+
+::: {.legenda-figura}
+Situações fictícias, criadas para a disciplina.
+:::
+
+## O detector resolve?
+
+**Em 2023**, um estudo testou sete detectores com 91 redações de **pessoas** que não têm o inglês como língua materna.
+
+:::: {.columns}
+::: {.column width="32%"}
+::: {.numero-grande}
+61%
+:::
+apontadas como IA, em média.
+:::
+::: {.column width="68%"}
+- Com alunos americanos, quase não erravam.
+- **Cuidado:** a amostra é pequena, e os detectores mudaram.
+:::
+::::
+
+No Brasil, desde **nov. 2026**, é proibido punir um aluno **só** com base num detector.
+
+**Para discutir:** acusaram você, e o texto é seu. Que **provas** teria?
+
+::: {.legenda-figura}
+Fontes: LIANG, W. et al. GPT detectors are biased against non-native English writers. *Patterns*, v. 4, 2023; Resolução CNE/CP nº 1/2026, art. 41, X.
+:::
+
+# O que não colar num prompt {background-color="#08292a"}
+
+## O que você cola sai da sua mão
+
+:::: {.columns}
+::: {.column width="50%"}
+**Samsung, 2023**
+
+Funcionários puseram dados internos no ChatGPT. A empresa proibiu essas ferramentas: é difícil **apagar** o que já foi enviado.
+:::
+::: {.column width="50%"}
+**ChatGPT, 2025**
+
+Cerca de **4.500 conversas** apareceram no Google, algumas íntimas. As pessoas tinham marcado uma opção ao criar um *link*. A OpenAI a **retirou**.
+:::
+::::
+
+Conforme a ferramenta e a configuração, a conversa pode ficar **guardada** e servir de **treino**. Nos dois casos, ninguém invadiu nada.
+
+**Para discutir:** no caso de 2025, houve **consentimento**? Lembre a aula 7.
+
+::: {.legenda-figura}
+Fontes: TechCrunch, 02/05/2023; *Tecnoblog*, 01/08/2025, que cita a contagem da Fast Company.
+:::
+
+## Três perguntas antes de colar
+
+| A pergunta | Se a resposta for ruim… |
+|:------------------------------------------------|:------------------------------------------|
+| **De quem é isto?** Fala de outra pessoa? É da empresa? | Não cole, ou tire o que identifica |
+| **Ela sabe?** Aceitaria ver isto ali? | Pergunte antes, ou não cole |
+| **Preciso disto** para ter a resposta? | Cole só o necessário |
+
+- **Na UNIFAL-MG**, a diretriz é não usar IA com dados pessoais ou sensíveis, salvo para atender melhor num serviço da universidade.
+- **Lembre a aula 6:** tirar o nome não basta. “A única aluna de 52 anos do 2º período” continua sendo **uma pessoa**.
+
+::: {.legenda-figura}
+Fonte: UNIFAL-MG, Resolução CGD nº 02/2025, Anexo I, item 1. A universidade criou em dez. 2026 uma comissão para propor uma nova política de IA. As três perguntas são minhas.
+:::
+
+## Atividade: limpe o *prompt*
+
+> “Escreva um e-mail para a **Júlia Prado**, do **2º período de Ciência de Dados em Varginha**. Ela faltou a três reuniões porque trata uma **depressão** com o **Dr. Nunes**. O CPF dela é **000.111.222-33**. Seja gentil, mas ela precisa entregar a parte dela até sexta.”
+
+**Em duplas (7 min):**
+
+1. Que dado é **sensível**? Quais a IA **precisa** saber?
+2. Reescrevam o *prompt* sem nada que aponte para Júlia.
+
+**Troquem com outra dupla:** dá para descobrir de quem se trata?
+
+::: {.legenda-figura}
+Pessoas, dados e situação fictícios, criados para a disciplina.
+:::
+
+## Um *prompt* possível
+
+> “Escreva um e-mail curto e gentil para uma pessoa do meu grupo de trabalho. Ela faltou a algumas reuniões por um motivo pessoal, que eu respeito e **não quero mencionar**. Preciso que ela entregue a parte dela até sexta. Ofereça ajuda.”
+
+- O e-mail fica **tão bom quanto**: o nome entra depois, por você.
+- A depressão é um dado **sensível**. Júlia contou a você, **e não à ferramenta**.
+
+**E mais uma pergunta:** este e-mail deveria mesmo ser escrito por uma IA?
+
+::: {.legenda-figura}
+Exemplo fictício, para comparar com o das duplas. Dado sensível: LGPD, art. 5º, II.
+:::
+
+# Declarar o uso {background-color="#08292a"}
+
+## Quem pede a declaração
+
+| Onde | O que se pede |
+|:-----------------------------|:---------------------------------------------------------|
+| **Nesta disciplina** | Dizer a ferramenta, para quê e o que você verificou |
+| **Na UNIFAL-MG** | O aluno declara a IA usada nas atividades, **quando aplicável**. Cada disciplina diz o que pode |
+| **Na pesquisa** (CNPq) | Declarar a ferramenta e a finalidade, em **qualquer fase** |
+
+- Declarar **não é confessar**. É dar ao leitor o que ele precisa para confiar.
+- Se você tem **vergonha** de declarar um uso, isso já diz algo sobre ele. Lembre a aula 2.
+
+::: {.legenda-figura}
+Fontes: UNIFAL-MG, Resolução CGD nº 02/2025, Anexo I, itens 2.b.1 e 2.b.3; Portaria CNPq nº 2.664/2026, art. 9º, I. O comentário final é meu.
+:::
+
+## Uma boa declaração tem quatro partes
+
+| A parte | Exemplo |
+|:----------------------------|:--------------------------------------------------------|
+| 1. **Que ferramenta** | “Usei o [nome e versão]…” |
+| 2. **Para quê** | “…para sugerir argumentos contrários à minha posição.” |
+| 3. **O que verifiquei** | “Conferi na LGPD os dois artigos citados. Um estava errado.” |
+| 4. **O que mantive e mudei** | “Mantive um argumento e descartei dois.” |
+
+**Sozinho (4 min).** Conserte esta, inventando os detalhes:
+
+> “Usei IA em algumas partes do trabalho.”
+
+::: {.legenda-figura}
+Exemplos fictícios. As quatro partes são as que o exercício 3 pede.
+:::
+
+## No trabalho: o relatório devolvido
+
+**Austrália, 2025.** O governo pagou **440 mil dólares australianos** à consultoria Deloitte por um relatório de 237 páginas.
+
+- Um pesquisador achou **até 20 erros**: estudos que não existem e uma frase **inventada** de um juiz.
+- Só a versão corrigida contou que houve uso de **IA generativa**.
+- A empresa devolveria **a última parcela**. Segundo o governo, as recomendações não mudaram.
+
+**Para discutir:** se as conclusões estavam certas, qual é o **dano**? O que mudaria se o uso da IA fosse contado **desde o início**?
+
+::: {.legenda-figura}
+Fonte: Associated Press, 07/10/2025, em BNN Bloomberg. Perguntada, a empresa não respondeu se os erros vieram da IA.
+:::
+
+## Quando você estiver no trabalho
+
+| Pergunte | Porque |
+|:-----------------------------------------------|:-------------------------------------------|
+| Que ferramentas a empresa **autoriza**? | O contrato define o que acontece com os dados |
+| O que o **cliente** precisa saber? | Ele paga pelo seu julgamento |
+| **Quem revisa** antes de sair? | O erro da IA é bem escrito, e passa fácil |
+| Quem **assina**? | É quem vai responder |
+
+**A regra de bolso:** só entregue o que você conseguiria **explicar sem a ferramenta**.
+
+Vale também para o código. Se a IA escreveu e você não entende, **ainda não está pronto**.
+
+::: {.legenda-figura}
+Sugestões minhas.
+:::
+
+# Exercício 3 {background-color="#08292a"}
+
+## Posso confiar nesta resposta?
+
+1. Faça a uma IA generativa uma **pergunta factual** sobre um tema da disciplina. Guarde a pergunta e a resposta.
+2. Escolha **três afirmações** e verifique cada uma em uma **fonte confiável**: lei, livro, artigo ou site oficial.
+3. Monte a **tabela**: afirmação, fonte e resultado.
+4. Escreva um parágrafo: o que teria feito **se não verificasse**?
+5. Termine com a **declaração de uso**.
+
+Não coloque **dados pessoais**, seus ou de outros, na pergunta. Não quer criar uma conta? Fale comigo.
+
+## Entrega e dicas
+
+- **Individual**, em PDF, pelo **Moodle**, até o início da **aula 13 (Qua 17/11, 19h)**, data **a confirmar**.
+- É o estudo em casa da semana: **1h40**. Enunciado no site, em **Exercícios**.
+
+| Em vez de… | Prefira… |
+|:----------------------------------------|:-------------------------------------------------|
+| “O que é ética?” | “O que diz o artigo 18 da LGPD?” |
+| Verificar “a LGPD é importante” | Verificar um número, uma data, um artigo |
+| “Fonte: Google” | O endereço da página e o **trecho** que você leu |
+
+**As três estavam corretas?** Tudo bem. O que vale é a **verificação**, e não achar erro.
+
+## O que fica de hoje
+
+- A IA generativa completa textos. Ela pode **inventar** com o mesmo tom seguro.
+- **Verificar** é ir à fonte e ler o trecho, fora da ferramenta.
+- Autor é quem **responde**. Se você não explica, ainda não é seu.
+- Dados de outras pessoas **não são seus** para colar.
+- **Declare:** ferramenta, finalidade, verificação e mudanças.
+
+**Na próxima aula (Qua 17/11, a confirmar):** um carro sem motorista atropela alguém. **Quem responde** quando a IA erra? Não há aula na segunda 15/11.
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>

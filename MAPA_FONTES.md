@@ -29,6 +29,10 @@ A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no 
 - **Aula 9 (Mulholland e Frajhof):** os slides partem do texto da LGPD, e não do capítulo. Comparar a posição das autoras sobre o direito à explicação.
 - **Aula 9 (o que pode mudar):** a revisão de decisões automatizadas está na agenda da ANPD para 2027 e 2028, e o PL 2338/2023 pode ser votado em fevereiro de 2027. Rever o slide 20 antes do semestre.
 - **O'Neil:** os capítulos foram conferidos na edição em inglês. Falta conferir a edição brasileira.
-- **Aula 12 (IA generativa):** escolher as fontes. Nenhuma obra da bibliografia é posterior a 2023.
+- **Aula 11 (O'Neil cap. 10):** os slides partem do estudo original (Bond e outros, 2012) e de um resumo do capítulo. Comparar com o livro o caso do botão “Eu votei”, o microdirecionamento e o tom do alerta da autora.
+- **Aula 11 (Floridi cap. 6):** os slides partem do artigo de 2018 sobre *soft ethics*. Comparar com o capítulo.
+- **Aula 11 (eleições):** o STF julga a regra que proíbe as redes de recomendar perfis de campanha, com término previsto para 05/02/2027. Rever o slide 23 antes do semestre.
+- **Aula 12 (IA generativa):** a bibliografia não cobre o tema. Os slides usam normas e estudos de 2023 a 2026, citados em cada slide.
+- **Aula 12 (normas):** a UNIFAL-MG criou em dezembro de 2026 uma comissão para propor uma nova política de IA, com prazo de 90 dias. Rever os slides 22 e 26 antes do semestre.
 - **Aula 13 (marco legal da IA):** a Câmara adiou para fevereiro de 2027 a votação do PL 2338/2023. Rever antes do semestre.
 - **LGPD, art. 20:** o texto vigente garante pedir a revisão de decisões automatizadas, mas já não exige que ela seja feita por uma pessoa.
