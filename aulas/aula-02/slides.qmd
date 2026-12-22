@@ -1,0 +1,319 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 02 · O que é ética?"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# O que é ética? {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 02
+:::
+
+## Roteiro da aula
+
+- Ética, moral e lei: três perguntas diferentes
+- Legal é o mesmo que certo?
+- Três lentes para pensar: consequências, deveres e virtudes
+- Um caso, três lentes: o experimento do Facebook
+- De volta ao dilema da aula 1
+
+## Para começar
+
+Na aula 1, vimos um algoritmo que deu as notas de milhares de estudantes ingleses.
+
+**Responda com a mão levantada:**
+
+1. O governo **podia** usar o algoritmo?
+2. O governo **devia** usar o algoritmo?
+
+A sua resposta foi a mesma nas duas? A aula de hoje trata da distância entre **poder** e **dever**.
+
+# Ética, moral e lei {background-color="#08292a"}
+
+## De onde vêm as palavras
+
+- **Ética** vem do grego *ethos*, ligado a costume e a caráter.
+- **Moral** vem do latim *mos*, no plural *mores*: os costumes. Foi a palavra que os romanos usaram para traduzir *ethos*.
+
+Por isso, no dia a dia, muita gente usa as duas como sinônimos. Nesta disciplina, vamos separá-las.
+
+::: {.legenda-figura}
+Fonte: FIGUEIREDO, A. M.; GUILHEM, D. Ética e moral. *INTERthesis*, v. 5, 2008.
+:::
+
+## Três perguntas diferentes
+
+| | Lei | Moral | Ética |
+|:---------------|:-----------------------|:-----------------------|:-----------------------|
+| **Pergunta** | O que é permitido ou proibido? | O que se espera de mim aqui? | O que devo fazer, e por quê? |
+| **De onde vem** | Do Estado | Dos costumes de um grupo | Da reflexão sobre as regras e os costumes |
+| **Quem cobra** | Polícia, justiça, órgãos públicos | Família, colegas, comunidade | A própria consciência e quem pede razões |
+| **Se eu descumprir** | Multa, processo, prisão | Crítica, vergonha, exclusão | Não consigo justificar o que fiz |
+
+A ética é a reflexão que põe à prova a moral e a lei.
+
+::: {.legenda-figura}
+Quadro simplificado, para começar a conversa. Os filósofos discutem essas fronteiras.
+:::
+
+## Um exemplo: a foto da turma
+
+Um colega dormiu na aula. Alguém tirou uma foto e quer postar no grupo da turma, com um filtro de IA que o transforma em bebê.
+
+- **Lei:** a imagem de uma pessoa é protegida. Usar sem autorização pode gerar indenização.
+- **Moral:** nesta turma, esse tipo de brincadeira é normal?
+- **Ética:** mesmo que todos achem graça, é certo expor alguém que não pôde escolher?
+
+::: {.legenda-figura}
+Situação fictícia. Sobre a proteção da imagem: Constituição Federal, art. 5º, X.
+:::
+
+## Ética não é uma tabela pronta
+
+No livro *Ética e vergonha na cara!*, Cortella e Barros Filho tratam a ética como um **conjunto de princípios e valores** que usamos para guiar a conduta.
+
+- Ela não é uma tabela que separa o certo do errado de forma absoluta.
+- É algo que pessoas que vivem juntas **discutem e combinam**.
+- Onde há escolha, há valor: ao escolher, mostramos o que vale mais para nós.
+
+::: {.legenda-figura}
+Com base na resenha do livro por Vitor Nunes Caetano, revista *e-Mosaicos* (UERJ).
+:::
+
+## E a vergonha?
+
+Para os autores, a vergonha é um tipo especial de tristeza: aquela que sentimos quando percebemos que **a causa está em nós**.
+
+- A multa vem de fora. A vergonha vem de dentro.
+- Ela mostra que reconhecemos um valor e não agimos de acordo com ele.
+
+**Pergunta para a turma:** um algoritmo que erra não sente vergonha. Quem deveria sentir?
+
+::: {.legenda-figura}
+Com base na resenha do livro por Vitor Nunes Caetano, revista *e-Mosaicos* (UERJ).
+:::
+
+# Legal é o mesmo que certo? {background-color="#08292a"}
+
+## A lei já protegeu o inaceitável
+
+> “É declarada extincta, desde a data desta Lei, a escravidão no Brazil.”
+>
+> — Lei nº 3.353, de 13 de maio de 1888, art. 1º
+
+- Até a véspera, a escravidão era **legal** no Brasil.
+- E ajudar quem fugia era **crime**: a Lei nº 3.270, de 1885, punia quem acolhesse uma pessoa escravizada em fuga.
+
+Se a lei fosse a medida do certo e do errado, não haveria motivo para mudá-la.
+
+## A lei costuma chegar depois
+
+- A lei muda quando a sociedade a questiona, e isso leva tempo.
+- A tecnologia muda mais rápido. A LGPD é de **2018**, e o Orkut e o Facebook são de **2004**.
+- No intervalo, quem cria e quem usa a tecnologia muitas vezes decide sem uma regra clara.
+
+::: {.callout-tip appearance="simple"}
+“Não é proibido” é o começo da conversa, e não o fim. A pergunta ética continua: **isso é certo com as pessoas afetadas?**
+:::
+
+## Atividade: em que quadro fica?
+
+**Em duplas (10 min).** Em que quadro fica cada situação? Por quê?
+
+:::: {.columns}
+::: {.column width="58%"}
+::: {style="font-size: 0.8em;"}
+1. Um aplicativo vende a localização dos usuários. A autorização está na página 30 dos termos de uso.
+2. Uma funcionária vaza um documento sigiloso para mostrar que a empresa esconde um risco à saúde.
+3. Um aluno entrega um texto feito por IA e não avisa.
+4. Uma loja virtual mostra preços mais altos para quem acessa de um celular caro.
+:::
+:::
+::: {.column width="42%"}
+| | Parece certo | Parece errado |
+|:---|:---:|:---:|
+| **Permitido** | ? | ? |
+| **Proibido** | ? | ? |
+:::
+::::
+
+::: {.legenda-figura}
+Situações fictícias. Se não souberem o que a lei diz, marquem a dúvida e justifiquem a parte ética.
+:::
+
+# Três lentes para pensar {background-color="#08292a"}
+
+## Alguém precisa de ajuda
+
+Um colega está com dificuldade na disciplina, e você sabe a matéria. Por que ajudar?
+
+| Quem responde | Motivo |
+|:------------------------------|:----------------------------------------------------|
+| Quem pensa pelas **consequências** | Ajudar traz mais bem-estar do que não ajudar. |
+| Quem pensa pelos **deveres** | Tenho o dever de ajudar, como gostaria que todos fizessem. |
+| Quem pensa pelas **virtudes** | Ajudar é o que faz uma pessoa generosa. |
+
+Os três ajudam, mas por motivos diferentes. A diferença aparece quando o caso é difícil.
+
+::: {.legenda-figura}
+Adaptado de *Virtue Ethics*, Stanford Encyclopedia of Philosophy.
+:::
+
+## Pensar pelas consequências
+
+**A pergunta:** qual opção traz o melhor resultado para todos os afetados?
+
+- Uma forma conhecida é o **utilitarismo**, de Jeremy Bentham (1748–1832) e John Stuart Mill (1806–1873): o maior bem para o maior número.
+- **Ajuda a ver:** quem ganha, quem perde e quanto. O bem de cada pessoa conta igual.
+- **Cuidado:** pode aceitar um dano grave a poucos em troca de um ganho pequeno para muitos. E nem sempre dá para prever o resultado.
+
+::: {.legenda-figura}
+Fonte: *The History of Utilitarianism*, Stanford Encyclopedia of Philosophy.
+:::
+
+## Pensar pelos deveres
+
+**A pergunta:** que regra estou seguindo, e ela valeria para todos?
+
+- O nome central é **Immanuel Kant** (1724–1804). Duas ideias dele:
+  - aja só pela regra que você aceitaria como **lei para todos**;
+  - nunca trate uma pessoa **apenas como meio** para um fim.
+- **Ajuda a ver:** direitos e limites que nenhum bom resultado compensa.
+- **Cuidado:** dois deveres podem entrar em conflito, como dizer a verdade e proteger alguém.
+
+::: {.legenda-figura}
+Fonte: *Kant's Moral Philosophy*, Stanford Encyclopedia of Philosophy.
+:::
+
+## Pensar pelas virtudes
+
+**A pergunta:** o que faria aqui uma pessoa justa, honesta e prudente?
+
+- A origem é **Aristóteles** (384–322 a.C.), na *Ética a Nicômaco*: a virtude se adquire pelo **hábito**, na prática.
+- A virtude fica no **meio-termo** entre o excesso e a falta. A coragem está entre a covardia e a imprudência.
+- **Ajuda a ver:** que tipo de pessoa, ou de profissional, eu me torno ao agir assim.
+- **Cuidado:** pessoas de boa-fé discordam sobre o que é ser virtuoso num caso concreto.
+
+::: {.legenda-figura}
+Fonte: ARISTÓTELES, *Ética a Nicômaco*, livro II.
+:::
+
+## As três lentes, lado a lado
+
+| | Consequências | Deveres | Virtudes |
+|:---------------|:-----------------------|:-----------------------|:-----------------------|
+| **Olha para** | O resultado | A regra e os direitos | O caráter |
+| **Pergunta** | Quem ganha e quem perde? | Valeria para todos? Uso alguém como meio? | O que faria uma pessoa justa? |
+| **Diz que é errado quando** | Causa mais mal do que bem | Viola um dever ou um direito | Revela descaso, mentira ou covardia |
+| **Pode deixar passar** | O dano a uma minoria | O efeito real da regra | O que fazer no caso concreto |
+
+São **lentes**, e não respostas prontas: cada uma mostra algo que as outras escondem.
+
+# Um caso, três lentes {background-color="#08292a"}
+
+## O experimento do Facebook
+
+Entre 11 e 18 de janeiro de **2012**, o Facebook alterou o *feed* de **689.003 pessoas**.
+
+- Para uma parte delas, reduziu as postagens com palavras **positivas**. Para outra, as com palavras **negativas**.
+- A pergunta da pesquisa: a emoção dos outros muda o que você escreve?
+- **Resultado:** quem viu menos postagens positivas passou a usar um pouco menos palavras positivas. O efeito foi muito pequeno.
+- As pessoas não foram avisadas. O estudo saiu em junho de **2014**.
+
+::: {.legenda-figura}
+Fonte: KRAMER; GUILLORY; HANCOCK. *PNAS*, v. 111, n. 24, 2014.
+:::
+
+## A defesa e a crítica
+
+:::: {.columns}
+::: {.column width="50%"}
+**Os autores**
+
+O estudo seguia a Política de Uso de Dados, que todos aceitam ao criar a conta. Para eles, isso valia como consentimento informado.
+:::
+::: {.column width="50%"}
+**A revista que publicou**
+
+Um mês depois, a *PNAS* publicou um alerta: a coleta pode não ter seguido por completo os princípios de informar as pessoas e de permitir que recusassem. Mesmo assim, manteve o artigo.
+:::
+::::
+
+Pela regra americana citada pela revista, uma empresa privada **não era obrigada** a seguir esses princípios. É a distância entre lei e ética.
+
+::: {.legenda-figura}
+Fonte: *PNAS*, Editorial Expression of Concern, v. 111, n. 29, 2014.
+:::
+
+## Atividade: cada grupo com uma lente
+
+**Em grupos de três ou quatro (15 min).** Cada grupo recebe **uma** lente e responde só por ela:
+
+| Lente | Perguntas |
+|:-----------------|:-----------------------------------------------------------|
+| **Consequências** | Que bem o estudo trouxe? Que mal pode ter causado, e a quem? O saldo compensa? |
+| **Deveres** | Que regra o Facebook seguiu? Você a aceitaria para todas as empresas? As pessoas foram usadas só como meio? |
+| **Virtudes** | O que faria um pesquisador honesto e cuidadoso? O que o silêncio revela? |
+
+No fim, cada grupo dá seu **veredito** em uma frase: foi certo, foi errado ou seria certo se…
+
+## O que cada lente pode mostrar
+
+- **Consequências:** o efeito médio foi minúsculo, e o conhecimento é útil. Mas, entre quase 700 mil pessoas, algumas podiam estar fragilizadas.
+- **Deveres:** as pessoas viraram meio para a pesquisa sem saber. Aceitar os termos não é o mesmo que concordar com um experimento.
+- **Virtudes:** quem é honesto avisa. Se a empresa não se sentiria à vontade para contar, isso já diz algo.
+
+**Para discutir:** que mudança simples faria as três lentes aprovarem o estudo?
+
+::: {.legenda-figura}
+Leituras possíveis, minhas, para comparar com as dos grupos. Não são um gabarito.
+:::
+
+## Quando as lentes discordam
+
+1. **Junte os fatos.** Muita discordância é sobre o que aconteceu, e não sobre valores.
+2. **Liste quem é afetado**, a começar por quem não está na sala.
+3. **Passe pelas três lentes** e anote o que cada uma mostra.
+4. **Decida e justifique**, dizendo o que pesou mais.
+5. **Responda ao melhor argumento contrário.**
+
+Esse roteiro vai servir no exercício 1, na prova e no seminário.
+
+# De volta ao dilema da aula 1 {background-color="#08292a"}
+
+## Que lente você usou?
+
+Pegue a meia página que você escreveu sobre o algoritmo das notas, ou lembre da sua posição.
+
+**Sozinho (5 min):**
+
+- Sublinhe o motivo principal. Ele fala de **resultado**, de **regra** ou de **caráter**?
+- Escolha **outra lente** e escreva uma frase que ela acrescentaria.
+
+**Com a turma (5 min):** qual lente apareceu mais? Por quê?
+
+## O que fica de hoje
+
+- **Lei**, **moral** e **ética** fazem perguntas diferentes. Algo pode ser legal e errado.
+- **Consequências**, **deveres** e **virtudes** são três jeitos de justificar uma decisão.
+- Uma boa análise usa mais de uma lente e enfrenta o argumento contrário.
+
+**Na próxima aula:** se um algoritmo não tem consciência nem vergonha, por que a IA levanta questões éticas?
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
