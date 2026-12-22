@@ -55,3 +55,15 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Aula 2:** ética, moral e lei; três lentes (consequências, deveres e virtudes), aplicadas ao experimento do Facebook de 2012.
 - As ideias de Cortella e Barros Filho na aula 2 vêm de uma resenha acadêmica do livro. Falta conferir no exemplar.
 - As fontes dos casos estão no pé de cada slide. As situações inventadas são identificadas como fictícias.
+
+## 2026-12-22 · Uso de IA nos trabalhos: regra aprovada
+
+**Decidido.** O uso de IA é permitido nos exercícios e no seminário, com declaração e verificação, e proibido na prova. Substitui a entrada "Uso de IA nos trabalhos", que estava em avaliação.
+
+## 2026-12-22 · Texto justificado nos slides
+
+**Decidido.** O texto dos slides é justificado, em todas as aulas. O alinhamento à esquerda fica só onde o justificado prejudica a leitura: títulos, tabelas, código, legendas, slides de frase única e textos com endereços ou referências longas.
+
+- Vale para todo `slides.qmd`, sem marcação, por `recursos/slides-alinhamento.lua`.
+- Onde o justificado abriria vãos grandes, o modelo hifeniza as palavras em português. Se nem assim resolver, aquele parágrafo fica à esquerda.
+- Trechos em inglês fora do itálico devem ser marcados com `[texto]{lang=en}`, para não serem hifenizados como português.

@@ -274,7 +274,7 @@ Textos fictícios, escritos para a disciplina.
 
 - **Nos exercícios e no seminário, pode**, desde que você declare o uso e responda pelo resultado.
 - Na declaração, diga **qual ferramenta** usou, **para quê** e **o que verificou**.
-- Não coloque dados pessoais de outras pessoas nessas ferramentas.
+- Não coloque nessas ferramentas dados pessoais de outras pessoas.
 - **Na prova, não.**
 
 ::: {.callout-note appearance="simple"}
@@ -308,7 +308,7 @@ Sem aula nas segundas 06/09, 11/10, 01/11 e 15/11. O cronograma completo está n
 ## Bibliografia básica
 
 - FLORIDI, Luciano. *The ethics of artificial intelligence: principles, challenges, and opportunities*. Oxford: Oxford University Press, 2023.
-- BOSTROM, Nick; YUDKOWSKY, Eliezer. The ethics of artificial intelligence. In: FRANKISH, Keith; RAMSEY, William M. (Eds.). *The Cambridge handbook of artificial intelligence*. Cambridge: Cambridge University Press, 2014. p. 316–334.
+- BOSTROM, Nick; YUDKOWSKY, Eliezer. [The ethics of artificial intelligence]{lang=en}. In: FRANKISH, Keith; RAMSEY, William M. (Eds.). *The Cambridge handbook of artificial intelligence*. Cambridge: Cambridge University Press, 2014. p. 316–334.
 - O'NEIL, Cathy. *Algoritmos de destruição em massa: como o Big Data aumenta a desigualdade e ameaça a democracia*. Tradução: Rafael Abraham. Santo André, SP: Editora Rua do Sabão, 2021.
 
 ## Bibliografia complementar

@@ -9,9 +9,9 @@
 /* O tema do reveal.js fixa as listas à esquerda: aqui elas seguem o slide. */
 .reveal .slides section.level2 :is(ul, ol, dl) { text-align: inherit; }
 
-/* Exceções, à esquerda: títulos, tabelas, código, citações, slides de frase
+/* Exceções, à esquerda: títulos, tabelas, código, slides de frase
    única ({.center}), legendas de figura, créditos de capa e indicação do livro. */
-.reveal .slides section.level2 :is(h2, h3, h4, table, pre, blockquote, .legenda-figura, .credito-capa, .secao-livro),
+.reveal .slides section.level2 :is(h2, h3, h4, table, pre, .legenda-figura, .credito-capa, .secao-livro),
 .reveal .slides section.level2.center { text-align: left; }
 
 /* Parágrafo ou item em que justificar abriria vãos grandes entre as palavras
@@ -27,17 +27,19 @@
 </style>
 <script>
 // O navegador não limita o espaço que o justificado abre entre as palavras.
-// Este script mede cada parágrafo e item de lista e volta para a esquerda
-// aqueles em que algum espaço ficou largo demais. Se isso acontece com pelo menos
+// Este script mede cada parágrafo e item de lista. Onde algum espaço ficou largo
+// demais, permite hifenizar as palavras em português; se nem assim resolver,
+// volta o texto para a esquerda. Se isso acontece com pelo menos
 // metade dos textos de uma coluna, a coluna inteira fica à esquerda, para não
 // misturar os dois alinhamentos num espaço estreito.
 window.addEventListener("load", () => {
   if (!window.Reveal) return;
   const LIMITE = 0.55;        // largura máxima de um espaço, em em (o normal é cerca de 0,2)
+  const LIMITE_HIFEN = 0.75;  // limite depois de hifenizar
   const LIMITE_CODIGO = 0.85; // em código a letra tem largura fixa e o espaço normal já é 0,6
   const BLOCOS = "p, li";
 
-  function temVaoLargo(bloco) {
+  function temVaoLargo(bloco, limiteTexto = LIMITE) {
     const textos = document.createTreeWalker(bloco, NodeFilter.SHOW_TEXT);
     const trecho = document.createRange();
     let no;
@@ -45,7 +47,7 @@ window.addEventListener("load", () => {
       const pai = no.parentElement;
       // O texto de um item interno conta para o item interno, não para o de fora.
       if (pai.closest(BLOCOS) !== bloco) continue;
-      const limite = pai.closest("code") ? LIMITE_CODIGO : LIMITE;
+      const limite = pai.closest("code") ? LIMITE_CODIGO : limiteTexto;
       const letra = parseFloat(getComputedStyle(pai).fontSize) * escala();
       for (const espaco of no.data.matchAll(/[ \n\u00a0]/g)) {
         trecho.setStart(no, espaco.index);
@@ -55,6 +57,41 @@ window.addEventListener("load", () => {
     }
     return false;
   }
+
+  // Hifens opcionais (U+00AD): só aparecem onde a linha quebra. Ficam de fora
+  // links, código, itálico (títulos e palavras em outra língua), trechos com
+  // lang próprio, como [texto]{lang=en}, e palavras com maiúscula (nomes e siglas).
+  const HIFEN = "\u00ad";
+  const separar = window.createHyphenator && window.hyphenationPatternsPt
+    ? createHyphenator(hyphenationPatternsPt, { hyphenChar: HIFEN })
+    : (texto) => texto;
+  const separarPalavra = (palavra) => {
+    const partes = separar(palavra).split(HIFEN);
+    // Nada de deixar menos de três letras sozinhas numa das linhas.
+    while (partes.length > 1 && partes[0].length < 3) partes.splice(0, 2, partes[0] + partes[1]);
+    while (partes.length > 1 && partes.at(-1).length < 3) partes.splice(-2, 2, partes.at(-2) + partes.at(-1));
+    return partes.join(HIFEN);
+  };
+  function mudarTextos(bloco, mudar) {
+    const textos = document.createTreeWalker(bloco, NodeFilter.SHOW_TEXT);
+    let no;
+    while ((no = textos.nextNode())) {
+      if (no.parentElement.closest(BLOCOS) !== bloco) continue;
+      if (no.parentElement.closest("a, code, em, .slides [lang]")) continue;
+      const novo = mudar(no.data);
+      if (novo !== no.data) no.data = novo;
+    }
+  }
+  const hifenizar = (bloco) => mudarTextos(bloco, (t) =>
+    t.replace(/(?<![\p{L}\d-])\p{Ll}{6,}(?![\p{L}\d-])/gu, separarPalavra));
+  // A última palavra fica inteira, para a última linha não ser só um pedaço dela.
+  function juntarUltimaPalavra(bloco) {
+    let ultimo;
+    mudarTextos(bloco, (t) => { if (/\p{L}/u.test(t)) ultimo = t; return t; });
+    mudarTextos(bloco, (t) => t !== ultimo ? t
+      : t.replace(/[\p{L}\u00ad]+[^\p{L}]*$/u, (fim) => fim.replaceAll(HIFEN, "")));
+  }
+  const semHifens = (bloco) => mudarTextos(bloco, (t) => t.replaceAll(HIFEN, ""));
 
   // Numa linha só, o justificado não muda nada.
   const temVariasLinhas = (bloco) =>
@@ -69,12 +106,17 @@ window.addEventListener("load", () => {
   function ajustar() {
     const blocos = [...document.querySelectorAll(".reveal .slides section.level2 :is(p, li)")]
       .filter((bloco) => bloco.getClientRects().length);
-    blocos.forEach((bloco) => bloco.classList.remove("sem-justificar"));
+    blocos.forEach((bloco) => { bloco.classList.remove("sem-justificar"); semHifens(bloco); });
     const aEsquerda = new Set();
     const colunas = new Map();
     for (const bloco of blocos) {
       if (getComputedStyle(bloco).textAlign !== "justify" || !temVariasLinhas(bloco)) continue;
-      const largo = temVaoLargo(bloco);
+      let largo = temVaoLargo(bloco);
+      if (largo) {
+        hifenizar(bloco);
+        juntarUltimaPalavra(bloco);
+        largo = temVaoLargo(bloco, LIMITE_HIFEN);
+      }
       if (largo) aEsquerda.add(bloco);
       const coluna = bloco.closest(".column");
       if (!coluna) continue;
@@ -85,7 +127,7 @@ window.addEventListener("load", () => {
       if (textos.filter((t) => t.largo).length < textos.length / 2) continue;
       textos.forEach((t) => aEsquerda.add(t.bloco));
     }
-    aEsquerda.forEach((bloco) => bloco.classList.add("sem-justificar"));
+    aEsquerda.forEach((bloco) => { bloco.classList.add("sem-justificar"); semHifens(bloco); });
   }
 
   document.fonts.ready.then(() => {
