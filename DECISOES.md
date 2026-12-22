@@ -55,3 +55,7 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Aula 2:** ética, moral e lei; três lentes (consequências, deveres e virtudes), aplicadas ao experimento do Facebook de 2012.
 - As ideias de Cortella e Barros Filho na aula 2 vêm de uma resenha acadêmica do livro. Falta conferir no exemplar.
 - As fontes dos casos estão no pé de cada slide. As situações inventadas são identificadas como fictícias.
+
+## 2026-12-22 · Uso de IA nos trabalhos: regra aprovada
+
+**Decidido.** O uso de IA é permitido nos exercícios e no seminário, com declaração e verificação, e proibido na prova. Substitui a entrada "Uso de IA nos trabalhos", que estava em avaliação.
