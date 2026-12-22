@@ -1,0 +1,511 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 11 · Liberdade, manipulação e deveres"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Liberdade, manipulação e deveres {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 11
+:::
+
+## Roteiro da aula
+
+- Quem escolhe o que você vê
+- Influenciar ou manipular?
+- Aconteceu aqui: a IA nas eleições de 2026
+- O dever que vai além da lei
+- Lançamento do seminário
+- Prévia da autoavaliação, sem nota
+
+## Para começar
+
+**Pegue as anotações que você fez em casa:** o que um aplicativo recomendou a você e o que ele parece supor.
+
+**Em duplas (6 min):**
+
+1. Contem **uma** recomendação que acertou e **uma** que errou feio.
+2. O que o aplicativo **supôs** sobre vocês em cada caso?
+3. Vocês **escolheram** ver aquilo, ou só não saíram?
+
+Contem só o que quiserem contar. Na aula 9, a pergunta era o que você pode **exigir** de um sistema. Hoje é se você continua **livre** diante dele.
+
+# Quem escolhe o que você vê? {background-color="#08292a"}
+
+## Como a lista é montada
+
+![](recomendacao.svg){fig-alt="Quatro etapas: os sinais, como cliques e tempo; a previsão do que a pessoa tem mais chance de ver; a ordem, com o mais provável no topo; e a reação da pessoa, que vira um novo sinal." width="90%"}
+
+Há coisa demais para ver, e **alguma ordem** é preciso ter. A questão é **qual**.
+
+::: {.legenda-figura}
+Esquema simplificado, feito para a disciplina.
+:::
+
+## O que conta como sucesso?
+
+Na aula 8, vimos que todo modelo traz uma **escolha** do que é acertar. O YouTube conta que mudou a dele:
+
+| O que ele mede | O que isso deixa passar |
+|:-------------------------------|:-----------------------------------------------------|
+| **O clique** | O título que engana também é clicado |
+| **O tempo assistido** (desde 2012) | Dá para ver até o fim e se arrepender |
+| **A nota** que alguns usuários dão | Poucos respondem |
+
+**Para discutir:** você já passou uma hora num aplicativo e sentiu que **não queria** ter passado? Para o sistema, aquilo foi um acerto ou um erro?
+
+::: {.legenda-figura}
+Fonte da primeira coluna: YouTube, “O sistema de recomendações do YouTube”, *blog* oficial. A segunda coluna é minha.
+:::
+
+## O que você vê e o que você quer
+
+::::: {style="font-size: 0.95em;"}
+Em **fevereiro de 2023**, pesquisadores compararam, para 806 usuários do Twitter, a lista **do algoritmo** com a lista **por ordem de chegada**.
+
+:::: {.columns}
+::: {.column width="50%"}
+**O que o algoritmo destacou**
+
+Mais postagens com raiva e com **hostilidade** contra o outro lado da política.
+:::
+::: {.column width="50%"}
+**O que as pessoas disseram**
+
+No geral, gostaram um pouco mais da lista do algoritmo. Das postagens **políticas** dele, gostaram **menos**.
+:::
+::::
+
+**O que fazemos** (clicar, responder) nem sempre mostra **o que queremos**. Um modelo que só vê o clique confunde as duas coisas.
+:::::
+
+::: {.legenda-figura}
+Fonte: MILLI, S. et al. Engagement, user satisfaction, and the amplification of divisive content on social media. *PNAS Nexus*, v. 4, 2025. Estudo de um só momento, com usuários dos Estados Unidos.
+:::
+
+## A culpa é toda do algoritmo?
+
+Na eleição americana de **2020**, outro estudo trocou, por três meses, a lista do Facebook e do Instagram pela **ordem de chegada**.
+
+- As pessoas passaram **menos tempo** nos aplicativos.
+- Viram **mais** conteúdo político e **mais** conteúdo de fontes não confiáveis.
+- As opiniões políticas e a polarização **não mudaram** de forma perceptível.
+
+**Para discutir:** isso inocenta o algoritmo? Pensem no que três meses podem **não** mostrar, e em quem mais influencia uma opinião.
+
+::: {.legenda-figura}
+Fonte: GUESS, A. et al. How do social media feed algorithms affect attitudes and behavior in an election campaign? *Science*, v. 381, 2023. Estudo feito em parceria com a Meta.
+:::
+
+## Atividade: você programa a lista
+
+**Em duplas (8 min).** Só aparecem os **três** com maior nota. Quais são, em cada regra?
+
+| Vídeo (notas de 0 a 10) | Clique | “Valeu a pena” |
+|:--------------------------------------------|:-------:|:-------:|
+| A. Briga entre dois influenciadores | 9 | 3 |
+| B. Aula de violão para iniciantes | 4 | 9 |
+| C. Boato sobre a merenda da escola | 8 | 2 |
+| D. Os gols da rodada | 7 | 7 |
+| E. O que a Câmara de Varginha votou ontem | 3 | 8 |
+
+**Regra 1:** o clique. **Regra 2:** o “valeu a pena”. **Regra 3:** a soma dos dois.
+
+**Depois:** que regra vocês usariam? Quem **perde** com ela?
+
+::: {.legenda-figura}
+Vídeos e notas fictícios, criados para a disciplina.
+:::
+
+## A mesma lista, três donos
+
+| | 1º | 2º | 3º | Ficaram de fora |
+|:-------------------------|:--------:|:--------:|:--------:|:-----------------------|
+| **1. Clique** | A (9) | C (8) | D (7) | Violão e Câmara |
+| **2. Valeu a pena** | B (9) | E (8) | D (7) | Briga e boato |
+| **3. Soma** | D (14) | B (13) | A (12) | Câmara e boato |
+
+- Os vídeos são os mesmos. Mudou **o que alguém decidiu medir**.
+- **Nenhuma regra é neutra.** A ordem de chegada também é uma escolha: favorece quem posta mais.
+
+**Para discutir:** quem deveria escolher a regra: a empresa, a lei ou **você**?
+
+# Influenciar ou manipular? {background-color="#08292a"}
+
+## Três jeitos de mover alguém
+
+| | O que faz | Você percebe? | Exemplo |
+|:--------------|:-------------------------------|:---------------:|:-----------------------------|
+| **Persuadir** | Dá motivos para você avaliar | Sim | “Este curso tem nota alta. Veja a avaliação.” |
+| **Coagir** | Tira as outras opções | Sim | “Ou aceita, ou perde a conta.” |
+| **Manipular** | Explora um ponto fraco **sem você notar** | Em geral, não | Oferecer empréstimo na hora do desespero |
+
+Quem persuade e quem coage **mostra a cara**. Quem manipula precisa que você **não veja**.
+
+::: {.legenda-figura}
+Fonte: SUSSER, D.; ROESSLER, B.; NISSENBAUM, H. Technology, autonomy, and manipulation. *Internet Policy Review*, v. 8, 2019. Os exemplos são meus.
+:::
+
+## Por que manipular é errado
+
+Para esses autores, o dano principal está no **modo como você decide**, e não no resultado.
+
+- Ser livre é agir por motivos que você **reconhece como seus**.
+- A manipulação põe motivos de **outra pessoa** no lugar, sem avisar.
+- Por isso, ela é um problema **mesmo quando o resultado é bom**.
+
+**Para reconhecer:** se a pessoa **soubesse**, ainda funcionaria? Aquilo mira um **motivo** ou uma **fraqueza**?
+
+**Para discutir:** um aplicativo de saúde faz você sentir culpa para que caminhe mais. Pode?
+
+::: {.legenda-figura}
+Com base em SUSSER, ROESSLER e NISSENBAUM, 2019. As perguntas são minhas.
+:::
+
+## Atividade: de que lado da linha?
+
+**Em duplas (7 min).** É **persuasão**, **coação** ou **manipulação**? Que detalhe decidiu?
+
+1. O banco avisa: “Você gastou 30% a mais neste mês.”
+2. O jogo nota que você vai parar e, **só então**, deixa você ganhar.
+3. “Instale o aplicativo que localiza você, ou será demitido.”
+4. Uma loja mostra “restam 2 unidades”, e **não é verdade**.
+5. Um vídeo pede sangue e mostra o estoque do hemocentro.
+
+**Depois:** mudem **uma coisa** no caso 2 para ele ser aceitável.
+
+::: {.legenda-figura}
+Situações fictícias, criadas para a disciplina.
+:::
+
+## O que cada caso pode mostrar
+
+| Caso | Leitura possível |
+|:------------------|:---------------------------------------------------------------|
+| 1. Banco | **Persuasão**: dá um fato, e você decide |
+| 2. Jogo | **Manipulação**: mira a vontade de continuar, e só funciona escondido |
+| 3. Localização | **Coação**: às claras, mas sem opção de verdade |
+| 4. Estoque falso | **Manipulação** por mentira: fabrica a pressa |
+| 5. Hemocentro | **Persuasão**, se o estoque for real. Emocionar não é enganar |
+
+**Repare:** no caso 1, bastaria o banco oferecer **um empréstimo** logo abaixo do aviso para a resposta ficar mais difícil.
+
+::: {.legenda-figura}
+Leituras minhas, para comparar com as das duplas.
+:::
+
+# Quando o que está em jogo é o voto {background-color="#08292a"}
+
+## O botão “Eu votei”
+
+**Estados Unidos, 2 de novembro de 2010.** O Facebook mostrou a 60 milhões de pessoas um botão “Eu votei”, com fotos de **amigos** que já tinham clicado.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+340 mil
+:::
+votos a mais, na estimativa do estudo.
+:::
+::: {.column width="66%"}
+- **Sem os amigos**, o lembrete não teve efeito no voto.
+- Em cada pessoa, o efeito foi mínimo: **0,39 ponto percentual**.
+:::
+::::
+
+**Para discutir:** ninguém pediu voto para candidato. Há problema?
+
+::: {.legenda-figura}
+Fonte: BOND, R. et al. A 61-million-person experiment in social influence and political mobilization. *Nature*, v. 489, 2012.
+:::
+
+## O poder de escolher quem vê
+
+O'Neil conta esse caso no capítulo que vocês leram. O alerta dela é sobre o **poder**: a empresa poderia abusar, e **seria difícil perceber**.
+
+Imagine o botão **só** em bairros que votam num partido. Cada pessoa veria apenas um lembrete simpático.
+
+**Microdirecionamento** (em inglês, *microtargeting*) é mandar a cada grupo a mensagem calculada para ele.
+
+**Para discutir:** um candidato promete ônibus a um bairro e menos impostos a outro. O que muda quando **ninguém vê** o que ele disse aos outros?
+
+::: {.legenda-figura}
+Com base em O'NEIL, *Algoritmos de destruição em massa*, cap. 10. As duas situações são fictícias e minhas.
+:::
+
+## O robô que conversa com o eleitor
+
+Em **2025**, um estudo pôs eleitores para conversar com um *chatbot* que **defendia um candidato**.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+≈ 10
+:::
+pontos de mudança em eleitores do lado oposto, no Canadá e na Polônia.
+:::
+::: {.column width="66%"}
+- Nos Estados Unidos, o efeito foi menor: até **3,9** pontos, numa escala de 100.
+- Ele era **educado** e citava **fatos**, nem todos verdadeiros.
+- **Cuidado:** era um teste, e todos sabiam que era uma IA.
+:::
+::::
+
+**Para discutir:** é **persuasão**? E se ninguém soubesse que era uma IA?
+
+::: {.legenda-figura}
+Fontes: LIN, H. et al. Persuading voters using human–artificial intelligence dialogues. *Nature*, 2025; Cornell University, dez. 2025.
+:::
+
+## Aconteceu aqui: as eleições de 2026
+
+O Tribunal Superior Eleitoral (TSE) regulou o uso de IA na campanha:
+
+| A regra | O que ela protege |
+|:-------------------------------------------------------|:---------------------------------|
+| Avisar que o conteúdo foi **feito ou alterado** por IA | Saber o que se está vendo |
+| Proibir ***deepfake*** para favorecer ou prejudicar candidato | Não ser enganado |
+| Nada **novo** com voz ou imagem de candidato feita por IA, de **72 h antes** a 24 h depois do voto | Ter tempo de desmentir |
+| *Chatbot* não pode **recomendar** nem ranquear candidatos | Decidir por conta própria |
+
+**Repare:** as regras protegem também **a sua escolha**.
+
+::: {.legenda-figura}
+Fonte: TSE, Resolução nº 23.610/2019, com as mudanças da Resolução nº 23.755/2026, arts. 9º-B, 9º-C e 28. Resumo meu. A terceira vale também para outras pessoas públicas.
+:::
+
+## A regra no papel e na tela
+
+Em **agosto de 2026**, o site *Tecnoblog* pediu a três *chatbots* que comparassem os candidatos à Presidência.
+
+- **Dois** deram notas. O **terceiro** pôs os candidatos em ordem.
+- Bastava mudar o **tema** da pergunta, e **a ordem mudava**.
+- A regra vale **mesmo que o usuário peça** a recomendação.
+
+**Para discutir:**
+
+1. Se você **pediu**, proibir a resposta protege ou limita a sua liberdade?
+2. O que a mudança de ordem diz sobre o robô?
+
+::: {.legenda-figura}
+Fonte: *Tecnoblog*, 21/08/2026. Teste de um repórter. A reportagem não traz a resposta das empresas.
+:::
+
+## Atividade: recomendar candidatos?
+
+O TSE também **proíbe** as redes de recomendar perfis oficiais de campanha. Um partido foi ao Supremo contra a regra.
+
+**Metade da sala defende cada lado (10 min).** Deem **dois argumentos**.
+
+:::: {.columns}
+::: {.column width="50%"}
+**“A regra deve ficar.”**
+
+Quem confere se o algoritmo favorece um lado?
+:::
+::: {.column width="50%"}
+**“A regra deve cair.”**
+
+Como um candidato pouco conhecido chega a quem não o segue?
+:::
+::::
+
+**Para fechar:** há uma regra **melhor** do que proibir ou liberar?
+
+::: {.legenda-figura}
+Fontes: TSE, Resolução nº 23.610/2019, art. 28; CNN Brasil, dez. 2026. Em julgamento desde 18/12/2026. O relator votou por manter a regra.
+:::
+
+# O dever que vai além da lei {background-color="#08292a"}
+
+## Cumprir a lei basta?
+
+Para Floridi, a lei é como a regra de um jogo: diz que jogadas são **permitidas**, e não quais são **boas**.
+
+| | Ética que **faz** a lei | Ética que vai **além** da lei |
+|:-------------------|:------------------------------|:-------------------------------|
+| **Nome em inglês** | *Hard ethics* | *Soft ethics* |
+| **Quando age** | Antes: cria ou muda a regra | Depois: a regra já é cumprida |
+| **Pergunta** | Esta lei é justa? | O que mais **devo** fazer? |
+| **Exemplo** | Lutar pelo fim da escravidão | Avisar de um risco que a lei não obriga a contar |
+
+**Cuidado:** a segunda **não substitui** a lei. Lembre o discurso vazio da aula 4.
+
+::: {.legenda-figura}
+Fonte: FLORIDI, L. Soft ethics and the governance of the digital. *Philosophy & Technology*, v. 31, 2018. Tradução e exemplos meus.
+:::
+
+## Quem deve o quê?
+
+| Quem | Um dever que está na lei | Um dever que vai além |
+|:---------------------|:--------------------------------|:-------------------------------------|
+| **A empresa** | Não usar perfis para vender a crianças | Medir se o produto faz mal, e **contar** |
+| **O governo** | Informar para que usa os seus dados | Perguntar antes a quem será afetado |
+| **Quem programa** | Proteger os dados que acessa | **Dizer** quando algo parece errado |
+| **Quem usa** | Não expor a imagem dos outros | Conferir antes de **compartilhar** |
+
+Direitos e deveres são dois lados da mesma relação: o seu direito de não ser enganado é o **dever** de alguém.
+
+**Para discutir:** de quem é o dever quando a lei **ainda não existe**?
+
+::: {.legenda-figura}
+Fontes da segunda coluna: Lei nº 15.211/2025, art. 22; LGPD, arts. 23, I, e 46; Constituição, art. 5º, X. A terceira coluna é minha.
+:::
+
+## Atividade: a reunião de segunda
+
+Você trabalha num aplicativo de vídeos. Um teste mostrou que destacar vídeos de **briga** aumenta em **12%** o tempo de uso. Nas pesquisas, as pessoas dizem sair **mais irritadas**. Nada disso é proibido. Seu chefe quer lançar **hoje**.
+
+**Em grupos de três ou quatro (8 min):**
+
+1. A **lei** permite. E o **dever**? Use uma lente da aula 2.
+2. Que **alternativa** vocês propõem?
+3. Escrevam o que diriam ao chefe, em **até três frases**.
+
+**Com a turma:** cada grupo lê as frases. Qual delas o chefe **ouviria**?
+
+::: {.legenda-figura}
+Caso fictício, criado para a disciplina.
+:::
+
+## Como dizer não numa reunião
+
+| Em vez de… | Prefira… |
+|:-----------------------------------|:---------------------------------------------------------|
+| “Isso é antiético.” | “As pessoas saem mais irritadas. Isso está na **nossa** pesquisa.” |
+| “Não vou fazer.” | “Proponho testar com o ‘valeu a pena’ junto do tempo.” |
+| “Ninguém me ouviu.” | Registrar a objeção **por escrito** |
+
+**Um teste rápido, antes de lançar:**
+
+- Eu contaria aos usuários, **com todas as letras**, o que isto faz?
+- Eu aceitaria que fizessem isto com **alguém da minha família**?
+- Se der errado, quem paga, e **quem responde**?
+
+::: {.legenda-figura}
+Sugestões minhas. Quem responde é o tema da aula 13.
+:::
+
+# Seminário {background-color="#08292a"}
+
+## A análise ética de um sistema real
+
+Em grupos de **até quatro**, escolham um sistema **real** que use dados ou IA para **decidir sobre pessoas**, de preferência no Brasil. Vale **3,0 pontos**.
+
+1. O que o sistema faz, quem o usa e **quem é afetado**?
+2. Que dados ele usa, e as pessoas **sabem** disso?
+3. Que princípios estão em jogo? Quais entram em **conflito**?
+4. Que **direitos** a LGPD dá às pessoas afetadas?
+5. **Quem responde** se o sistema errar?
+6. O que o grupo recomenda: **manter**, **mudar** ou **abandonar**?
+
+## Como escolher o tema
+
+:::: {.columns}
+::: {.column width="46%"}
+**Algumas sugestões**
+
+- reconhecimento facial em estádios
+- pontuação de crédito
+- seleção de currículos
+- corridas e entregas
+- vídeos para crianças
+- diagnóstico médico
+
+:::
+::: {.column width="54%"}
+**Três testes**
+
+- **Tem nome:** “o sistema X, usado por Y”, e não “a IA na saúde”.
+- **Tem fontes:** vocês acham duas ou três confiáveis.
+- **Tem conflito:** duas pessoas sensatas podem discordar.
+:::
+::::
+
+Outro tema? Pode, combinado comigo. A lista está no site.
+
+## Datas e critérios
+
+| Quando | O que acontece |
+|:------------------------------|:-------------------------------------------------------|
+| **Hoje a 07/11** | Grupo, tema, fontes e pergunta central (3h20) |
+| **17/11 a 05/12** | Roteiro, slides e ensaio (1h40 por semana) |
+| **06/12 e 13/12** | Apresentações. Os slides vão pelo **Moodle** no dia do grupo |
+
+**O que avalio:** a descrição do sistema, a análise ética, os direitos e responsabilidades, a recomendação e a apresentação. **Todos falam.**
+
+Pode usar IA, com **declaração** e **verificação**. Tirem dúvidas **a qualquer momento**.
+
+**Agora (3 min):** formem o grupo e anotem os contatos.
+
+# Prévia da autoavaliação {background-color="#08292a"}
+
+## Hoje não vale nota
+
+**Sozinho, por escrito (8 min).** O texto fica com você.
+
+1. Se o semestre acabasse **hoje**, que nota de **0 a 1,0** você se daria?
+2. Escreva **três fatos** que a sustentam:
+   - a sua participação nas aulas;
+   - o seu cuidado com os exercícios 1 e 2;
+   - como você usou IA neles, e se **declarou**.
+3. O que você **mudaria** até dezembro?
+
+::: {.callout-important appearance="simple"}
+**No fim do semestre, avalio a justificativa, e não a nota que você se deu.** Reconhecer uma falha com franqueza não tira ponto.
+:::
+
+## Releia como se fosse de outra pessoa
+
+| Se você escreveu… | Falta… | Tente… |
+|:-----------------------------|:---------------|:------------------------------------------|
+| “Participei bastante.” | Evidência | “Falei nas aulas 3 e 7. Na 9, defendi a revisão humana.” |
+| “Fui mal na prova. Nota 1,0.” | Coerência | Explicar por que a nota é essa **mesmo assim** |
+| “Vou me esforçar mais.” | Reflexão | “Deixei as leituras para o domingo. Vou ler na quarta.” |
+
+**Você tem sete aulas** para mudar o que não gostou de ler. É para isso que serve a prévia.
+
+Guarde o texto. A versão final é entregue na **aula 18 (15/12)** e inclui a sua parte no seminário.
+
+::: {.legenda-figura}
+Frases fictícias, escritas para a disciplina. Os três critérios estão na página Avaliação do site.
+:::
+
+## O que fica de hoje
+
+- Uma recomendação mostra o que alguém **decidiu medir**. Nenhuma ordem é neutra.
+- **Persuadir** dá motivos. **Manipular** explora uma fraqueza sem você notar.
+- Um efeito pequeno em cada pessoa pode ser **enorme** em escala.
+- A lei diz o que é permitido. O **dever** pergunta o que mais é certo fazer.
+
+**Na próxima aula (08/11):** a IA generativa escreve, resume e responde. Quem é o **autor**? E quando ela inventa? Não há aula na segunda 01/11.
+
+## Para casa
+
+No mínimo **3h20**, até 07/11. São duas semanas, por causa do recesso:
+
+- **Formar o grupo** e escolher o sistema que vocês vão analisar (40 min).
+- **Buscar e ler** duas ou três fontes sobre ele (2h).
+- **Definir** com o grupo a pergunta central do seminário (40 min).
+
+::: {.callout-tip appearance="simple"}
+Uma boa pergunta central não se responde com “sim” ou “não”. Compare: “O reconhecimento facial é ruim?” e “**Em que condições** um estádio poderia usar reconhecimento facial?”
+:::
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>

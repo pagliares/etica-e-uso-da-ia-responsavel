@@ -7,9 +7,11 @@ subtitle: "Seg 08/11/2027 · 19h · Unidade IV · Uso de Dados Pessoais e Respon
 
 Autoria, verificação, dados pessoais em *prompts* e declaração de uso nos estudos e no trabalho.
 
+**Base da aula:** Resolução CGD nº 02/2025, da UNIFAL-MG; Resolução CNE/CP nº 1/2026; Portaria CNPq nº 2.664/2026; Lei nº 9.610/1998, art. 11.
+
 ## Materiais
 
-Vou publicar os slides aqui antes da aula.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-12-slides.pdf"}
 
 ## Entregas
 

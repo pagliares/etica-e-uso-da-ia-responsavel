@@ -11,7 +11,7 @@ Recomendação, eleições e autonomia; o dever que vai além da lei.
 
 ## Materiais
 
-Vou publicar os slides aqui antes da aula.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-11-slides.pdf"}
 
 ## Entregas
 
