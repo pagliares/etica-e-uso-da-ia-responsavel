@@ -1,0 +1,80 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 10 · Prova"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Prova {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 10
+:::
+
+## Antes de começar
+
+- Sobre a mesa: **caneta**, lápis, borracha e um **documento com foto**.
+- Celular, relógio inteligente, fones e computador: **desligados** e guardados na mochila.
+- A prova é **individual**, sem consulta e sem IA.
+- Escreva o seu nome em **todas as folhas**.
+
+::: {.callout-note appearance="simple"}
+Precisa de letra maior, de mais tempo ou de outro lugar para sentar? **Fale comigo agora.**
+:::
+
+## A prova
+
+Das **19h10 às 20h40**: 90 minutos.
+
+| Parte | O que pede | Pontos | Tempo sugerido |
+|:------------------------------|:------------------------------|:-----:|:-------:|
+| **1. Questões curtas** | Aplicar uma ideia | 4 | 30 min |
+| **2. Um sistema que decide** | Contar, explicar, apontar direitos | 3 | 25 min |
+| **3. Um dilema** | Defender uma posição | 3 | 25 min |
+| **Reler** | | | 10 min |
+
+- Comece pela parte que você **sabe melhor**.
+- Travou? Passe adiante e volte depois.
+
+## Como responder
+
+**Posição + fato do caso + ideia da aula.** No dilema, some o **melhor argumento contrário**.
+
+- **Use o caso.** Definição copiada, sem ligação com a situação, vale pouco.
+- **Não há posição certa** no dilema. Eu avalio a **justificativa**.
+- Não lembra o número do artigo? **Diga o que a lei garante.** Isso basta.
+- Faltou um dado no enunciado? Escreva o que você **supôs** e siga.
+- Na conta, **mostre os passos**.
+
+## Boa prova! {.center}
+
+**Término: 20h40**
+
+Dúvida sobre o enunciado? Levante a mão. Eu esclareço a **pergunta**, e não a resposta.
+
+Ao terminar, releia, confira o nome em todas as folhas e entregue **em silêncio**.
+
+## Depois da prova
+
+No mínimo **1h40** em casa, até 24/10:
+
+- **Ler** o capítulo 10 de O'Neil, sobre a vida cívica (1h).
+- **Observar** por alguns dias o que um aplicativo **recomenda** a você e anotar o que ele parece **supor** (40 min).
+
+**Na próxima aula (25/10):** quem escolhe o que você vê? Vamos falar de recomendação, eleições e liberdade. Também lanço o **seminário** e fazemos uma prévia da autoavaliação, sem nota.
+
+## Até a próxima aula {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>

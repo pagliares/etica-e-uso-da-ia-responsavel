@@ -9,7 +9,7 @@ Conteúdo das aulas 2 a 9.
 
 ## Materiais
 
-Nesta aula não há materiais.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-10-slides.pdf"}
 
 ## Entregas
 
