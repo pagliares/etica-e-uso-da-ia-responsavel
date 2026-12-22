@@ -22,6 +22,10 @@ A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no 
 - **Aula 5 (O'Neil cap. 4):** conferir no livro se o caso da rede Corinthian aparece como nos slides, que usam a ProPublica e a Procuradoria-Geral da Califórnia.
 - **Aula 5 (farmácias):** a condenação da RaiaDrogasil é de primeira instância, e o resultado do processo na ANPD só aparece na versão da empresa. Rever antes do semestre.
 - **Aula 6 (Kearns e Roth cap. 1):** comparar com o livro os casos do governador e da Netflix, o k-anonimato e a regra da moeda.
+- **Aula 7 (Pinheiro caps. 4 e 6):** os slides partem do texto da LGPD, e não do livro. Comparar os comentários da autora aos arts. 5º, 7º, 8º, 11 e 14.
+- **Aula 7 (íris):** a ação do Ministério Público de São Paulo é de julho de 2026, e a fiscalização da ANPD não tinha decisão final conhecida. Rever antes do semestre.
+- **Aula 8 (O'Neil introdução e cap. 1):** comparar com o livro o modelo do jantar, o beisebol, as três perguntas e o caso da professora, que os slides contam pelo *Washington Post*.
+- **Aula 8 (Floridi cap. 7):** os seis problemas vêm do artigo de Tsamados e outros (2021), do qual Floridi é coautor. Comparar com o capítulo.
 - **O'Neil:** os capítulos foram conferidos na edição em inglês. Falta conferir a edição brasileira.
 - **Aula 12 (IA generativa):** escolher as fontes. Nenhuma obra da bibliografia é posterior a 2023.
 - **Aula 13 (marco legal da IA):** a Câmara adiou para fevereiro de 2027 a votação do PL 2338/2023. Rever antes do semestre.

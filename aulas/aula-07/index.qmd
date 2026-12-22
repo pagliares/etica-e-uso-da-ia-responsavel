@@ -11,7 +11,7 @@ Consentimento na LGPD; dados sensíveis; crianças; termos de uso e interfaces q
 
 ## Materiais
 
-Vou publicar os slides aqui antes da aula.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-07-slides.pdf"}
 
 ## Entregas
 

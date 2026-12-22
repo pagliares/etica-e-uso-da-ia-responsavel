@@ -1,0 +1,521 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 08 · Transparência e caixas-pretas"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Transparência e caixas-pretas {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 08
+:::
+
+## Roteiro da aula
+
+- O que é um modelo, e quem escolhe o que entra nele
+- Opacidade, escala e dano: a professora demitida por uma nota
+- Por que a caixa é preta
+- O que significa explicar uma decisão
+- Aconteceu aqui: a sua nota de crédito
+
+## Para começar
+
+**O exercício 2** deve estar no Moodle até o início desta aula.
+
+**Em duplas (8 min).** Comparem o que acharam nas políticas de privacidade:
+
+1. Em que pergunta vocês escreveram **“não encontrei”**?
+2. Alguma política diz que o aplicativo **decide** algo sobre você: o que mostrar, que preço cobrar, quem aceitar?
+3. Se diz, ela explica **como** decide?
+
+Na aula 7, a pergunta era o que a empresa **sabe** de você. Hoje é o que ela **faz** com isso, e se dá para entender.
+
+# O que é um modelo? {background-color="#08292a"}
+
+## O modelo do jantar
+
+Cathy O'Neil conta que tem um modelo na cabeça: o que ela usa para decidir **o jantar da família**.
+
+- **O que entra:** o que há na geladeira, o tempo, o gosto de cada um.
+- **O que sai:** o prato do dia.
+- **O que conta como sucesso:** a família comer bem. **Quem decidiu isso foi ela.** Para as crianças, sucesso talvez fosse sobremesa.
+
+Um **modelo** é isto: uma versão simplificada de algo do mundo, usada para prever ou decidir. 
+
+::: {.legenda-figura}
+Fonte: O'NEIL, *Algoritmos de destruição em massa*, cap. 1. Resumo meu, a partir da edição em inglês. O exemplo da sobremesa é meu.
+:::
+
+## Opiniões dentro da matemática
+
+Para O'Neil, modelos são **opiniões embutidas em matemática**. Alguém escolheu:
+
+| A escolha | No algoritmo das notas (aula 1) |
+|:------------------------------|:------------------------------------------------|
+| **O que entra** | O histórico da escola |
+| **O que fica de fora** | O esforço do aluno naquele ano |
+| **O que conta como sucesso** | Notas parecidas com as dos anos anteriores |
+
+Todo modelo deixa coisas de fora: um mapa do tamanho da cidade não serviria para nada. O problema é **não saber** o que ficou de fora.
+
+::: {.legenda-figura}
+A expressão é de O'NEIL, cap. 1, em tradução minha. O quadro e a comparação com o mapa são meus.
+:::
+
+## Atividade: o modelo do bom colega
+
+**Em grupos de três ou quatro (10 min).** Vocês vão criar um modelo que escolhe **com quem fazer o seminário**, só com dados que dá para medir.
+
+1. Escolham **três dados** de entrada.
+2. O que conta como **sucesso**: a nota, a amizade, aprender mais?
+3. Que **ótimo colega** o modelo de vocês rejeitaria? Por quê?
+
+**Com a turma:** cada grupo lê os três dados. Os outros tentam adivinhar o que o grupo **valoriza**.
+
+::: {.legenda-figura}
+Descrevam situações, e não colegas da turma.
+:::
+
+## Um modelo saudável
+
+O'Neil elogia os modelos do **beisebol**, que preveem o desempenho de jogadores. O que eles têm de bom?
+
+| | No beisebol | Num modelo perigoso |
+|:----------------|:-------------------------------|:------------------------------------|
+| **Os dados** | São públicos | Ninguém sabe quais são |
+| **O que medem** | O próprio jogo | Algo parecido, como o bairro |
+| **O erro** | Aparece no jogo seguinte, e o modelo muda | Ninguém volta para conferir |
+
+**Lembre a aula 3:** o banco nunca descobre se errou ao negar um pedido, porque aquela pessoa não teve a chance de pagar.
+
+::: {.legenda-figura}
+Fonte da coluna do beisebol: O'NEIL, cap. 1. A terceira coluna resume a crítica dela, com exemplos meus.
+:::
+
+# Opacidade, escala e dano {background-color="#08292a"}
+
+## Três perguntas
+
+Para O'Neil, um modelo vira uma **arma de destruição em massa** quando junta três coisas:
+
+| | A pergunta | Sinal de alerta |
+|:-----------------|:-------------------------------------|:-------------------------------------|
+| **Opacidade** | Eu sei como funciona? | “O cálculo é confidencial” |
+| **Escala** | Quantas pessoas atinge? | O mesmo modelo em todo o país |
+| **Dano** | Prejudica a vida de alguém? | Perder o emprego ou a vaga |
+
+- O modelo do jantar é um pouco opaco, mas **só atinge uma família**.
+- Um modelo pode ajudar muita gente e **ainda assim** ser perigoso para quem ele prejudica.
+
+::: {.legenda-figura}
+Fonte: O'NEIL, cap. 1. As perguntas estão simplificadas, e os sinais de alerta são meus.
+:::
+
+## A professora demitida
+
+**Washington, 2011.** Sarah Wysocki dava aula para o 5º ano. Quem observou as aulas dela deu uma boa nota: **3,2 de 4**.
+
+:::: {.columns}
+::: {.column width="32%"}
+::: {.numero-grande}
+50%
+:::
+da avaliação vinha de um modelo.
+:::
+::: {.column width="68%"}
+- O modelo previa a nota da turma. A diferença era o **“valor” da professora**.
+- Em leitura, a previsão era 59, e a média foi **54,2**.
+- Ela foi demitida, como outros **205** professores mal avaliados naquele ano.
+:::
+::::
+
+**Antes de seguir:** por que uma turma vai pior do que o previsto?
+
+::: {.legenda-figura}
+Fonte: *The Washington Post*, “‘Creative … motivating’ and fired”, mar. 2012. O'Neil conta este caso na introdução do livro.
+:::
+
+## A pista que o modelo não viu
+
+O modelo previa a nota a partir dos **anos anteriores**. E se as notas anteriores estivessem infladas?
+
+- **14 dos 25** alunos vinham de uma mesma escola, suspeita por ter muitas respostas **apagadas** nos testes de 2010.
+- Se houve fraude, a previsão ficou alta demais, e a professora seguinte **pagou a conta**.
+
+:::: {.columns}
+::: {.column width="50%"}
+**A professora**
+
+Recorreu e perdeu: a suspeita de fraude não cabia no recurso.
+:::
+::: {.column width="50%"}
+**A rede de ensino**
+
+Havia indícios, mas **não prova** de fraude. Manteve a avaliação.
+:::
+::::
+
+::: {.legenda-figura}
+Fonte: *The Washington Post*, mar. 2012. Ela logo foi contratada por outra rede, no estado vizinho.
+:::
+
+## Quem discorda de O'Neil
+
+- Um texto publicado pela Mathematica, instituto de pesquisa, lembra que o sistema usava **várias medidas**, e não só o modelo.
+- Avaliadores de fora também **assistiam às aulas**. Se as duas medidas brigassem sempre, a rede perceberia.
+- O autor cita pesquisas em que o ensino na cidade **melhorou** no período.
+
+**Para discutir:** suponha que o sistema tenha melhorado as escolas **na média**. Isso responde à professora que pode ter sido demitida por engano?
+
+::: {.legenda-figura}
+Fonte: Mathematica, *Beware Hyped Claims of WMD*. É o argumento contrário que o roteiro da aula 2 pede. A pergunta é minha.
+:::
+
+## Atividade: dê a nota ao sistema
+
+**Em grupos de três ou quatro (10 min).** Deem **0** (não), **1** (um pouco) ou **2** (muito) em cada coluna:
+
+| O sistema | Opacidade | Escala | Dano |
+|:---------------------------------------------|:-------:|:-------:|:-------:|
+| 1. O modelo que avaliava os professores | | | |
+| 2. A lista de vídeos sugeridos para você | | | |
+| 3. O corretor ortográfico do celular | | | |
+| 4. O sorteio de vagas numa creche | | | |
+
+**Depois:** em qual deles o grupo **mais discordou**? O sorteio é fácil de entender. Isso basta para ser **justo**?
+
+::: {.legenda-figura}
+Os itens 2 a 4 são exemplos genéricos, escolhidos para a disciplina.
+:::
+
+## Quando ninguém consegue conferir
+
+::::: {style="font-size: 0.92em;"}
+**Houston, 2017.** Avaliados por um modelo parecido, professores foram à Justiça.
+
+- A fórmula era **segredo comercial**. Ninguém **conseguia refazer** a conta.
+- O juiz comparou o sistema a um **castelo de cartas**: um erro numa nota podia mexer em todas.
+- Ele deixou o processo seguir: sem conferir a nota, o professor **não tem como se defender**.
+
+No acordo, a rede desistiu de demitir com base em notas que **não se podem verificar**.
+:::::
+
+::: {.legenda-figura}
+Fontes: *Houston Federation of Teachers v. Houston ISD*, decisão de 04/05/2017; *Education Week*, 26/10/2017. O juiz rejeitou outros pedidos dos professores.
+:::
+
+# Por que a caixa é preta {background-color="#08292a"}
+
+## Três motivos diferentes
+
+![](caixa-preta.svg){fig-alt="Dados entram numa caixa-preta e sai uma decisão. A caixa pode ser preta por três motivos: é segredo, falta formação para entender ou ela é complexa demais até para especialistas." width="90%"}
+
+Cada motivo pede uma **solução diferente**. Publicar o código resolve o primeiro, mas não os outros dois.
+
+::: {.legenda-figura}
+Fonte dos três motivos: BURRELL, J. How the machine ‘thinks’. *Big Data & Society*, 2016. Desenho feito para a disciplina.
+:::
+
+## Que remédio para cada motivo?
+
+| O motivo | Um remédio possível | O que ele não resolve |
+|:-------------------------|:-------------------------------|:-------------------------------|
+| **É segredo** | Auditoria por alguém de fora, com sigilo | A pessoa afetada continua sem ver |
+| **Falta formação** | Explicação em linguagem comum | Simplificar pode esconder um erro |
+| **É complexa demais** | Usar um modelo mais simples | Às vezes, ele erra mais |
+
+**Para discutir:** a empresa diz que, se abrir a fórmula, os clientes vão **trapacear** e os concorrentes vão **copiar**. Em que casos esse argumento vale? E quando a decisão é sobre o **emprego** de alguém?
+
+::: {.legenda-figura}
+Quadro meu, a partir dos três motivos de Burrell.
+:::
+
+## Seis problemas éticos dos algoritmos
+
+Floridi e colegas organizaram a discussão em **seis problemas**. A opacidade é um deles:
+
+| O problema | Em uma frase |
+|:---------------------------------|:------------------------------------------------------|
+| **Prova inconclusiva** | Achou uma coincidência e agiu como se fosse causa |
+| **Prova inacessível** | Ninguém consegue examinar: é a **opacidade** |
+| **Prova enganosa** | Os dados já vieram distorcidos |
+| **Resultado injusto** | Um grupo perde mais do que outro |
+| **Efeito transformador** | Muda o que as pessoas veem e escolhem |
+| **Falta de rastro** | Não se acha quem responde |
+
+**Com a turma:** quais deles aparecem no caso da professora?
+
+::: {.legenda-figura}
+Fonte: TSAMADOS, A. et al. (com FLORIDI, L.). The ethics of algorithms: key problems and solutions. *AI & Society*, 2021. Tradução e frases minhas.
+:::
+
+## Mostrar tudo também esconde
+
+**Transparência não é despejar informação.** Lembre a política de privacidade da aula 7: estava tudo lá, e ninguém leu.
+
+:::: {.columns}
+::: {.column width="50%"}
+**Parece transparente**
+
+- 40 páginas de termos técnicos
+- O código, sem dizer para que serve
+- “Usamos diversos fatores”
+:::
+::: {.column width="50%"}
+**É transparente**
+
+- O que pesou **na sua** decisão
+- O que o sistema **não** consegue fazer
+- Com quem falar para **contestar**
+:::
+::::
+
+Para Floridi, a transparência **torna possíveis** outras práticas éticas, como cobrar e corrigir. Malfeita, ela **atrapalha**.
+
+::: {.legenda-figura}
+A ideia é de TURILLI, M.; FLORIDI, L., 2009, citada em TSAMADOS et al., 2021. Os exemplos são meus.
+:::
+
+# O que é explicar uma decisão? {background-color="#08292a"}
+
+## Explicar para quem?
+
+A mesma decisão pede explicações diferentes. Um crédito negado, por exemplo:
+
+| Quem pergunta | O que precisa saber |
+|:------------------------------|:-----------------------------------------------------|
+| **A pessoa afetada** | Por que **eu**? O que posso fazer? |
+| **Quem usa o sistema** | Quando devo **desconfiar** do resultado? |
+| **Quem criou o modelo** | O modelo aprendeu a coisa **certa**? |
+| **Quem fiscaliza** | Ele trata **grupos** de forma desigual? |
+
+Na aula 4, a explicabilidade juntava duas perguntas: **como funciona** e **quem responde**. Agora entra uma terceira: **para quem** é a explicação.
+
+::: {.legenda-figura}
+Quadro meu.
+:::
+
+## Lobo ou *husky*?
+
+Um modelo separa fotos de **lobos** e de ***huskies***, cães muito parecidos com eles. Pesquisadores mostraram **dez respostas** dele a **27 alunos** de pós-graduação que já tinham estudado aprendizado de máquina.
+
+- Oito estavam certas.
+- Um dos dois erros: um *husky* **na neve**, que o modelo chamou de lobo.
+
+**Com a turma:** vocês confiariam nesse modelo? O que ele pode estar olhando?
+
+::: {.legenda-figura}
+Fonte: RIBEIRO, M. T.; SINGH, S.; GUESTRIN, C. “Why Should I Trust You?”. *KDD*, 2016.
+:::
+
+## Era a neve
+
+O defeito foi **de propósito**: nas 20 fotos de treino, todo lobo estava na neve, e nenhum *husky* estava.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+10 → 3
+:::
+dos 27 alunos confiavam no modelo, **antes** e **depois** da explicação.
+:::
+::: {.column width="66%"}
+- A explicação destacava **as partes da foto** que pesaram: o fundo, e não o animal.
+- Acertar **não prova** que o motivo é bom.
+:::
+::::
+
+**Para pensar:** o que seria “a neve” na escolha de candidatos a emprego?
+
+::: {.legenda-figura}
+Fonte: RIBEIRO; SINGH; GUESTRIN, 2016.
+:::
+
+## Uma explicação que mostra a saída
+
+::::: {style="font-size: 0.89em;"}
+> “O empréstimo foi negado porque a sua renda anual era de 30 mil libras. **Se fosse de 45 mil**, o empréstimo teria sido oferecido.”
+
+A explicação **contrafactual** diz o que precisaria ser **diferente**, sem abrir a caixa-preta. Ela ajuda a:
+
+- **entender** a decisão;
+- **contestar** um dado errado;
+- **agir** para conseguir depois.
+
+**Cuidado:** ela não diz se a **regra** é justa. “Se morasse em outro bairro” também é contrafactual.
+:::::
+
+::: {.legenda-figura}
+Fonte: WACHTER, S.; MITTELSTADT, B.; RUSSELL, C. Counterfactual Explanations Without Opening the Black Box, 2017. Tradução minha; o bairro é exemplo meu.
+:::
+
+## Atividade: abra a caixa
+
+::::: {style="font-size: 0.85em;"}
+Uma loja aprova o crediário de quem faz **60 pontos ou mais**. Todos começam com **50**.
+
+:::: {.columns}
+::: {.column width="46%"}
+| A regra | Pontos |
+|:-----------------------------|:----:|
+| Cada parcela atrasada no ano | −15 |
+| Mais de 50% da renda em dívidas | −20 |
+| Cliente há mais de 2 anos | +20 |
+:::
+::: {.column width="54%"}
+| | Atrasos | Dívidas | Cliente há |
+|:-------|:---:|:---:|:---:|
+| **Ana** | 1 | 30% | 3 anos |
+| **Bruno** | 0 | 60% | 5 anos |
+| **Carla** | 0 | 10% | 6 meses |
+:::
+::::
+
+**Em duplas (10 min):**
+
+1. Façam a conta. Quem é aprovado?
+2. Completem, para cada um: “**Se** ____, teria sido aprovado.”
+3. Alguma regra é **injusta**? Com quem?
+:::::
+
+::: {.legenda-figura}
+Modelo e pessoas fictícios. “Dívidas” é a parte da renda já comprometida com elas.
+:::
+
+## O que a conta mostra
+
+**Os três foram negados**, por motivos diferentes:
+
+| | A conta | A explicação |
+|:----------|:----------------------|:------------------------------------------------|
+| **Ana** | 50 − 15 + 20 = **55** | Se não tivesse a parcela atrasada, teria 70 |
+| **Bruno** | 50 − 20 + 20 = **50** | Se devesse até metade da renda, teria 70 |
+| **Carla** | 50 = **50** | Se fosse cliente há mais de 2 anos, teria 70 |
+
+- Ana e Bruno podem **fazer** algo. Carla, que não atrasou nada, só pode **esperar**.
+- Só foi possível discutir a regra de Carla porque ela **estava à vista**.
+
+**Para discutir:** quem costuma não ter histórico?
+
+::: {.legenda-figura}
+Exemplo fictício. As explicações mudam um fator de cada vez.
+:::
+
+## Explicar depois ou já nascer claro?
+
+::::: {style="font-size: 0.96em;"}
+:::: {.columns}
+::: {.column width="50%"}
+**Explicar a caixa-preta**
+
+Um segundo programa tenta explicar o primeiro. É uma **aproximação**, e pode errar o motivo.
+:::
+::: {.column width="50%"}
+**Usar um modelo legível**
+
+A regra está à vista, como na loja ou na árvore da aula 3.
+:::
+::::
+
+Cynthia Rudin defende: em decisões **graves**, use modelos legíveis.
+
+- Para ela, é um **mito** que o modelo mais complicado sempre acerta mais. Em tabelas, a diferença costuma ser pequena.
+- **Cuidado:** em imagem e texto, os complexos costumam ganhar.
+:::::
+
+::: {.legenda-figura}
+Fonte: RUDIN, C. Stop Explaining Black Box Machine Learning Models for High Stakes Decisions. *Nature Machine Intelligence*, 2019. O último item é um comentário meu.
+:::
+
+# Aconteceu aqui: a sua nota de crédito {background-color="#08292a"}
+
+## A nota que talvez você não conheça
+
+Lojas e bancos consultam uma **nota** (o *score*) que estima a chance de cada pessoa pagar as contas.
+
+- Consumidores foram à Justiça contra ela.
+- Em **2014**, o Superior Tribunal de Justiça (STJ) decidiu: a nota é **permitida** e **não precisa** do seu consentimento.
+- Mas há limites: respeitar a **privacidade** e agir com a **máxima transparência**.
+
+**Lembre a aula 7:** aqui, a proteção não vem do seu “sim”. Então precisa vir de **outro lugar**.
+
+::: {.legenda-figura}
+Fonte: STJ, REsp 1.419.697 e 1.457.199, julgados em 12/11/2014, conforme Migalhas. Depois, a LGPD incluiu a proteção do crédito no art. 7º, X.
+:::
+
+## O que dá para saber
+
+:::: {.columns}
+::: {.column width="50%"}
+**Você pode pedir**
+
+As **informações suas** que entraram na conta e as **fontes** delas.
+:::
+::: {.column width="50%"}
+**A empresa pode guardar**
+
+A **fórmula**: o cálculo é segredo empresarial.
+:::
+::::
+
+- Informação **sensível** ou **excessiva** não pode entrar. O relator deu um exemplo: o **time de futebol**.
+- Crédito negado por dado **errado ou velho** pode gerar indenização.
+
+**Para discutir:** sabendo os ingredientes, mas não a receita, dá para **conferir** a nota?
+
+::: {.legenda-figura}
+Fontes: STJ, REsp 1.419.697, conforme Migalhas; Súmula 550 do STJ, de 14/10/2015.
+:::
+
+## Atividade: escreva a explicação
+
+> “Prezada Carla, seu pedido foi negado por política interna de crédito.”
+
+**Em duplas (10 min).** Vocês trabalham na loja. Reescrevam em **até cinco linhas**, com:
+
+- o **motivo** e os **dados** usados, em linguagem comum;
+- o que precisaria ser **diferente**;
+- **quem responde** e como pedir revisão.
+
+**Troquem com outra dupla.** Quem lê é Carla: ela sabe o que fazer?
+
+::: {.legenda-figura}
+Caso fictício. Use a tabela de pontos da atividade anterior.
+:::
+
+## O que fica de hoje
+
+- Um modelo é uma **simplificação**, com escolhas de quem o fez.
+- **Opacidade**, **escala** e **dano**, juntos, tornam um modelo perigoso.
+- A caixa pode ser preta por **segredo**, por **falta de formação** ou por **complexidade**.
+- Uma boa explicação serve a **quem recebe** a decisão: ajuda a entender, contestar e agir.
+
+**Na próxima aula:** e se Carla quiser exigir uma revisão? Vamos ver o que a lei garante a quem foi avaliado por um algoritmo e revisar para a **prova (18/10)**.
+
+## Para casa
+
+No mínimo **1h40**, até 03/10:
+
+- **Ler** o capítulo 1 de O'Neil, sobre o que é um modelo (1h).
+- **Escolher um sistema** que decide sobre pessoas e avaliar a **opacidade**, a **escala** e o **dano** dele (40 min).
+
+::: {.callout-tip appearance="simple"}
+Guarde essa avaliação: ela pode virar o tema do seu **seminário**, que será lançado na aula 11.
+:::
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
