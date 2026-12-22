@@ -21,6 +21,7 @@ ambiente.qmd              como usar o Colab nos dois laboratórios
 referencias.qmd           bibliografia e legislação
 professor.qmd             apresentação do professor
 aulas/aula-NN/index.qmd   página da aula: conteúdo, materiais, entregas, estudo em casa
+aulas/aula-06/laboratorio.ipynb   notebook do laboratório; as tabelas fictícias estão em dados/ (`scripts/gerar-dados-aula-06.py`)
 exercicios/               enunciados dos três exercícios
 projeto/                  enunciado do seminário em grupo
 recursos/                 estilos do site e dos slides, capa e fundos (`scripts/gerar-fundo-slides.py` gera o dos slides)

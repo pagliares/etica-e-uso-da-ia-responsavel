@@ -76,3 +76,12 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Aula 4:** os cinco princípios, aplicados ao algoritmo de saúde estudado por Obermeyer e outros (2019). O discurso ético vazio usa o conselho de ética do Google (2019), do qual Floridi fez parte, e a mudança dos princípios de IA da empresa (2025).
 - As ideias de Floridi vêm de artigos dele com o mesmo conteúdo, citados nos slides. Falta comparar com os capítulos 1, 2, 4 e 5 do livro.
 - O caso do exercício 1 é apresentado na aula 4 como está no enunciado, que continua como rascunho. Se o enunciado mudar, mudar também os slides.
+
+## 2026-12-22 · Slides das aulas 5 e 6 e laboratório
+
+**Em avaliação.** Mesmo formato das aulas anteriores.
+
+- **Aula 5:** três ideias de privacidade (ser deixado em paz, ter controle, respeitar o contexto); o efeito de se saber vigiado; publicidade dirigida e perfis. Os casos brasileiros são as câmeras do metrô de São Paulo (ViaQuatro) e o CPF na farmácia (RaiaDrogasil).
+- **Aula 6:** laboratório com duas tabelas fictícias, em que os alunos reidentificam pessoas, protegem a tabela e encontram a falha que sobra. O caso brasileiro são os microdados do Inep. A privacidade com ruído é feita em sala com moedas.
+- O notebook lê as tabelas da branch `main` no GitHub: só funciona no Colab depois da publicação. Os números citados nos slides vêm dessas tabelas. Se elas mudarem, conferir os slides.
+- Os casos foram conferidos em fontes públicas, citadas nos slides. Falta comparar com O'Neil cap. 4 e Kearns e Roth cap. 1.

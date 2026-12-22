@@ -1,0 +1,425 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 05 · Privacidade e vigilância"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Privacidade e vigilância {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 05
+:::
+
+## Roteiro da aula
+
+- O que é privacidade: três respostas
+- “Quem não deve não teme”?
+- O que se perde quando tudo é registrado
+- Aconteceu aqui: as câmeras do metrô de São Paulo
+- Publicidade dirigida: de rastro a perfil, de perfil a anúncio
+- Aconteceu aqui: o CPF na farmácia
+
+## Para começar
+
+**O exercício 1** deve estar no Moodle até o início desta aula. O sistema daquele caso acompanhava o acesso dos alunos sem avisar. Hoje começamos por aí.
+
+**Em duplas (8 min).** Voltem ao dia de hoje, desde a hora em que acordaram:
+
+1. Listem **cinco registros** que alguém fez de vocês: um pagamento, uma câmera, um aplicativo…
+2. Ao lado de cada um, escrevam **quem guarda** esse registro.
+3. Em quantos deles vocês **escolheram** ser registrados?
+
+Contem só o que quiserem contar.
+
+# O que é privacidade? {background-color="#08292a"}
+
+## Ser deixado em paz
+
+Em **1890**, dois juristas americanos, Samuel Warren e Louis Brandeis, defenderam o direito de **“ser deixado em paz”**.
+
+- O que os preocupava era uma tecnologia nova: a **fotografia**, usada por jornais que expunham a vida das pessoas.
+- **Ajuda a ver:** há uma parte da vida em que ninguém deve entrar sem convite.
+- **Cuidado:** hoje, quase nada do que registram sobre nós exige entrar em casa. Nós mesmos carregamos o aparelho.
+
+::: {.legenda-figura}
+Tradução minha. Fonte: *Privacy*, Stanford Encyclopedia of Philosophy. O último item é um comentário meu.
+:::
+
+## Três respostas
+
+| | Ser deixado em paz | Ter controle | Respeitar o contexto |
+|:---------------|:-----------------------|:-----------------------|:-----------------------|
+| **Ideia** | Há um espaço que é só meu | Eu decido o que sabem de mim | Cada informação tem um lugar certo |
+| **Pergunta** | Alguém invadiu? | Eu pude escolher? | Isto deveria ter saído dali? |
+| **Exemplo** | Ler o diário de alguém | Um aplicativo que não deixa recusar | O exame médico que chega ao chefe |
+| **Pode deixar passar** | O que entregamos sem perceber | A escolha feita sem entender | Costumes que já são injustos |
+
+::: {.legenda-figura}
+A primeira ideia é de WARREN e BRANDEIS, 1890. A segunda aparece na LGPD, art. 2º, II, como “autodeterminação informativa”. A terceira é de NISSENBAUM, H. Privacy as Contextual Integrity. *Washington Law Review*, v. 79, 2004. O quadro e os exemplos são meus.
+:::
+
+## A mesma informação, outro lugar
+
+**Responda com a mão levantada: tudo bem ou não?**
+
+| A informação | Vai para… | E se for para… |
+|:------------------------------|:-----------------------|:------------------------------|
+| Você está com depressão | O seu psicólogo | A empresa onde fez entrevista |
+| Onde você está agora | Quem vem buscar você | Um ex-namorado |
+| Suas notas | A coordenação do curso | O grupo da família |
+| O que você comprou | A loja, para fazer a troca | O seu plano de saúde |
+
+**Para discutir:** a informação é a mesma nas duas colunas. O que mudou?
+
+::: {.legenda-figura}
+Situações fictícias, criadas para a disciplina, a partir da ideia de contexto de Nissenbaum.
+:::
+
+## “Você é a sua informação”
+
+Para Floridi, a informação sobre você não é uma **coisa que você tem**, como um carro. Ela faz parte de **quem você é**.
+
+- Por isso, violar a privacidade parece menos um furto e mais uma **agressão à pessoa**.
+- Um carro roubado pode ser devolvido. Um segredo espalhado, não.
+- Essa ideia muda a pergunta: em vez de “quanto valem os meus dados?”, “o que estão fazendo **comigo**?”.
+
+::: {.legenda-figura}
+Tradução minha. Fonte: FLORIDI, L. The Ontological Interpretation of Informational Privacy. *Ethics and Information Technology*, v. 7, 2005. A comparação com o segredo é minha.
+:::
+
+## Um direito na Constituição
+
+> “é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais.”
+>
+> — Constituição Federal, art. 5º, LXXIX, incluído em 2022
+
+- O mesmo artigo já protegia, desde 1988, a **intimidade**, a **vida privada**, a **honra** e a **imagem** das pessoas (inciso X).
+- São dois direitos vizinhos. Um dado pode não ser íntimo, como o seu CPF, e ainda assim merecer proteção.
+- A lei que cuida dos dados é a **LGPD**, tema da aula 7.
+
+::: {.legenda-figura}
+Fonte: Emenda Constitucional nº 115, de 10/02/2022.
+:::
+
+## “Quem não deve não teme”
+
+**Sozinho (2 min).** Você concorda? Por quê? **Três respostas possíveis:**
+
+- **Privacidade não é esconder crime.** Todos fecham a porta do banheiro.
+- **A regra pode mudar.** O inocente de hoje pode ser usado contra você amanhã.
+- **O registro pode estar errado.** Quem não deve também teme ser confundido com outra pessoa.
+
+**Para discutir:** qual delas convence mais?
+
+::: {.legenda-figura}
+Respostas minhas, para começar a conversa.
+:::
+
+# O que se perde quando tudo é registrado {background-color="#08292a"}
+
+## O olhar que não se vê
+
+Jeremy Bentham, o utilitarista da aula 2, imaginou no século XVIII uma prisão circular, o **panóptico**.
+
+- Da torre central, o vigia pode ver todas as celas.
+- Os presos **não sabem quando** estão sendo observados.
+- Na dúvida, comportam-se **como se** o vigia estivesse sempre lá.
+
+Para o filósofo Michel Foucault, esse é um retrato do poder moderno: quem se sente observado passa a **vigiar a si mesmo**.
+
+**Para discutir:** você já deixou de pesquisar, curtir ou escrever algo pensando em quem poderia ver?
+
+::: {.legenda-figura}
+Fontes: BENTHAM, J. *O panóptico*, 1791; FOUCAULT, M. *Vigiar e punir*, 1975.
+:::
+
+## O efeito de se saber vigiado
+
+Em junho de **2013**, o mundo soube que o governo dos Estados Unidos vigiava a internet em massa.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+30%
+:::
+de queda, aproximadamente, nas visitas a artigos da Wikipédia ligados ao **terrorismo**.
+:::
+::: {.column width="66%"}
+- Ler uma enciclopédia não é crime, mas muita gente parece ter desistido.
+- O pesquisador chama isso de **efeito inibidor** (em inglês, *chilling effect*).
+- **Cuidado:** a queda veio **depois** da notícia, mas outros fatos da época também podem ter pesado.
+:::
+::::
+
+::: {.legenda-figura}
+Fonte: PENNEY, J. Chilling Effects: Online Surveillance and Wikipedia Use. *Berkeley Tech. Law Journal*, v. 31, 2016.
+:::
+
+## O que se perde
+
+| O que se perde | Por exemplo |
+|:----------------------------------|:-----------------------------------------------------|
+| **A liberdade de experimentar** | Não pesquisar um assunto por medo do que vão pensar |
+| **O direito de mudar** | Uma postagem dos 13 anos volta numa entrevista aos 23 |
+| **A intimidade** | Só há segredo entre amigos se for possível guardar segredo |
+| **O equilíbrio de poder** | Eles sabem tudo sobre você, e você nada sobre eles |
+
+A perda não é só de cada um. Uma sociedade em que ninguém arrisca uma ideia estranha também **pensa menos**.
+
+::: {.legenda-figura}
+Quadro meu. A ligação entre privacidade, intimidade e autonomia é discutida em *Privacy*, Stanford Encyclopedia of Philosophy.
+:::
+
+## Aconteceu aqui: as câmeras do metrô
+
+**São Paulo, 2018.** A ViaQuatro, empresa que opera a Linha 4-Amarela, instalou portas de plataforma com telas de publicidade e **câmeras**.
+
+- O sistema detectava rostos e estimava **gênero**, **faixa etária** e **emoção** de quem olhava o anúncio.
+- Os passageiros **não foram avisados**.
+- O Instituto de Defesa de Consumidores (Idec) foi à Justiça.
+
+**Antes de seguir:** com que opção você ficaria se fosse o juiz? As câmeras **podem** ficar, **não podem** ou podem **com condições**?
+
+::: {.legenda-figura}
+Fontes: sentença da ação civil pública do Idec, processo nº 1090663-42.2018.8.26.0100; TJSP, 10/05/2023.
+:::
+
+## O que cada lado disse
+
+:::: {.columns}
+::: {.column width="50%"}
+**A empresa**
+
+O sistema não reconhecia ninguém nem guardava imagens. Só produzia **estatísticas**: quantas pessoas olharam, por quanto tempo, com que expressão.
+:::
+::: {.column width="50%"}
+**A Justiça**
+
+A empresa **não provou** que era só estatística. Captou imagens **para lucrar**, sem autorização e sem avisar os passageiros.
+:::
+::::
+
+- Em 2023, o Tribunal de Justiça de São Paulo manteve a proibição e aumentou a indenização coletiva de R$ 100 mil para **R$ 500 mil**.
+- Quem depende do metrô não tem como **recusar** a plataforma.
+
+::: {.legenda-figura}
+Fontes: sentença da ação do Idec; TJSP, 10/05/2023; Migalhas, 11/05/2023. O último item é um comentário meu.
+:::
+
+## Atividade: e se fosse outro motivo?
+
+**Em grupos de três ou quatro (12 min).** As câmeras são as mesmas, mas a finalidade muda. O que o grupo decide?
+
+| Finalidade | Decisão do grupo |
+|:-----------------------------------------------|:--------------------------------|
+| 1. Contar pessoas, para pôr mais trens no horário de pico | Pode, não pode ou com condições? |
+| 2. Achar uma criança perdida na estação | |
+| 3. Reconhecer pessoas procuradas pela polícia | |
+| 4. Avisar o patrão de quem chegou atrasado | |
+
+Para cada decisão, usem **um princípio** da aula 4 e digam o que aconteceria a **quem fosse confundido** com outra pessoa.
+
+::: {.legenda-figura}
+Situações fictícias, criadas para a disciplina.
+:::
+
+# Perfis e publicidade dirigida {background-color="#08292a"}
+
+## De rastro a anúncio
+
+![](rastro-anuncio.svg){fig-alt="Os rastros do que você faz viram um perfil; o perfil coloca você num público; o público recebe um anúncio; e a sua reação ao anúncio vira um novo rastro." width="94%"}
+
+- Em geral, quem anuncia **não compra o seu nome**. Compra o acesso a um grupo, como “jovens que pesquisaram academia”.
+- O serviço é gratuito porque **a sua atenção** é o que está à venda.
+
+::: {.legenda-figura}
+Esquema simplificado, feito para a disciplina. O exemplo de público é fictício.
+:::
+
+## Três tipos de dado
+
+| Tipo | De onde vem | Exemplo |
+|:----------------------|:------------------------------|:------------------------------------|
+| **Que você deu** | Você preencheu | Data de nascimento no cadastro |
+| **Que observaram** | O sistema registrou | Você parou 12 segundos num vídeo |
+| **Que deduziram** | Um modelo calculou | “Provavelmente vai se casar” |
+
+- O terceiro tipo é o mais difícil de ver: **ninguém contou**, e muitas vezes ninguém avisou.
+- Ele pode estar certo e ser íntimo. Pode também estar **errado** e valer do mesmo jeito.
+
+::: {.legenda-figura}
+Exemplos fictícios.
+:::
+
+## O que uma curtida revela
+
+Um estudo de **2013**, com 58.466 voluntários dos Estados Unidos, tentou prever características **só pelas curtidas** no Facebook.
+
+:::: {.columns}
+::: {.column width="30%"}
+::: {.numero-grande}
+88%
+:::
+de acerto ao separar homens gays de heterossexuais.
+:::
+::: {.column width="70%"}
+- Entre democratas e republicanos, 85%.
+- Menos de 5% dos gays curtiam páginas **explicitamente** gays. O modelo usava pistas indiretas.
+- **O que o número quer dizer:** diante de duas pessoas, uma de cada grupo, o modelo acerta quem é quem em 88% das vezes.
+:::
+::::
+
+::: {.legenda-figura}
+Fonte: KOSINSKI, M.; STILLWELL, D.; GRAEPEL, T. Private traits and attributes are predictable from digital records of human behavior. *PNAS*, v. 110, 2013.
+:::
+
+## Atividade: monte o perfil
+
+**Caso fictício.** Em dois meses, um mesmo CPF comprou: vitamina, creme sem perfume, ração para gato idoso, dois ingressos de cinema às 14h de uma terça e um remédio para dormir.
+
+**Em duplas (8 min):**
+
+1. Escrevam **três deduções** sobre essa pessoa. Que anúncio mostrariam?
+2. Para cada dedução, achem **outra explicação** para a mesma compra.
+3. Qual das deduções faria **mais mal** se vazasse? E se estivesse errada?
+
+## Aconteceu aqui: o CPF na farmácia
+
+:::: {.columns}
+::: {.column width="32%"}
+::: {.numero-grande}
+48 mi
+:::
+(48 milhões) de clientes na base da RaiaDrogasil.
+:::
+::: {.column width="68%"}
+- Em 2023, o UOL contou que o grupo vendia **publicidade dirigida** a partir do histórico de compras.
+- O anunciante podia usar até 20 filtros, como idade, sexo e **produtos comprados**.
+- Remédio pode revelar doença. Na LGPD, dado de saúde é **dado sensível**, com proteção maior.
+:::
+::::
+
+**Para discutir:** quem dá o CPF sabe que entra num perfil?
+
+::: {.legenda-figura}
+Fontes: Baguete, 04/09/2023, sobre a reportagem do UOL; ANPD, Nota Técnica nº 6/2025; LGPD, art. 5º, II.
+:::
+
+## Como o caso está hoje
+
+- **Fevereiro de 2025:** a ANPD, agência que fiscaliza a LGPD, abriu processo sobre o uso de **dados sensíveis** em perfis para publicidade.
+- **Junho de 2026:** um juiz do Maranhão a condenou a pagar **R$ 10 milhões** e a proibiu de exigir CPF para dar desconto. Cabia recurso.
+- **A empresa** diz que cumpre a LGPD, que o CPF é opcional e que os dados vendidos são anônimos. Afirmou também que a ANPD arquivou o caso sem apontar irregularidades restantes.
+
+**Volte às três respostas do começo:** qual explica melhor o incômodo?
+
+::: {.legenda-figura}
+Fontes: ANPD, 07/02/2025; Migalhas, 03/06/2026; Lex Legal, 04/06/2026; Baguete, 04/09/2023. Consulta em dez. 2026.
+:::
+
+## Anúncio dirigido é sempre ruim?
+
+:::: {.columns}
+::: {.column width="50%"}
+**A favor**
+
+- Paga serviços que todos usam de graça.
+- O pequeno negócio acha seu público gastando pouco.
+- Você vê menos anúncios sem sentido.
+:::
+::: {.column width="50%"}
+**Contra**
+
+- Exige registrar quase tudo.
+- Pode **excluir**: a vaga de emprego que só alguns veem.
+- Pode mirar na **fraqueza**, e não no interesse.
+:::
+::::
+
+**Um meio-termo:** o anúncio **pelo contexto** olha a página, e não a pessoa. É o tênis anunciado num site de corrida, igual para todos.
+
+::: {.legenda-figura}
+Quadro meu, para organizar a discussão.
+:::
+
+## Quando o alvo é a fragilidade
+
+Documentos internos da Corinthian, rede americana de faculdades, descreviam o aluno a buscar: alguém com **baixa autoestima**.
+
+- Segundo a acusação, a rede mirava **pessoas pobres e vulneráveis**.
+- Anunciou cursos que **não oferecia** e índices de emprego enganosos.
+- Em 2016, a Justiça da Califórnia a condenou a pagar **mais de US\$ 1,1 bilhão**. A empresa já tinha fechado.
+
+O perfil que encontra quem **quer** estudar também encontra quem está **desesperado**.
+
+::: {.legenda-figura}
+Fontes: ProPublica, 2016; Procuradoria-Geral da Califórnia, 23/03/2016.
+:::
+
+## Um limite que já está na lei
+
+Para crianças e adolescentes, o Brasil decidiu que **não pode**.
+
+- O **ECA Digital** (Lei nº 15.211/2025), em vigor desde março de 2026, proíbe usar **perfis** para dirigir publicidade comercial a eles (art. 22).
+- Proíbe também a **análise emocional** para esse fim: o que as câmeras do metrô faziam com qualquer passageiro.
+
+**Para discutir:** aos 18 anos e um dia, a mesma prática passa a ser aceitável? O que mudou na pessoa?
+
+::: {.legenda-figura}
+Fonte: Lei nº 15.211, de 17/09/2025, arts. 22 e 26.
+:::
+
+## Atividade: onde você põe a linha?
+
+**Em duplas (8 min).** Ordenem, do **mais** ao **menos** aceitável, e tracem uma linha: daqui para baixo, **não pode**.
+
+| | O anúncio | Quem vê |
+|:--:|:-----------------|:------------------------------------------|
+| A | Chuteira | Todos os leitores de um site de futebol |
+| B | Chuteira | Quem pesquisou chuteira ontem |
+| C | Empréstimo | Quem buscou “como pagar aluguel atrasado” |
+| D | Fraldas | Quem ainda não contou a ninguém da gravidez |
+| E | Apostas | Quem tentou parar de apostar |
+
+**Depois, escrevam a regra** que separa um lado do outro, em uma frase. Ela valeria para todos?
+
+::: {.legenda-figura}
+Situações fictícias, criadas para a disciplina.
+:::
+
+## O que fica de hoje
+
+- Privacidade é ser deixado em paz, ter **controle** e ver a informação ficar no **contexto** certo.
+- Quem se sente vigiado **muda o que faz**, mesmo sem ter feito nada de errado.
+- Um perfil junta o que você deu, o que observaram e o que **deduziram**, certo ou errado.
+- A questão não é só **que dado** foi coletado, mas **para quê** e **contra quem** pode ser usado.
+
+**Na próxima aula:** a empresa diz que os dados são anônimos, porque tirou os nomes. Vamos testar se isso basta.
+
+## Para casa
+
+No mínimo **1h40**, até 12/09. Não há aula na segunda 06/09.
+
+- **Ler** o capítulo 4 de O'Neil, sobre publicidade on-line (1h).
+- **Conferir as permissões** dos aplicativos do seu celular e anotar três que surpreenderam você (40 min).
+
+::: {.callout-tip appearance="simple"}
+A **aula 6 (13/09)** é um laboratório no Google Colab. Venha com uma **conta Google** já criada e a senha à mão. O passo a passo está no site, em **Ambiente**.
+:::
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
