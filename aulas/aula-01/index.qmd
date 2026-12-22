@@ -1,0 +1,29 @@
+---
+title: "Aula 01 · Apresentação do Programa de Ensino"
+subtitle: "Seg 02/08/2027 · 19h · Unidade I · Ética"
+---
+
+## Conteúdo
+
+Objetivos, ementa, cronograma e avaliação; critérios da autoavaliação; um dilema para abrir a conversa.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+Nesta aula não há nada para me entregar.
+
+## Estudo em casa
+
+De 02/08 a 08/08 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler no site as páginas Cronograma, Avaliação e Estudo em casa | 20 min |
+| Ler a introdução de O'Neil | 40 min |
+| Escrever meia página com a sua posição sobre o dilema da aula, e guardar o texto para a aula 18 | 40 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

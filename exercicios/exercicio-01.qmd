@@ -1,0 +1,44 @@
+---
+title: "Exercício 1 · Um dilema, uma posição"
+subtitle: "Individual · 1/3 dos 2,0 pontos dos exercícios · lançamento na aula 4 (23/08) · entrega na aula 5 (30/08)"
+---
+
+::: {.callout-warning}
+Rascunho do enunciado.
+:::
+
+## Objetivo
+
+Defender uma posição sobre um dilema de IA com os princípios vistos na aula 4, e não só com a opinião.
+
+## O que fazer
+
+Leia o caso:
+
+> Uma universidade quer usar um sistema que prevê, pelas notas e pelo acesso ao Moodle, quais alunos correm risco de abandonar o curso. Os alunos apontados receberiam uma ligação da coordenação. Eles não seriam avisados de que o sistema existe.
+
+*Caso fictício, criado para a disciplina.*
+
+1. Liste quem é afetado pelo sistema, dentro e fora da universidade.
+2. Analise o caso com cada um dos cinco princípios: beneficência, não maleficência, autonomia, justiça e explicabilidade.
+3. Escolha uma posição: usar, não usar, ou usar com condições. Justifique-a.
+4. Apresente o melhor argumento contra a sua posição e responda a ele.
+
+## Tempo previsto
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler o caso e identificar quem é afetado | 20 min |
+| Analisar o caso com os cinco princípios | 40 min |
+| Escrever e revisar o texto | 40 min |
+| **Total** | **1h40** |
+
+## Entrega
+
+Um arquivo PDF de até uma página e meia. Envie pelo Moodle, até o início da aula 5 (Seg 30/08 · 19h).
+
+## Critérios de avaliação
+
+- Os cinco princípios aparecem ligados a fatos do caso.
+- A posição é clara e decorre da análise.
+- O argumento contrário é levado a sério.

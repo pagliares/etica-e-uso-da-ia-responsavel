@@ -1,0 +1,34 @@
+---
+title: "Aula 14 · Viés e justiça algorítmica"
+subtitle: "Seg 22/11/2027 · 19h · Unidade V · Impactos Sociais"
+---
+
+## Conteúdo
+
+Laboratório: comparar aprovações e erros entre dois grupos; por que critérios de justiça entram em conflito.
+
+**Base da aula:** Kearns e Roth cap. 2; O'Neil cap. 5.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula. O notebook do laboratório também ficará aqui, com o botão **Abrir no Colab**.
+
+## Entregas
+
+Nesta aula não há nada para me entregar.
+
+## Estudo em casa
+
+De 22/11 a 28/11 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Montar os slides da sua parte do seminário | 1h10 |
+| Juntar os slides do grupo e revisar a sequência | 30 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).
+
+## Para ir além
+
+O'Neil cap. 5 trata dos modelos usados na polícia e na justiça. Leitura opcional, fora do tempo de estudo em casa.

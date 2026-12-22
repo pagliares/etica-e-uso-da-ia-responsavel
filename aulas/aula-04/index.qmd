@@ -1,0 +1,31 @@
+---
+title: "Aula 04 · Princípios para uma IA responsável"
+subtitle: "Seg 23/08/2027 · 19h · Unidade I · Ética"
+---
+
+## Conteúdo
+
+Beneficência, não maleficência, autonomia, justiça e explicabilidade; o risco do discurso ético vazio.
+
+**Base da aula:** Floridi caps. 4 e 5.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+Nada para entregar hoje. Lanço o [exercício 1](../../exercicios/exercicio-01.qmd), com entrega na aula 5.
+
+## Estudo em casa
+
+De 23/08 a 29/08 · total: **1h40** · o tempo vai para o [exercício 1](../../exercicios/exercicio-01.qmd)
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler o caso e identificar quem é afetado | 20 min |
+| Analisar o caso com os cinco princípios | 40 min |
+| Escrever e revisar o texto | 40 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

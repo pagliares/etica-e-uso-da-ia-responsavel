@@ -1,0 +1,38 @@
+---
+title: "Cronograma"
+toc: false
+page-layout: full
+tbl-colwidths: [5, 12, 19, 18, 30, 16]
+---
+
+As aulas são às **segundas, das 19h às 20h40**, no campus Varginha, de 2 de agosto a 15 de dezembro de 2027. Clique no tema para abrir a página da aula, com conteúdo, materiais e o estudo em casa.
+
+::: {.callout-warning}
+## Planejamento preliminar
+O dia e o horário das aulas ainda serão confirmados. A aula 13 (quarta, 17/11) é extra e depende da concordância de toda a turma.
+:::
+
+{{< include _cronograma_tabela.md >}}
+
+## Sobre o cronograma
+
+As datas seguem o [calendário acadêmico 2027 da UNIFAL-MG](https://www.unifal-mg.edu.br/graduacao/wp-content/uploads/sites/94/2026/11/Calendario_Academico_2027_aprovado_5_10_2026.pdf). São 18 aulas de 1h40 (2 horas-aula de 50 min), que somam 30 h:
+
+- 16 segundas-feiras regulares, de 2/8 a 13/12;
+- a quarta 15/12, que o calendário usa como reposição de segunda;
+- a quarta 17/11, uma aula extra a confirmar, na semana em que a segunda é feriado.
+
+Não há aula nas segundas 6/9, 11/10 e 1/11 (recessos didáticos) e 15/11 (Proclamação da República). Em 8/12, feriado municipal em Varginha, também não temos aula.
+
+Além das aulas, cada aula pede no mínimo 1h40 de estudo em casa. O que fazer está na página [Estudo em casa](estudo.qmd).
+
+A coluna Unidade liga cada aula ao tópico da ementa:
+
+| Unidade | Aulas | Tópico da ementa |
+|---|:-:|---|
+| I. Ética | 1–4 | Ética |
+| II. Privacidade e Vigilância, Consentimento e Transparência | 5–8 | Privacidade e Vigilância, Consentimento e Transparência |
+| III. Direitos, Deveres e Liberdades Individuais | 9 e 11 | Direitos, Deveres e Liberdades Individuais |
+| IV. Uso de Dados Pessoais e Responsabilidades | 12–13 | Uso de Dados Pessoais e Responsabilidades |
+| V. Impactos Sociais | 14–15 | Impactos Sociais |
+| VI. Seminários e fechamento | 16–18 | Todos os tópicos, aplicados a um sistema real |

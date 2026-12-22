@@ -1,0 +1,30 @@
+---
+title: "Aula 02 · O que é ética?"
+subtitle: "Seg 09/08/2027 · 19h · Unidade I · Ética"
+---
+
+## Conteúdo
+
+Ética, moral e lei; pensar pelas consequências, pelos deveres e pelas virtudes.
+
+**Base da aula:** Cortella e Barros Filho.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+Nesta aula não há nada para me entregar.
+
+## Estudo em casa
+
+De 09/08 a 15/08 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ver um trecho de *Ética e vergonha na cara!*, de Cortella e Barros Filho ([Referências](../../referencias.qmd)) | 1h |
+| Escrever um exemplo do dia a dia de algo legal, mas não ético, e explicar por quê | 40 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

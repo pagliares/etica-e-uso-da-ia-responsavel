@@ -1,0 +1,33 @@
+/*-- scss:defaults --*/
+// Modo escuro do site, nos mesmos tons de verde-petróleo da capa "Órbitas".
+// Parte do tema cosmo, para manter fontes e espaçamentos do modo claro.
+
+$body-bg: #0a2021;
+$body-color: #dcebe8;
+$link-color: #7fd6c8;
+$headings-color: #f1f9f7;
+$text-muted: #9fc0ba;
+
+$border-color: #28504e;
+$table-border-color: #28504e;
+$table-striped-bg: rgba(159, 230, 215, 0.05);
+$table-hover-bg: rgba(159, 230, 215, 0.08);
+
+$code-color: #ffb4a2;
+$code-bg: #0f2f30;
+$code-block-bg: #0f2f30;
+
+$toc-color: #9fc0ba;
+$footer-bg: #071819;
+$footer-fg: #9fc0ba;
+
+/*-- scss:rules --*/
+// Tabelas: cabeçalho com linha mais visível sobre o fundo escuro.
+.table > thead { border-bottom-color: #4a7a76; }
+.table { --bs-table-color: #{$body-color}; }
+
+// Selo do Colab e outras imagens com fundo transparente continuam legíveis.
+img[src*="colab-badge"] { filter: none; }
+
+// Caixas de aviso: fundo levemente destacado do fundo da página.
+.callout { background-color: #0d2829; }

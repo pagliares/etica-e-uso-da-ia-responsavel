@@ -1,0 +1,21 @@
+---
+title: "Referências"
+---
+
+## Básicas
+
+- FLORIDI, Luciano. *The ethics of artificial intelligence: principles, challenges, and opportunities*. Oxford: Oxford University Press, 2023. ISBN 978-0198883098.
+- BOSTROM, Nick; YUDKOWSKY, Eliezer. The ethics of artificial intelligence. In: FRANKISH, Keith; RAMSEY, William M. (Eds.). *The Cambridge handbook of artificial intelligence*. Cambridge: Cambridge University Press, 2014. p. 316–334. DOI: [10.1017/CBO9781139046855.020](https://doi.org/10.1017/CBO9781139046855.020). Versão dos autores: <https://nickbostrom.com/ethics/artificial-intelligence.pdf>.
+- O'NEIL, Cathy. *Algoritmos de destruição em massa: como o Big Data aumenta a desigualdade e ameaça a democracia*. Tradução: Rafael Abraham. Santo André, SP: Editora Rua do Sabão, 2021. ISBN 978-6586460025.
+
+## Complementares
+
+- WALLACH, Wendell; ALLEN, Colin. *Moral Machines: Teaching Robots Right from Wrong*. New York; Oxford: Oxford University Press, 2008. ISBN 978-0199705962.
+- KEARNS, Michael; ROTH, Aaron. *The Ethical Algorithm: The Science of Socially Aware Algorithm Design*. New York: Oxford University Press, 2019. ISBN 978-0190948207.
+- FRAZÃO, Ana; MULHOLLAND, Caitlin (coord.). *Inteligência artificial e direito: ética, regulação e responsabilidade*. 2. ed. São Paulo: Revista dos Tribunais, 2020. 736 p. ISBN 9786556142210.
+- PINHEIRO, Patrícia Peck. *Proteção de dados pessoais: comentários à Lei n. 13.709/2018 (LGPD)*. 2. ed. São Paulo: Saraiva Jur, 2021.
+- CORTELLA, Mario Sergio; BARROS FILHO, Clóvis de. *Ética e vergonha na cara!*. Campinas, SP: Papirus, 2014. E-book. Disponível em: <https://www.youtube.com/watch?v=qCCuMO21B9U>.
+
+## Legislação
+
+- BRASIL. Lei nº 13.709, de 14 de agosto de 2018. *Lei Geral de Proteção de Dados Pessoais (LGPD)*. Disponível em: <https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>.

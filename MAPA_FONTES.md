@@ -1,0 +1,25 @@
+# Mapa de fontes: ementa × bibliografia
+
+Apoio ao professor na preparação das aulas. Não entra no site.
+
+| Marca | Significado |
+|---|---|
+| ✅ | Capítulo conferido em sumário publicado, em 22/12/2026. |
+| ⚠️ | Ainda não conferido no exemplar. |
+
+A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no texto ao preparar cada aula.
+
+| Tópico da ementa | Aulas | Fontes |
+|---|:-:|---|
+| Ética | 1–4 | Cortella e Barros Filho ⚠️; Floridi caps. 1, 2, 4 e 5 ✅; Bostrom e Yudkowsky, 1ª seção ✅; Frazão e Mulholland, capítulo de Magrani, Silva e Viola ✅ |
+| Privacidade e Vigilância, Consentimento e Transparência | 5–8 | O'Neil caps. 1 e 4 ⚠️; Kearns e Roth cap. 1 ✅; LGPD arts. 5º a 8º, 11 e 14 ✅; Pinheiro caps. 4 e 6 ✅; Floridi cap. 7 ✅ |
+| Direitos, Deveres e Liberdades Individuais | 9 e 11 | LGPD arts. 18 e 20 ✅; Frazão e Mulholland, capítulo de Mulholland e Frajhof ✅; O'Neil cap. 10 ⚠️; Floridi cap. 6 ✅ |
+| Uso de Dados Pessoais e Responsabilidades | 12–13 | LGPD arts. 42 a 48 ✅; Frazão e Mulholland, capítulos de Mulholland e de Gomes ✅; Wallach e Allen caps. 1 e 3 ✅ |
+| Impactos Sociais | 14–15 | Kearns e Roth cap. 2 ✅; O'Neil caps. 5 a 8 ⚠️; Floridi cap. 11 ✅ |
+
+## Pendências
+
+- **O'Neil:** os capítulos foram conferidos na edição em inglês. Falta conferir a edição brasileira.
+- **Aula 12 (IA generativa):** escolher as fontes. Nenhuma obra da bibliografia é posterior a 2023.
+- **Aula 13 (marco legal da IA):** a Câmara adiou para fevereiro de 2027 a votação do PL 2338/2023. Rever antes do semestre.
+- **LGPD, art. 20:** o texto vigente garante pedir a revisão de decisões automatizadas, mas já não exige que ela seja feita por uma pessoa.

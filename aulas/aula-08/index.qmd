@@ -1,0 +1,30 @@
+---
+title: "Aula 08 · Transparência e caixas-pretas"
+subtitle: "Seg 27/09/2027 · 19h · Unidade II · Privacidade e Vigilância, Consentimento e Transparência"
+---
+
+## Conteúdo
+
+Opacidade, escala e dano; o que significa explicar uma decisão.
+
+**Base da aula:** O'Neil cap. 1; Floridi cap. 7.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+[Exercício 2](../../exercicios/exercicio-02.qmd), pelo Moodle, até o início da aula.
+
+## Estudo em casa
+
+De 27/09 a 03/10 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler O'Neil cap. 1, sobre o que é um modelo | 1h |
+| Escolher um sistema que decide sobre pessoas e avaliar a opacidade, a escala e o dano dele | 40 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

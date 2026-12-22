@@ -1,0 +1,41 @@
+---
+title: "Exercício 3 · Posso confiar nesta resposta?"
+subtitle: "Individual · 1/3 dos 2,0 pontos dos exercícios · lançamento na aula 12 (08/11) · entrega na aula 13 (17/11, a confirmar)"
+---
+
+::: {.callout-warning}
+Rascunho do enunciado.
+:::
+
+## Objetivo
+
+Praticar o uso responsável de IA generativa: verificar antes de confiar e declarar o que foi usado.
+
+## O que fazer
+
+1. Faça a uma ferramenta de IA generativa uma pergunta factual sobre um tema desta disciplina. Guarde a pergunta e a resposta.
+2. Escolha três afirmações da resposta e verifique cada uma em uma fonte confiável: a lei, um livro, um artigo ou um site oficial.
+3. Monte uma tabela com a afirmação, a fonte consultada e o resultado: correta, incorreta ou não verificável.
+4. Escreva um parágrafo sobre o que você teria feito se não tivesse verificado.
+5. Termine com uma declaração de uso: qual ferramenta, para quê, o que você manteve e o que mudou.
+
+Não coloque dados pessoais, seus ou de outras pessoas, na pergunta. Se não quiser criar conta em uma ferramenta, fale comigo, e eu forneço uma resposta pronta para verificar.
+
+## Tempo previsto
+
+| Atividade | Tempo |
+|---|:-:|
+| Escolher a pergunta e guardar a conversa com a ferramenta | 20 min |
+| Verificar três afirmações em fontes confiáveis | 50 min |
+| Escrever o relato e a declaração de uso | 30 min |
+| **Total** | **1h40** |
+
+## Entrega
+
+Um arquivo PDF com a pergunta, a resposta, a tabela, o parágrafo e a declaração. Envie pelo Moodle, até o início da aula 13 (Qua 17/11 · 19h).
+
+## Critérios de avaliação
+
+- As fontes são confiáveis e foram de fato consultadas.
+- O julgamento de cada afirmação está correto.
+- A declaração de uso é clara e completa.

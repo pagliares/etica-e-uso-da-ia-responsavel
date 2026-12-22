@@ -1,0 +1,16 @@
+---
+title: "Ambiente"
+---
+
+Só duas aulas usam Python: a [aula 06](aulas/aula-06/index.qmd) e a [aula 14](aulas/aula-14/index.qmd). As duas usam o Google Colab, que roda no navegador, sem instalar nada.
+
+## Antes da aula 06
+
+1. Se você ainda não tem conta Google, crie uma em <https://accounts.google.com/signup>.
+2. No dia da aula, abra a página dela e clique no botão **Abrir no Colab**.
+3. Execute as células com **Shift+Enter**.
+4. Para guardar suas alterações, use **Arquivo → Salvar uma cópia no Drive**.
+
+## Cuidado com os dados
+
+Os laboratórios usam tabelas fictícias, criadas para a disciplina. Não coloque nos notebooks dados reais de colegas, de familiares ou de qualquer outra pessoa.

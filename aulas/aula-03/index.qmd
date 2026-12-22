@@ -1,0 +1,30 @@
+---
+title: "Aula 03 · Por que a IA levanta questões éticas?"
+subtitle: "Seg 16/08/2027 · 19h · Unidade I · Ética"
+---
+
+## Conteúdo
+
+IA como capacidade de agir sem inteligência; o caso do banco que nega hipotecas.
+
+**Base da aula:** Floridi caps. 1 e 2; Bostrom e Yudkowsky, seção *Ethics in Machine Learning and Other Domain-Specific AI Algorithms*.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+Nesta aula não há nada para me entregar.
+
+## Estudo em casa
+
+De 16/08 a 22/08 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler o capítulo de Magrani, Silva e Viola sobre ética e responsabilidade da IA, em Frazão e Mulholland | 1h |
+| Listar cinco sistemas de IA que você usou na semana e quem é afetado por cada um | 40 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

@@ -1,0 +1,188 @@
+/* ===== Topo do site =====
+   O menu usa o mesmo verde-petróleo da capa "Órbitas" (_quarto.yml).
+   Na página inicial, menu e capa formam um bloco só, sem linha divisória. */
+.navbar { box-shadow: none; border-bottom: 0; }
+/* Degradê horizontal que acompanha a borda superior da capa: verde-petróleo à
+   esquerda, clareando para o verde das órbitas à direita. */
+.navbar {
+  background-image: linear-gradient(90deg,
+    #08292a 0%, #08292a 25%, #092e2f 40%, #0a3334 50%,
+    #0c3a3a 60%, #0e4040 70%, #0f4342 82%, #0e3f3e 100%);
+}
+.navbar .nav-link.active { color: #ffffff; box-shadow: inset 0 -2px 0 #f2b84b; }
+
+/* Capa da página inicial */
+#title-block-header.quarto-title-block .quarto-title-banner {
+  position: relative; overflow: hidden;
+  padding-top: 2.6rem; padding-bottom: 2.4rem;
+  margin-top: -1px; /* encosta a capa no menu */
+}
+#title-block-header .quarto-title-banner .title { font-size: 2.6rem; margin-bottom: 0.6rem; }
+
+/* Subtítulo em três linhas: curso, instituição e professor/semestre */
+#title-block-header .quarto-title-banner .subtitle { line-height: 1.35; margin-bottom: 0; }
+.capa-curso { display: block; font-size: 1.35rem; color: #ffffff; font-weight: 500; }
+.capa-instituicao { display: block; font-size: 1.02rem; color: #bcdcd6; margin-top: 0.15rem; }
+.sem-quebra { white-space: nowrap; }
+.capa-autoria {
+  display: block; font-size: 0.98rem; color: #f5cf86; margin-top: 0.85rem;
+  letter-spacing: 0.01em;
+}
+
+/* Foto do professor: menor, apoiada na base da capa, à esquerda */
+#title-block-header.quarto-title-block .quarto-title-banner::after {
+  content: ""; position: absolute; left: 4%; bottom: 0; height: 66%;
+  aspect-ratio: 1060 / 950;
+  background: url("capa/professor.png") no-repeat left bottom / contain;
+  pointer-events: none;
+}
+/* Em telas estreitas a foto some, para não cobrir o título. */
+@media (max-width: 1299.98px) {
+  #title-block-header.quarto-title-block .quarto-title-banner::after { display: none; }
+}
+@media (max-width: 575.98px) {
+  #title-block-header .quarto-title-banner .title { font-size: 2rem; }
+  .capa-curso { font-size: 1.15rem; }
+  .sem-quebra { white-space: normal; }
+}
+
+/* ===== Pontos ligados, discretos, nas margens laterais (modos claro e escuro) =====
+   Faixas em recursos/fundo/, geradas por scripts/gerar-fundo-margens.py, que
+   somem em direção ao centro, sem passar por trás do texto. Em telas
+   estreitas, onde não há margem, elas não aparecem. */
+@media (min-width: 1200px) {
+  body {
+    background-image: url("fundo/margem-esquerda-claro.svg"), url("fundo/margem-direita-claro.svg");
+    background-repeat: repeat-y, repeat-y;
+    background-position: left top, right top;
+    background-size: min(420px, 22vw) auto, min(420px, 22vw) auto;
+  }
+  body.quarto-dark {
+    background-image: url("fundo/margem-esquerda.svg"), url("fundo/margem-direita.svg");
+  }
+}
+
+/* ===== Capa fundida com o fundo da página (modos claro e escuro) =====
+   A imagem da capa vai para uma camada própria, que se dissolve na base.
+   No alto ela fica opaca, para emendar com o menu sem linha. */
+#title-block-header.quarto-title-block .quarto-title-banner {
+  background: transparent;
+}
+#title-block-header.quarto-title-block .quarto-title-banner::before {
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: url("capa/capa-orbitas.svg") left top / cover no-repeat;
+}
+#title-block-header .quarto-title-banner > * { position: relative; z-index: 1; }
+#title-block-header.quarto-title-block .quarto-title-banner::after { z-index: 1; }
+
+/* Modo escuro: a capa fica mais transparente e se dissolve aos poucos. */
+body.quarto-dark #title-block-header.quarto-title-block .quarto-title-banner::before {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.7) 45%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 0%, rgba(0,0,0,0.7) 45%, transparent 100%);
+}
+body.quarto-dark #title-block-header.quarto-title-block .quarto-title-banner::after {
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+}
+
+/* Modo claro: o texto da capa é branco, então ela fica opaca atrás dele e só
+   se dissolve no branco abaixo do texto, numa faixa extra no pé da capa. */
+body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner {
+  padding-bottom: 5.5rem;
+}
+body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner::before {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
+}
+body:not(.quarto-dark) #title-block-header.quarto-title-block .quarto-title-banner::after {
+  bottom: 3.6rem;
+  -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+}
+
+/* ===== Página "Professor" =====
+   Foto à esquerda e apresentação à direita; em telas estreitas, a foto
+   fica acima do texto. */
+.professor-apresentacao {
+  display: flex; align-items: center; gap: 0.6rem; margin: 0.5rem 0 1.5rem;
+}
+.professor-apresentacao p:has(> img.professor-foto),
+.professor-apresentacao .quarto-figure { flex: 0 0 175px; margin: 0; }
+img.professor-foto { width: 175px; height: auto; border-radius: 12px; }
+.professor-resumo { flex: 1 1 auto; font-size: 1.08rem; }
+@media (max-width: 575.98px) {
+  .professor-apresentacao { flex-direction: column; align-items: flex-start; }
+}
+/* Marcadores de texto que o professor ainda vai escrever. Remover a
+   classe quando o texto for preenchido. */
+.a-preencher {
+  background: rgba(255, 196, 0, 0.18); border: 1px dashed #c99700;
+  border-radius: 4px; padding: 0 0.3em; font-style: italic;
+  overflow-wrap: anywhere;
+}
+/* Livros na página "Professor": tabela com a capa pequena na primeira coluna. */
+.tabela-livros td { vertical-align: middle; }
+img.capa-livro {
+  width: 64px; height: auto; border-radius: 3px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Menu numa linha só =====
+   Com o item "Professor", os itens de duas palavras quebravam linha em
+   telas de notebook. Os itens não quebram e ficam um pouco mais juntos. */
+@media (min-width: 992px) {
+  .navbar-nav .nav-link { white-space: nowrap; }
+  .navbar-expand-lg .navbar-nav .nav-link { padding-left: 0.45rem; padding-right: 0.45rem; }
+}
+
+
+/* ===== Página "Referências" =====
+   Cada livro das bibliografias tem a capa à esquerda e a referência à
+   direita, também no celular. */
+.livro { display: flex; align-items: center; gap: 1.1rem; margin: 0 0 1.2rem; }
+.livro p { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.livro > p:has(> img.capa-livro),
+.livro > .quarto-figure { flex: 0 0 84px; margin: 0; }
+.livro img.capa-livro {
+  width: 84px;
+  font-size: 0.7rem; line-height: 1.2; /* texto alternativo, se a capa não carregar */
+}
+@media (max-width: 575.98px) {
+  .livro { gap: 0.9rem; align-items: flex-start; }
+  .livro > p:has(> img.capa-livro),
+  .livro > .quarto-figure { flex-basis: 68px; }
+  .livro img.capa-livro { width: 68px; }
+}
+/* Endereços longos quebram linha em vez de alargar a página no celular. */
+a.uri { overflow-wrap: anywhere; }
+
+/* ===== Rodapé =====
+   Modo claro: o mesmo verde-petróleo do menu, que surge aos poucos a partir do
+   branco, espelhando a capa que se dissolve no topo. Modo escuro: sem faixa,
+   o rodapé se confunde com o fundo do conteúdo.
+ */
+footer.footer { border-top: 0; }
+footer.footer .nav-footer { background: transparent; }
+body:not(.quarto-dark) footer.footer {
+  padding-top: 3.2rem;
+  background-color: transparent;
+  background-image:
+    linear-gradient(to bottom,
+      #fff 0, rgba(255,255,255,0.88) 0.8rem, rgba(255,255,255,0.66) 1.6rem,
+      rgba(255,255,255,0.45) 2.4rem, rgba(255,255,255,0.3) 3.2rem,
+      rgba(255,255,255,0.2) 4.4rem, rgba(255,255,255,0.16) 100%),
+    linear-gradient(90deg,
+      #08292a 0%, #08292a 25%, #092e2f 40%, #0a3334 50%,
+      #0c3a3a 60%, #0e4040 70%, #0f4342 82%, #0e3f3e 100%);
+}
+body:not(.quarto-dark) footer.footer .nav-footer,
+body:not(.quarto-dark) footer.footer .nav-footer a,
+body:not(.quarto-dark) footer.footer .nav-footer .toc-actions a { color: #e9f6f3; }
+body:not(.quarto-dark) footer.footer .nav-footer a:hover { color: #ffffff; }
+body.quarto-dark footer.footer { background: transparent; }
+
+/* Tabelas largas rolam dentro da própria área no celular, sem alargar a página. */
+@media (max-width: 767.98px) {
+  main table.table { display: block; overflow-x: auto; }
+  main table.table td, main table.table th { min-width: 5.5rem; }
+}

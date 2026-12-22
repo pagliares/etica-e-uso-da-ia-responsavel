@@ -1,0 +1,48 @@
+# Registro de decisões da disciplina
+
+Decisões de planejamento da disciplina Ética e uso da IA responsável (2027/02), em ordem cronológica. Para mudar uma decisão, acrescente uma nova entrada que a substitua em vez de apagar a antiga.
+
+Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode mudar).
+
+---
+
+## 2026-12-22 · Identificação e ementa
+
+**Decidido.** Ética e uso da IA responsável, 30 h, 2º período do bacharelado em Ciência de Dados do ICSA/UNIFAL-MG, campus Varginha, semestre 2027/02. Os alunos são iniciantes em programação.
+
+> Ética, Privacidade e Vigilância, Consentimento e Transparência. Direitos, Deveres e Liberdade Individuais. Uso de Dados Pessoais e Responsabilidades. Impactos Sociais.
+
+## 2026-12-22 · Horário e calendário
+
+**Em avaliação.** Segundas, das 19h às 20h40. O horário é uma suposição de planejamento.
+
+- São 18 aulas de 1h40, ou 30 h, de 2/8 a 15/12/2027.
+- Sem aula nas segundas 6/9, 11/10 e 1/11 (recessos) e 15/11 (feriado). Restam 16 segundas.
+- A quarta 15/12 é reposição de segunda no calendário acadêmico.
+- A quarta 8/12 também aparece como reposição de segunda no calendário, mas não é usada: é feriado municipal em Varginha.
+- Para completar as 30 h, há uma aula extra na quarta 17/11, **a confirmar**. Ela depende de aviso à Coordenação do Curso e da concordância de todos os alunos (Resolução CEPE 73/2023, arts. 121 e 151).
+- Prazo para lançar as notas: 21/12.
+
+## 2026-12-22 · Unidades
+
+**Decidido.** Cinco unidades na ordem da ementa e uma sexta para seminários e fechamento.
+
+## 2026-12-22 · Avaliação
+
+**Decidido.** Uma prova (4,0), três exercícios individuais de peso igual (2,0 no total), um seminário em grupo (3,0) e uma autoavaliação justificada (1,0).
+
+- Na autoavaliação, o aluno se atribui uma nota de 0 a 1,0 e a justifica. O professor avalia a qualidade e a coerência da justificativa, e não a nota pedida. Assim, quem reconhece uma falha não sai prejudicado.
+- Os critérios são apresentados na aula 1, há uma prévia sem nota na aula 11 e a entrega é na aula 18.
+- Datas da Prova Especial e da recuperação: a definir.
+
+## 2026-12-22 · Uso de IA nos trabalhos
+
+**Em avaliação.** O uso é permitido nos exercícios e no seminário, com declaração e verificação. A prova é feita sem IA.
+
+## 2026-12-22 · Estudo em casa
+
+**Decidido.** No mínimo o mesmo tempo da sala, 1h40 por aula, ou 30 h no semestre. As leituras pedidas são em português; as obras em inglês servem de base para os slides.
+
+## 2026-12-22 · Site
+
+**Decidido.** Mesma estrutura do site de Introdução à Ciência de Dados, com identidade própria: verde-petróleo e dourado, e a capa “Órbitas”, que mostra uma pessoa cercada pelos dados que deixa. Slides e notebooks entram depois, aula a aula.

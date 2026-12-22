@@ -1,0 +1,26 @@
+---
+title: "Aula 18 · Retrospectiva"
+subtitle: "Qua 15/12/2027 · 19h · Unidade VI · Seminários e fechamento"
+---
+
+::: {.callout-note}
+Esta aula é numa quarta-feira: o calendário acadêmico prevê a reposição de segunda em 15/12.
+:::
+
+## Conteúdo
+
+O dilema da aula 1 revisto; a honestidade quando há incentivo para inflar a própria nota; um compromisso ético pessoal.
+
+**Base da aula:** Floridi cap. 13.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+[Autoavaliação justificada](../../avaliacao.qmd#autoavaliação-justificada), pelo Moodle, até o início da aula.
+
+## Estudo em casa
+
+Esta é a última aula. Não há estudo novo.

@@ -1,0 +1,30 @@
+---
+title: "Aula 06 · Tirar o nome basta?"
+subtitle: "Seg 13/09/2027 · 19h · Unidade II · Privacidade e Vigilância, Consentimento e Transparência"
+---
+
+## Conteúdo
+
+Laboratório: reidentificar pessoas numa tabela fictícia “anônima”; a ideia de privacidade com ruído.
+
+**Base da aula:** Kearns e Roth cap. 1.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula. O notebook do laboratório também ficará aqui, com o botão **Abrir no Colab**.
+
+## Entregas
+
+Nesta aula não há nada para me entregar.
+
+## Estudo em casa
+
+De 13/09 a 19/09 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Refazer o laboratório da aula no Colab | 1h |
+| Responder em um parágrafo: que colunas você tiraria ou mudaria na tabela, e o que se perde com isso? | 40 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

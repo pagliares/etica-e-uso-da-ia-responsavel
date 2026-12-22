@@ -1,0 +1,28 @@
+---
+title: "Aula 16 · Seminários I"
+subtitle: "Seg 06/12/2027 · 19h · Unidade VI · Seminários e fechamento"
+---
+
+## Conteúdo
+
+Apresentação da primeira metade dos grupos e discussão.
+
+## Materiais
+
+Os slides são dos grupos.
+
+## Entregas
+
+Slides do [seminário](../../projeto/index.qmd), pelo Moodle, para os grupos que apresentam hoje.
+
+## Estudo em casa
+
+De 06/12 a 12/12 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Reunir as evidências da sua autoavaliação | 40 min |
+| Escrever a justificativa, em cerca de uma página | 1h |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

@@ -1,0 +1,25 @@
+---
+title: "Exercícios"
+page-layout: full
+toc: false
+tbl-colwidths: [14, 36, 25, 25]
+---
+
+São três exercícios individuais, de peso igual, que juntos valem **2,0 pontos** (ver [Avaliação](../avaliacao.qmd)). Cada um foi dimensionado para **1h40 de trabalho em casa**, o tempo de estudo entre uma aula e a seguinte (ver [Estudo em casa](../estudo.qmd)).
+
+| Exercício | Tema | Lançamento | Entrega |
+|---|---|:-:|:-:|
+| [Exercício&nbsp;1](exercicio-01.qmd) | Um dilema, uma posição | Aula 4 (Seg 23/08) | Aula 5 (Seg 30/08) |
+| [Exercício&nbsp;2](exercicio-02.qmd) | O que eu aceitei? | Aula 7 (Seg 20/09) | Aula 8 (Seg 27/09) |
+| [Exercício&nbsp;3](exercicio-03.qmd) | Posso confiar nesta resposta? | Aula 12 (Seg 08/11) | Aula 13 (Qua 17/11, a confirmar) |
+
+A entrega é pelo Moodle, até o início da aula.
+
+::: {.callout-tip}
+## Mapa de progresso
+Preparei um [mapa de progresso](../mapa-de-progresso.pdf){download="etica-ia-mapa-de-progresso.pdf"} com todas as atividades de casa do semestre. Imprima, fixe perto de onde você estuda e marque um X em cada atividade concluída.
+:::
+
+::: {.callout-warning}
+Enunciados em elaboração. Os detalhes podem mudar até a data de lançamento de cada exercício.
+:::

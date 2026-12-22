@@ -1,0 +1,28 @@
+---
+title: "Aula 17 · Seminários II"
+subtitle: "Seg 13/12/2027 · 19h · Unidade VI · Seminários e fechamento"
+---
+
+## Conteúdo
+
+Apresentação da segunda metade dos grupos e discussão.
+
+## Materiais
+
+Os slides são dos grupos.
+
+## Entregas
+
+Slides do [seminário](../../projeto/index.qmd), pelo Moodle, para os grupos que apresentam hoje.
+
+## Estudo em casa
+
+De 13/12 a 14/12 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler a conclusão de O'Neil | 1h |
+| Escrever um compromisso ético pessoal, em poucas linhas, para levar à aula 18 | 40 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

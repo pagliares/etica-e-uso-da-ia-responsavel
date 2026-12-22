@@ -1,0 +1,31 @@
+---
+title: "Aula 07 · Consentimento de verdade"
+subtitle: "Seg 20/09/2027 · 19h · Unidade II · Privacidade e Vigilância, Consentimento e Transparência"
+---
+
+## Conteúdo
+
+Consentimento na LGPD; dados sensíveis; crianças; termos de uso e interfaces que induzem o “aceito”.
+
+**Base da aula:** LGPD arts. 5º, 7º, 8º, 11 e 14; Pinheiro caps. 4 e 6.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+Nada para entregar hoje. Lanço o [exercício 2](../../exercicios/exercicio-02.qmd), com entrega na aula 8.
+
+## Estudo em casa
+
+De 20/09 a 26/09 · total: **1h40** · o tempo vai para o [exercício 2](../../exercicios/exercicio-02.qmd)
+
+| Atividade | Tempo |
+|---|:-:|
+| Escolher o aplicativo e achar a política de privacidade | 15 min |
+| Preencher a tabela de perguntas | 50 min |
+| Escrever a conclusão e revisar | 35 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).
