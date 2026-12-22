@@ -1,0 +1,52 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "[Bacharelado em Ciência de Dados]{.capa-curso} [Instituto de Ciências Sociais Aplicadas (ICSA) · [UNIFAL-MG, campus Varginha]{.sem-quebra}]{.capa-instituicao} [Prof. Rodrigo Martins Pagliares · Semestre 2027/02]{.capa-autoria}"
+toc: false
+title-block-banner: recursos/capa/capa-orbitas.svg
+title-block-banner-color: "#ffffff"
+---
+
+Bem-vindo ao site da disciplina. Aqui ficam o cronograma, os slides, os notebooks e os enunciados dos exercícios e do seminário.
+
+## Ementa
+
+Ética, Privacidade e Vigilância, Consentimento e Transparência. Direitos, Deveres e Liberdade Individuais. Uso de Dados Pessoais e Responsabilidades. Impactos Sociais.
+
+## Informações gerais
+
+| | |
+|---|---|
+| Disciplina | Ética e uso da IA responsável · 2º período |
+| Professor | Rodrigo Martins Pagliares, Instituto de Ciências Sociais Aplicadas (ICSA) |
+| Carga horária | 30h (18 aulas de 1h40, em geral uma por semana) |
+| Horário | Segundas, das 19h às 20h40 (a confirmar) |
+| Semestre | 2027/02 (aulas de 2 de agosto a 15 de dezembro de 2027) |
+| Linguagem | Python em dois laboratórios leves, no Google Colab, sem precisar instalar nada |
+| Avaliação | Uma prova (4,0), três exercícios (2,0 no total), um seminário em grupo (3,0) e uma autoavaliação justificada (1,0) ([detalhes](avaliacao.qmd)) |
+| Estudo em casa | No mínimo 1h40 por aula, o mesmo tempo da sala ([detalhes](estudo.qmd)) |
+
+## Por onde começar
+
+1. Veja o [cronograma](cronograma.qmd) do semestre.
+2. Leia os critérios de [avaliação](avaliacao.qmd), com atenção à autoavaliação justificada.
+3. Antes de cada aula, abra a página dela pelo [cronograma](cronograma.qmd) para ver os materiais e o estudo em casa.
+4. Reserve 1h40 depois de cada aula para estudar. A página [Estudo em casa](estudo.qmd) explica a regra.
+
+Você não precisa ser bom em programação para acompanhar. Os dois laboratórios trazem o código pronto, e o trabalho é entender o que ele revela sobre as pessoas.
+
+## Organização
+
+A disciplina se divide em seis unidades:
+
+| Unidade | Aulas | Tópico da ementa |
+|---|:-:|---|
+| I. Ética | 1–4 | Ética |
+| II. Privacidade e Vigilância, Consentimento e Transparência | 5–8 | Privacidade e Vigilância, Consentimento e Transparência |
+| III. Direitos, Deveres e Liberdades Individuais | 9 e 11 | Direitos, Deveres e Liberdades Individuais |
+| IV. Uso de Dados Pessoais e Responsabilidades | 12–13 | Uso de Dados Pessoais e Responsabilidades |
+| V. Impactos Sociais | 14–15 | Impactos Sociais |
+| VI. Seminários e fechamento | 16–18 | Todos os tópicos, aplicados a um sistema real |
+
+A aula 10 é a prova.
+
+![Prédio D do campus Varginha da UNIFAL-MG, sede do ICSA, em versão noturna com o céu inspirado na *Noite Estrelada*, de Van Gogh.](imagens/icsa-noite.jpg){fig-alt="Fachada do Prédio D do campus Varginha da UNIFAL-MG à noite, com o letreiro UNIFAL-MG na torre central e várias janelas acesas em amarelo. O céu é feito de espirais de pinceladas azuis, com uma lua crescente e estrelas com halos amarelos." width="100%"}

@@ -1,0 +1,52 @@
+---
+title: "Avaliação"
+---
+
+| Componente | Quando | Pontos |
+|---|---|:-:|
+| Prova individual | Aula 10, Seg 18/10 · 19h (conteúdo das aulas 2 a 9) | 4,0 |
+| Exercícios individuais (três, de peso igual) | Ver [Exercícios](exercicios/index.qmd) | 2,0 |
+| [Seminário](projeto/index.qmd) em grupo | Lançado na aula 11 (25/10), apresentado nas aulas 16 e 17 (06/12 e 13/12) | 3,0 |
+| Autoavaliação justificada | Entrega na aula 18 (15/12) | 1,0 |
+| **Total** | | **10,0** |
+
+: {tbl-colwidths="[36,50,14]"}
+
+Nota final = 0,4 × Prova + 0,2 × média dos exercícios + 0,3 × Seminário + 0,1 × Autoavaliação, com cada nota de 0 a 10.
+
+::: {.callout-note}
+Quem não obtiver nota mínima 6,0 terá direito ao Instrumento de Recuperação de Aprendizagem, sobre todo o conteúdo do semestre; a nota final será a maior entre a nota do semestre e a média simples entre a nota do semestre e a nota da recuperação. As datas da Prova Especial e da recuperação ainda serão definidas.
+:::
+
+## Autoavaliação justificada
+
+Você atribui a si mesmo uma nota de 0 a 1,0 e a justifica em cerca de uma página. **O que eu avalio é a qualidade e a coerência da justificativa, e não a nota que você se deu.** Reconhecer uma falha com franqueza não tira ponto.
+
+### O que a justificativa deve trazer
+
+Apoie cada afirmação em um exemplo concreto:
+
+- sua participação nas aulas;
+- sua contribuição para o seminário do grupo;
+- como você usou IA nos trabalhos da disciplina, e se declarou esse uso;
+- o que você faria diferente.
+
+### Como eu avalio
+
+| Critério | O que procuro |
+|---|---|
+| Evidências | As afirmações vêm com exemplos que dá para verificar |
+| Coerência | A nota combina com o que o texto conta |
+| Reflexão | O texto reconhece acertos e falhas e diz o que mudaria |
+
+### Etapas
+
+| Quando | O que acontece |
+|---|---|
+| Aula 1 (02/08) | Apresento os critérios |
+| Aula 11 (25/10) | Fazemos uma prévia curta em sala, sem nota |
+| Aula 18 (15/12) | Você entrega o texto pelo Moodle, e discutimos o que muda na nossa honestidade quando há um incentivo para inflar a própria nota |
+
+## Uso de IA nos trabalhos
+
+Você pode usar ferramentas de IA nos exercícios e no seminário, desde que declare o uso e responda pelo resultado. Diga qual ferramenta usou, para quê e o que verificou. Não coloque dados pessoais de outras pessoas nessas ferramentas. A prova é feita sem elas.

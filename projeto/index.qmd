@@ -1,0 +1,66 @@
+---
+title: "Seminário"
+subtitle: "Análise ética de um sistema real, em grupo · 3,0 pontos"
+---
+
+::: {.callout-warning}
+Rascunho do enunciado.
+:::
+
+## Objetivo
+
+Em grupos de **até 4 integrantes**, escolher um sistema real que use dados ou IA para decidir sobre pessoas, de preferência no Brasil, e apresentar à turma uma análise ética dele.
+
+## Etapas
+
+| Etapa | Aula | Data | O que acontece |
+|---|:-:|:-:|---|
+| Lançamento | 11 | Seg 25/10 | Formação dos grupos |
+| Apresentação | 16 | Seg 06/12 | Primeira metade dos grupos |
+| Apresentação | 17 | Seg 13/12 | Segunda metade dos grupos |
+
+A entrega é única: os slides são enviados pelo Moodle no dia da apresentação do grupo. Não há entregas intermediárias. Tire suas dúvidas comigo a qualquer momento.
+
+## Tempo previsto
+
+A preparação ocupa **8h20 por pessoa**, em quatro etapas do [estudo em casa](../estudo.qmd). A tabela é uma sugestão.
+
+| Período | Etapa | Tempo |
+|---|---|:-:|
+| 25/10 a 07/11 | Tema, fontes e pergunta central | 3h20 |
+| 17/11 a 21/11 | Roteiro | 1h40 |
+| 22/11 a 28/11 | Slides | 1h40 |
+| 29/11 a 05/12 | Ensaio | 1h40 |
+
+## Perguntas que o seminário responde
+
+1. O que o sistema faz, quem o usa e quem é afetado por ele?
+2. Que dados ele usa, e as pessoas sabem disso?
+3. Quais princípios éticos estão em jogo? Quais entram em conflito?
+4. Que direitos a LGPD dá às pessoas afetadas?
+5. Quem responde se o sistema errar?
+6. O que o grupo recomenda: manter, mudar ou abandonar?
+
+## Temas sugeridos
+
+O grupo pode escolher um destes ou propor outro, combinado comigo:
+
+- reconhecimento facial em estádios ou na segurança pública;
+- pontuação de crédito;
+- seleção de currículos por algoritmo;
+- distribuição de corridas ou entregas em aplicativos;
+- recomendação de vídeos para crianças e adolescentes;
+- uso de IA em diagnóstico médico;
+- detecção de texto gerado por IA em escolas e universidades.
+
+## Critérios de avaliação
+
+| Critério | O que procuro |
+|---|---|
+| Descrição do sistema | Fatos corretos, com fontes citadas |
+| Análise ética | Princípios aplicados ao caso, com os conflitos à mostra |
+| Direitos e responsabilidades | Uso correto da LGPD |
+| Recomendação | Posição clara, que decorre da análise |
+| Apresentação | Todos participam, no tempo combinado, e respondem às perguntas |
+
+O tempo de cada grupo será definido quando eu souber o tamanho da turma. A contribuição de cada um entra na [autoavaliação justificada](../avaliacao.qmd#autoavaliação-justificada).

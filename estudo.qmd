@@ -1,0 +1,45 @@
+---
+title: "Estudo em casa"
+---
+
+## A regra
+
+Cada aula dura 1h40. Fora da sala, reserve **no mínimo o mesmo tempo: 1h40 depois de cada aula**. Esse estudo pode ser leitura, prática ou escrita. A página de cada aula traz, em **Estudo em casa**, as atividades e o tempo estimado de cada uma.
+
+Nas etapas de exercício, de seminário e de autoavaliação, o tempo vai inteiro para esse trabalho, que foi dimensionado para caber nele. Antes da prova, vai para a revisão.
+
+Os tempos são estimativas. Se uma atividade levar muito mais do que o previsto, anote onde travou e leve a dúvida para a aula. Isso me ajuda a ajustar o planejamento.
+
+## Como contar o tempo
+
+Cada etapa começa no dia de uma aula e vai até a véspera da seguinte. Há duas semanas entre algumas aulas, por causa dos recessos e feriados. Só depois da aula 11 a etapa pede 3h20, para o início do seminário. No total são **30 h em casa**, o mesmo tempo das aulas. A aula 18 encerra o semestre, sem estudo novo.
+
+## As etapas
+
+| Etapa | Período | Aula | Foco | Tempo | Onde estão as atividades |
+|:-:|---|:-:|---|:-:|---|
+| 1 | 02/08 a 08/08 | 1 | Leitura: por que falar de ética | 1h40 | [Aula 01](aulas/aula-01/index.qmd#estudo-em-casa) |
+| 2 | 09/08 a 15/08 | 2 | Leitura: ética, moral e lei | 1h40 | [Aula 02](aulas/aula-02/index.qmd#estudo-em-casa) |
+| 3 | 16/08 a 22/08 | 3 | Leitura: ética e responsabilidade da IA | 1h40 | [Aula 03](aulas/aula-03/index.qmd#estudo-em-casa) |
+| 4 | 23/08 a 29/08 | 4 | **Trabalho:** [exercício 1](exercicios/exercicio-01.qmd) (entrega 30/08) | 1h40 | [Aula 04](aulas/aula-04/index.qmd#estudo-em-casa) |
+| 5 | 30/08 a 12/09 | 5 | Leitura: publicidade dirigida (O'Neil cap. 4) | 1h40 | [Aula 05](aulas/aula-05/index.qmd#estudo-em-casa) |
+| 6 | 13/09 a 19/09 | 6 | Prática: refazer o laboratório de reidentificação | 1h40 | [Aula 06](aulas/aula-06/index.qmd#estudo-em-casa) |
+| 7 | 20/09 a 26/09 | 7 | **Trabalho:** [exercício 2](exercicios/exercicio-02.qmd) (entrega 27/09) | 1h40 | [Aula 07](aulas/aula-07/index.qmd#estudo-em-casa) |
+| 8 | 27/09 a 03/10 | 8 | Leitura: o que é um modelo (O'Neil cap. 1) | 1h40 | [Aula 08](aulas/aula-08/index.qmd#estudo-em-casa) |
+| 9 | 04/10 a 17/10 | 9 | **Revisão:** prova (18/10) | 1h40 | [Aula 09](aulas/aula-09/index.qmd#estudo-em-casa) |
+| 10 | 18/10 a 24/10 | 10 | Leitura: a vida cívica (O'Neil cap. 10) | 1h40 | [Aula 10](aulas/aula-10/index.qmd#estudo-em-casa) |
+| 11 | 25/10 a 07/11 | 11 | **Trabalho:** [seminário](projeto/index.qmd): tema e fontes | 3h20 | [Aula 11](aulas/aula-11/index.qmd#estudo-em-casa) |
+| 12 | 08/11 a 16/11 | 12 | **Trabalho:** [exercício 3](exercicios/exercicio-03.qmd) (entrega 17/11) | 1h40 | [Aula 12](aulas/aula-12/index.qmd#estudo-em-casa) |
+| 13 | 17/11 a 21/11 | 13 | **Trabalho:** seminário: roteiro | 1h40 | [Aula 13](aulas/aula-13/index.qmd#estudo-em-casa) |
+| 14 | 22/11 a 28/11 | 14 | **Trabalho:** seminário: slides | 1h40 | [Aula 14](aulas/aula-14/index.qmd#estudo-em-casa) |
+| 15 | 29/11 a 05/12 | 15 | **Trabalho:** seminário: ensaio | 1h40 | [Aula 15](aulas/aula-15/index.qmd#estudo-em-casa) |
+| 16 | 06/12 a 12/12 | 16 | **Trabalho:** [autoavaliação](avaliacao.qmd#autoavaliação-justificada) (entrega 15/12) | 1h40 | [Aula 16](aulas/aula-16/index.qmd#estudo-em-casa) |
+| 17 | 13/12 a 14/12 | 17 | Leitura: a conclusão de O'Neil | 1h40 | [Aula 17](aulas/aula-17/index.qmd#estudo-em-casa) |
+
+: {tbl-colwidths="[8,16,8,38,10,20]"}
+
+Todas as atividades estão no [mapa de progresso](mapa-de-progresso.pdf){download="etica-ia-mapa-de-progresso.pdf"}, um PDF para imprimir e marcar com um X o que você já fez.
+
+## Leituras em inglês
+
+Parte da bibliografia está em inglês e serve de base para os meus slides. As leituras que peço em casa são em português. Quando eu indicar um texto em inglês, ele será opcional.

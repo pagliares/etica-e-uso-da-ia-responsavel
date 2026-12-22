@@ -1,0 +1,30 @@
+---
+title: "Aula 05 · Privacidade e vigilância"
+subtitle: "Seg 30/08/2027 · 19h · Unidade II · Privacidade e Vigilância, Consentimento e Transparência"
+---
+
+## Conteúdo
+
+O que se perde quando tudo é registrado; publicidade dirigida e perfis.
+
+**Base da aula:** O'Neil cap. 4.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+[Exercício 1](../../exercicios/exercicio-01.qmd), pelo Moodle, até o início da aula.
+
+## Estudo em casa
+
+De 30/08 a 12/09 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Ler O'Neil cap. 4, sobre publicidade on-line | 1h |
+| Conferir as permissões dos aplicativos do seu celular e anotar três que surpreenderam você | 40 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

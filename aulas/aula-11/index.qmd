@@ -1,0 +1,31 @@
+---
+title: "Aula 11 · Liberdade, manipulação e deveres"
+subtitle: "Seg 25/10/2027 · 19h · Unidade III · Direitos, Deveres e Liberdades Individuais"
+---
+
+## Conteúdo
+
+Recomendação, eleições e autonomia; o dever que vai além da lei.
+
+**Base da aula:** O'Neil cap. 10; Floridi cap. 6.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+Nada para entregar hoje. Lanço o [seminário](../../projeto/index.qmd) e fazemos em sala uma prévia curta da [autoavaliação](../../avaliacao.qmd#autoavaliação-justificada), sem nota.
+
+## Estudo em casa
+
+De 25/10 a 07/11 · total: **3h20**
+
+| Atividade | Tempo |
+|---|:-:|
+| Formar o grupo e escolher o sistema que vocês vão analisar | 40 min |
+| Buscar e ler duas ou três fontes sobre o sistema | 2h |
+| Definir com o grupo a pergunta central do seminário | 40 min |
+| **Total** | **3h20** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

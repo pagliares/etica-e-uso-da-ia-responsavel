@@ -1,0 +1,68 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "*.ipynb"
+    - "!estudo-professor/"
+    - "!README.md"
+    - "!DECISOES.md"
+    - "!MAPA_FONTES.md"
+
+lang: pt-BR
+
+# Texto justificado nos slides (ver recursos/slides-alinhamento.html)
+filters:
+  - recursos/slides-alinhamento.lua
+
+website:
+  title: "Ética e uso da IA responsável"
+  description: "Disciplina Ética e uso da IA responsável · Bacharelado em Ciência de Dados · Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG, campus Varginha · 2027/02"
+  site-url: "https://pagliares.github.io/etica-e-uso-da-ia-responsavel/"
+  repo-url: "https://github.com/pagliares/etica-e-uso-da-ia-responsavel"
+  repo-actions: [source, issue]
+  page-navigation: true
+  navbar:
+    background: "#08292a"
+    foreground: "#e8f4f1"
+    left:
+      - text: "Início"
+        href: index.qmd
+      - text: "Cronograma"
+        href: cronograma.qmd
+      - text: "Estudo em casa"
+        href: estudo.qmd
+      - text: "Exercícios"
+        href: exercicios/index.qmd
+      - text: "Avaliação"
+        href: avaliacao.qmd
+      - text: "Seminário"
+        href: projeto/index.qmd
+      - text: "Referências"
+        href: referencias.qmd
+      - text: "Professor"
+        href: professor.qmd
+    right:
+      - text: "Ambiente"
+        href: ambiente.qmd
+      - icon: github
+        href: "https://github.com/pagliares/etica-e-uso-da-ia-responsavel"
+  page-footer:
+    # Foto do professor em círculo, à esquerda da identificação em duas linhas
+    # (disciplina; professor, instituto e semestre). Tamanho, forma e arranjo
+    # vão no próprio atributo style, para não depender de um site.css antigo
+    # guardado no cache do navegador.
+    center: '[![](/recursos/capa/professor-mini.jpg){.rodape-foto width="40" height="40" style="width:40px;height:40px;flex:0 0 40px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(79,209,197,0.55)" fig-alt="Foto do professor Rodrigo Martins Pagliares"} [[Ética e uso da IA responsável]{style="display:block"} [Prof. Rodrigo Martins Pagliares](/professor.qmd) · ICSA/UNIFAL-MG · 2027/02]{style="display:block;line-height:1.45"}]{.rodape-professor style="display:inline-flex;align-items:center;gap:0.7rem;text-align:left"}'
+
+format:
+  html:
+    # Modo claro e modo escuro: o Quarto põe um ícone de alternância no menu
+    # e guarda a escolha do aluno no navegador. Na primeira visita, vale a
+    # preferência do sistema operacional. Os slides não são afetados.
+    theme:
+      light: cosmo
+      dark: [cosmo, recursos/tema-escuro.scss]
+    respect-user-color-scheme: true
+    toc: true
+    toc-title: "Nesta página"
+    css: recursos/site.css

@@ -1,0 +1,29 @@
+---
+title: "Aula 12 · Usar IA generativa com responsabilidade"
+subtitle: "Seg 08/11/2027 · 19h · Unidade IV · Uso de Dados Pessoais e Responsabilidades"
+---
+
+## Conteúdo
+
+Autoria, verificação, dados pessoais em *prompts* e declaração de uso nos estudos e no trabalho.
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+Nada para entregar hoje. Lanço o [exercício 3](../../exercicios/exercicio-03.qmd), com entrega na aula 13.
+
+## Estudo em casa
+
+De 08/11 a 16/11 · total: **1h40** · o tempo vai para o [exercício 3](../../exercicios/exercicio-03.qmd)
+
+| Atividade | Tempo |
+|---|:-:|
+| Escolher a pergunta e guardar a conversa com a ferramenta | 20 min |
+| Verificar três afirmações em fontes confiáveis | 50 min |
+| Escrever o relato e a declaração de uso | 30 min |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).

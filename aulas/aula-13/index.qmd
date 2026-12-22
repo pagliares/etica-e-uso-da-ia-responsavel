@@ -1,0 +1,39 @@
+---
+title: "Aula 13 · Quem responde quando a IA erra?"
+subtitle: "Qua 17/11/2027 · 19h · Unidade IV · Uso de Dados Pessoais e Responsabilidades"
+---
+
+::: {.callout-warning}
+## Data a confirmar
+Esta é uma aula extra, fora do dia regular. A data depende da concordância de toda a turma. Vou confirmá-la em aula e aqui no site.
+:::
+
+## Conteúdo
+
+Controlador, operador e reparação de danos; carros autônomos; o marco legal da IA.
+
+**Base da aula:** LGPD arts. 42 a 48; Frazão e Mulholland, capítulos de Mulholland (responsabilidade civil) e de Gomes (carros autônomos).
+
+## Materiais
+
+Vou publicar os slides aqui antes da aula.
+
+## Entregas
+
+[Exercício 3](../../exercicios/exercicio-03.qmd), pelo Moodle, até o início da aula.
+
+## Estudo em casa
+
+De 17/11 a 21/11 · total: **1h40**
+
+| Atividade | Tempo |
+|---|:-:|
+| Dividir as partes do seminário entre o grupo | 30 min |
+| Escrever o roteiro da sua parte | 1h10 |
+| **Total** | **1h40** |
+
+A regra do estudo em casa está na página [Estudo em casa](../../estudo.qmd).
+
+## Para ir além
+
+Wallach e Allen, caps. 1 e 3 (em inglês), perguntam se queremos máquinas que tomem decisões morais. Leitura opcional, fora do tempo de estudo em casa.
