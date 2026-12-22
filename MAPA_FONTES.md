@@ -26,6 +26,8 @@ A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no 
 - **Aula 7 (íris):** a ação do Ministério Público de São Paulo é de julho de 2026, e a fiscalização da ANPD não tinha decisão final conhecida. Rever antes do semestre.
 - **Aula 8 (O'Neil introdução e cap. 1):** comparar com o livro o modelo do jantar, o beisebol, as três perguntas e o caso da professora, que os slides contam pelo *Washington Post*.
 - **Aula 8 (Floridi cap. 7):** os seis problemas vêm do artigo de Tsamados e outros (2021), do qual Floridi é coautor. Comparar com o capítulo.
+- **Aula 9 (Mulholland e Frajhof):** os slides partem do texto da LGPD, e não do capítulo. Comparar a posição das autoras sobre o direito à explicação.
+- **Aula 9 (o que pode mudar):** a revisão de decisões automatizadas está na agenda da ANPD para 2027 e 2028, e o PL 2338/2023 pode ser votado em fevereiro de 2027. Rever o slide 20 antes do semestre.
 - **O'Neil:** os capítulos foram conferidos na edição em inglês. Falta conferir a edição brasileira.
 - **Aula 12 (IA generativa):** escolher as fontes. Nenhuma obra da bibliografia é posterior a 2023.
 - **Aula 13 (marco legal da IA):** a Câmara adiou para fevereiro de 2027 a votação do PL 2338/2023. Rever antes do semestre.

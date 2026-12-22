@@ -102,3 +102,11 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 ## 2026-12-22 · Exercício 2: enunciado aprovado
 
 **Decidido.** O enunciado e os critérios do exercício 2 estão aprovados, no site e nos slides da aula 7. Substitui a observação da entrada "Slides das aulas 7 e 8" de que ele era rascunho. O exercício 3 e o seminário continuam como rascunho.
+
+## 2026-12-22 · Slides das aulas 9 e 10
+
+**Em avaliação.** Mesmo formato das aulas anteriores.
+
+- **Aula 9:** os direitos do titular em cinco perguntas; o art. 20 da LGPD (revisão e explicação); a pessoa que só carimba; o veto à revisão humana. O caso brasileiro é o do motorista desligado do aplicativo 99 (STJ, 2024). A segunda metade é a revisão para a prova, com dois casos fictícios: um em sala e outro para casa.
+- **Aula 10:** só orientações para o dia da prova. As questões e o gabarito não entram neste repositório, que é público.
+- Proposta para a prova: 90 minutos, sem consulta, em três partes (questões curtas, 4; um sistema que decide, 3; um dilema, 3). Se mudar, mudar os slides 29 da aula 9 e 3 a 5 da aula 10.

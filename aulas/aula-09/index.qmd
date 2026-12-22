@@ -11,7 +11,7 @@ Direitos do titular; pedir revisão de decisão automatizada; revisão para a pr
 
 ## Materiais
 
-Vou publicar os slides aqui antes da aula.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-09-slides.pdf"}
 
 ## Entregas
 

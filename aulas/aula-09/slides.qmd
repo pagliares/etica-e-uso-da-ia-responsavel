@@ -1,0 +1,542 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 09 · Meus direitos diante do algoritmo"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Meus direitos diante do algoritmo {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 09
+:::
+
+## Roteiro da aula
+
+- O que você pode exigir de quem tem os seus dados
+- Quando quem decide é o algoritmo: o direito à revisão
+- Aconteceu aqui: o motorista desligado do aplicativo
+- Como escrever um bom pedido
+- Revisão para a prova
+
+## Para começar
+
+**Pegue a avaliação que você fez em casa:** um sistema que decide sobre pessoas, com a **opacidade**, a **escala** e o **dano** dele.
+
+**Em duplas (6 min):**
+
+1. Escolham o sistema com o **dano** mais grave.
+2. Imaginem que ele decidiu **contra você**. A quem reclamar?
+3. O que vocês **pediriam**: uma explicação, uma correção, outra decisão?
+
+Na aula 8, Carla teve o crediário negado. Hoje ela descobre o que pode **exigir**.
+
+# O que você pode exigir {background-color="#08292a"}
+
+## Quem é quem
+
+| Na lei | Quem é | No caso de Carla |
+|:-----------------|:---------------------------------------------|:------------------------|
+| **Titular** | A pessoa de quem os dados falam | Carla |
+| **Controlador** | Quem decide **para quê** e **como** usar os dados | A loja |
+
+- O pedido vai para o **controlador**. “Foi o sistema” não é resposta: o sistema não é ninguém na lei.
+- Se a empresa procurada não cuida desses dados, deve dizer isso e, se souber, **indicar quem cuida**.
+
+**Para discutir:** a loja comprou o programa de outra empresa. Isso muda a quem Carla deve pedir?
+
+::: {.legenda-figura}
+Fonte: LGPD, arts. 5º, V e VI, e 18, §§ 3º e 4º. Definições simplificadas. Quem paga pelo dano é o tema da aula 13.
+:::
+
+## Os direitos em cinco perguntas
+
+| A pergunta de Carla | O direito (LGPD, art. 18) |
+|:------------------------------------------------|:-------------------------------------------|
+| **Vocês têm dados meus? Quais?** | Confirmação e **acesso** (I e II) |
+| **E se estiverem errados?** | **Correção** (III) |
+| **Vocês precisam mesmo disto?** | Bloqueio ou **eliminação** do excesso (IV) |
+| **Para quem passaram?** | Saber com quem houve **compartilhamento** (VII) |
+| **Posso voltar atrás no meu sim?** | **Revogar** o consentimento (IX) e pedir a eliminação (VI) |
+
+Você já usou alguns deles no **exercício 2**, ao procurar na política como pedir acesso e eliminação.
+
+::: {.legenda-figura}
+As perguntas são minhas. O artigo traz ainda a portabilidade (V) e a informação sobre poder não consentir (VIII).
+:::
+
+## Quanto custa e quanto demora
+
+:::: {.columns}
+::: {.column width="32%"}
+::: {.numero-grande}
+15 dias
+:::
+é o prazo máximo para a resposta **completa** sobre os seus dados.
+:::
+::: {.column width="68%"}
+- A **simplificada** deve ser imediata. O pedido é **gratuito**.
+- A completa diz a origem dos dados, os **critérios** e a **finalidade**.
+- O pedido **não pode ser usado contra você**.
+:::
+::::
+
+**Se não atenderem:** ANPD, Procon ou Justiça. A ANPD exige que você tenha **procurado a empresa antes**. Guarde o protocolo.
+
+::: {.legenda-figura}
+Fontes: LGPD, arts. 18, §§ 1º, 5º e 8º, 19, 21 e 22; ANPD, página “Fluxo da petição do titular”.
+:::
+
+## Todo direito tem limite
+
+| O pedido | Por que pode ser negado |
+|:------------------------------------|:-----------------------------------------------------|
+| “Apaguem a minha dívida do cadastro.” | Corrigir é trocar o errado pelo certo, e a dívida **existe** |
+| “Apaguem as minhas notas fiscais.” | A lei obriga a empresa a **guardar** |
+| “Quero os dados do meu vizinho.” | O direito é do **titular** |
+| “Apaguem tudo, retirei o meu sim.” | Parte dos dados pode ter **outra base** na lei |
+
+A empresa pode dizer não. Mas precisa dizer **por quê**.
+
+::: {.legenda-figura}
+Fonte: LGPD, arts. 7º, 16, I, e 18, § 4º, II. Os exemplos são meus e fictícios.
+:::
+
+## Atividade: que direito resolve?
+
+**Em duplas (8 min).** Que direito cada pessoa deve usar? Escrevam o pedido em **uma frase**.
+
+1. O plano de saúde de Rita registrou uma doença que ela nunca teve.
+2. João recebe ligações de uma empresa em que nunca se cadastrou.
+3. A escola de inglês exige a religião do aluno na matrícula.
+4. Bia aceitou receber ofertas da farmácia e se arrependeu.
+5. O banco recusou a conta de Leo em dois segundos, sem dizer por quê.
+
+**Um deles** pede um direito que ainda não vimos. Qual?
+
+::: {.legenda-figura}
+Situações fictícias, criadas para a disciplina.
+:::
+
+## O que cada caso pode mostrar
+
+| Caso | Leitura possível |
+|:------------------|:--------------------------------------------------------------|
+| 1. Rita | **Correção**. O erro é grave: é um dado **sensível** |
+| 2. João | **Acesso**, para saber o que têm e **de onde veio** |
+| 3. Escola | **Eliminação**: o dado é excessivo para ensinar inglês |
+| 4. Bia | **Revogar o consentimento** e pedir a eliminação |
+| 5. Leo | O direito que falta: **revisão da decisão automatizada** |
+
+**Repare:** o acesso costuma vir **primeiro**. Só dá para corrigir o que se consegue ver.
+
+::: {.legenda-figura}
+Leituras minhas, para comparar com as das duplas. Outros direitos também podem caber.
+:::
+
+# Quando quem decide é o algoritmo {background-color="#08292a"}
+
+## O artigo 20
+
+> O titular dos dados tem direito a solicitar a **revisão** de decisões tomadas **unicamente** com base em tratamento automatizado de dados pessoais que **afetem seus interesses**.
+>
+> — Lei nº 13.709/2018 (LGPD), art. 20 (trecho)
+
+- **Revisão:** olhar de novo. Não é garantia de que a resposta mude.
+- **Unicamente:** nenhuma pessoa decidiu. Foi assim com Carla?
+- **Afetem seus interesses:** o artigo cita, por exemplo, o **perfil de crédito**.
+
+::: {.legenda-figura}
+Destaques meus. Redação dada pela Lei nº 13.853/2019.
+:::
+
+## Dois pedidos num artigo só
+
+:::: {.columns}
+::: {.column width="50%"}
+**“Expliquem”** (§ 1º)
+
+Informações **claras e adequadas** sobre os critérios da decisão.
+:::
+::: {.column width="50%"}
+**“Olhem de novo”** (caput)
+
+A **revisão** da decisão automatizada que afetou você.
+:::
+::::
+
+- A empresa pode guardar o **segredo** comercial.
+- Se ela se negar a explicar por causa dele, a ANPD **pode auditar** o sistema em busca de discriminação (§ 2º).
+
+**Lembre a aula 8:** é um dos remédios para a caixa que é preta por **segredo**.
+
+::: {.legenda-figura}
+Fonte: LGPD, art. 20.
+:::
+
+## O tamanho da palavra “unicamente”
+
+![](quem-decide.svg){fig-alt="Três jeitos de decidir. Só a máquina: a recusa sai na hora, e o artigo 20 vale. A pessoa carimba: alguém confirma sem examinar, e aqui está a disputa. A pessoa decide: alguém examina o caso e pode discordar, e o artigo 20 não se aplica." width="92%"}
+
+**Para discutir:** uma empresa quer escapar do artigo 20. Que caminho **fácil** ela tem?
+
+::: {.legenda-figura}
+Esquema simplificado, feito para a disciplina. Os limites do artigo 20 ainda são discutidos.
+:::
+
+## A pessoa que confia demais
+
+::::: {style="font-size: 0.95em;"}
+Estudantes operaram um **simulador de voo**. Sabiam que o assistente automático **podia errar**, e os instrumentos, não.
+
+:::: {.columns}
+::: {.column width="40%"}
+::: {.numero-grande}
+3,9 de 6
+:::
+ordens erradas foram seguidas, em média.
+:::
+::: {.column width="60%"}
+- Bastava olhar os instrumentos.
+- Quase um em cada quatro seguiu **as seis**.
+- É o **viés de automação**: confiar demais na máquina.
+:::
+::::
+
+**Para discutir:** basta pôr uma pessoa no fim?
+:::::
+
+::: {.legenda-figura}
+Fonte: SKITKA, L.; MOSIER, K. Relatório final à NASA (NCC 2-986), estudo 1, com 80 universitários.
+:::
+
+## Quando o humano é só um símbolo
+
+**Amsterdã, abril de 2023.** A Uber desligou quatro motoristas, acusados de fraude. Eles foram à Justiça.
+
+:::: {.columns}
+::: {.column width="50%"}
+**A empresa**
+
+Funcionários revisavam os casos: a decisão era humana.
+:::
+::: {.column width="50%"}
+**O tribunal**
+
+Não ficou provado que a revisão fosse muito mais do que um **ato simbólico**.
+:::
+::::
+
+- Os motoristas **não foram ouvidos**.
+- Uma revisão de verdade **examina**, **ouve** e **pode discordar**.
+
+::: {.legenda-figura}
+Fontes: Worker Info Exchange, 04/04/2023 (entidade que apoiou os motoristas); TechCrunch, 05/04/2023. O último item é um comentário meu.
+:::
+
+## Quem faz a revisão?
+
+::::: {style="font-size: 0.95em;"}
+Em **2019**, o Congresso aprovou que a revisão fosse feita por **uma pessoa**. O presidente vetou o trecho.
+
+:::: {.columns}
+::: {.column width="42%"}
+::: {.numero-grande}
+40 de 41
+:::
+votos necessários no Senado para derrubar o veto. **Faltou um.**
+:::
+::: {.column width="58%"}
+- **O motivo:** a exigência inviabilizaria muitas empresas e afetaria a oferta de **crédito**.
+- **O resultado:** a lei **não garante** uma pessoa na revisão.
+:::
+::::
+:::::
+
+::: {.legenda-figura}
+Fontes: Mensagem de veto nº 288/2019; Congresso Nacional, Veto nº 24/2019, sessão de 02/10/2019. Na Câmara, 261 votaram contra o veto, mais do que os 257 necessários.
+:::
+
+## Atividade: pessoa ou máquina?
+
+**Metade da sala defende cada lado (10 min).** Primeiro, três minutos para preparar **dois argumentos**.
+
+:::: {.columns}
+::: {.column width="50%"}
+**“Toda revisão deve ser feita por uma pessoa.”**
+
+Pensem em: quem sabe ouvir uma situação fora do comum? Quem responde?
+:::
+::: {.column width="50%"}
+**“Outro sistema pode revisar.”**
+
+Pensem em: e se forem milhões de pedidos? Pessoas não erram nem discriminam?
+:::
+::::
+
+**Depois, troquem de lado:** qual foi o **melhor argumento** do outro grupo?
+
+**Para fechar:** em que decisões vocês exigiriam uma pessoa **sempre**?
+
+## O que ainda pode mudar
+
+- **Regra da ANPD:** a revisão de decisões automatizadas está na lista de temas que a agência quer regular em **2027 e 2028**.
+- **Marco legal da IA** (PL 2338/2023): o texto aprovado no Senado, em dezembro de 2024, prevê o direito à **revisão humana** em certos casos. A Câmara adiou a votação para fevereiro de 2027.
+
+::: {.callout-important appearance="simple"}
+**Projeto não é lei.** Na prova, vale o artigo 20 como está hoje.
+:::
+
+::: {.legenda-figura}
+Fontes: ANPD, Resolução nº 37, de 21/12/2026, conforme Atlas Público e Tele.Síntese; Mattos Filho, sobre o texto do Senado; Correio Braziliense, 22/12/2026. Situação em dez. 2026.
+:::
+
+# Aconteceu aqui: desligado do aplicativo {background-color="#08292a"}
+
+## O motorista e a plataforma
+
+Um motorista foi excluído do aplicativo **99**. Segundo a empresa, ele encerrava corridas longe do destino pedido.
+
+:::: {.columns}
+::: {.column width="50%"}
+**O motorista**
+
+Foi excluído de repente, sem aviso e **sem poder se defender**. Pediu para voltar e ser indenizado. Disse ainda que outra pessoa usou os dados dele.
+:::
+::: {.column width="50%"}
+**A empresa**
+
+Suspendeu o acesso para apurar, concluiu que ele descumpriu as regras e só então o **bloqueou de vez**.
+:::
+::::
+
+**Antes de seguir:** o motorista é um **titular de dados** diante do aplicativo? A nota e as reclamações dos passageiros são **dados dele**?
+
+::: {.legenda-figura}
+Fonte: STJ, REsp 2.135.783/DF, Terceira Turma, julgado em 18/06/2024.
+:::
+
+## O que o STJ decidiu
+
+- **Sim, são dados pessoais:** a LGPD protege o perfil profissional do motorista.
+- Ele deve **saber o motivo** da suspensão e pode **pedir a revisão**, com direito de defesa.
+- Em caso grave, a plataforma pode suspender **na hora** e ouvir depois.
+
+**E ele? Perdeu.** Para o tribunal, soube do motivo e pôde se defender antes do bloqueio definitivo.
+
+**Para discutir:** ele perdeu o caso. Quem **ganhou** com esta decisão?
+
+::: {.legenda-figura}
+Fonte: STJ, REsp 2.135.783/DF. O tribunal não examinou se outra pessoa usou os dados: não cabe rever fatos nesse tipo de recurso.
+:::
+
+# Como pedir {background-color="#08292a"}
+
+## Um bom pedido tem cinco partes
+
+| A parte | O que escrever |
+|:----------------------------|:---------------------------------------------------|
+| 1. **Quem sou** | Nome e um dado que permita achar o cadastro |
+| 2. **O que aconteceu** | A decisão, a data e o efeito em mim |
+| 3. **O que quero saber** | Que dados e critérios foram usados |
+| 4. **O que quero que façam** | Corrigir, rever, levar em conta um fato novo |
+| 5. **Como me responder** | O contato, o prazo e o número do protocolo |
+
+- Citar o artigo **ajuda**, mas não é obrigatório.
+- Seja breve e claro, e **guarde cópia**.
+
+::: {.legenda-figura}
+Roteiro meu, com base na LGPD, arts. 18 a 20.
+:::
+
+## Atividade: ajude Carla
+
+> “Prezada Carla, seu pedido foi negado por política interna de crédito.”
+
+**Em duplas (10 min).** A resposta veio em segundos. Carla é cliente nova e paga aluguel em dia há quatro anos. Escrevam o pedido dela em **até oito linhas**, com as **cinco partes**.
+
+**Troquem com outra dupla.** Agora vocês são a loja:
+
+- Entenderam **o que** ela quer?
+- Dá para responder só “política interna” de novo?
+
+::: {.legenda-figura}
+Caso fictício, o mesmo da aula 8: Carla fez 50 pontos, e precisava de 60.
+:::
+
+## Um pedido possível
+
+> Sou Carla, cliente cadastrada com este e-mail. Em 27/09, meu crediário foi negado em poucos segundos, sem explicação.
+>
+> Peço que informem **que dados e critérios** foram usados e que a decisão seja **revista** (LGPD, art. 20). Na revisão, considerem que pago aluguel em dia há quatro anos. Os comprovantes estão em anexo.
+>
+> Se possível, quero que **uma pessoa** examine o caso. Respondam por este e-mail, com o número do protocolo.
+
+**Repare:** ela pede uma pessoa, mas não diz que a lei obriga. Por quê?
+
+::: {.legenda-figura}
+Exemplo fictício, para comparar com o das duplas. Não é um modelo jurídico.
+:::
+
+# Revisão para a prova {background-color="#08292a"}
+
+## Como será a prova
+
+**Segunda, 18/10, às 19h.** Individual, em sala, sem consulta e sem IA. Vale **4,0 pontos** da nota final.
+
+| Parte | O que pede | Pontos (de 10) |
+|:---------------------------|:---------------------------------------------|:------:|
+| **1. Questões curtas** | Aplicar uma ideia a uma situação pequena | 4 |
+| **2. Um sistema que decide** | Fazer uma conta simples, explicar e apontar direitos | 3 |
+| **3. Um dilema** | Analisar um caso e defender uma posição | 3 |
+
+- **Não precisa decorar** números de artigos, datas nem nomes de estudos.
+- Precisa saber **usar** as ideias e **justificar**.
+
+## O mapa da matéria: aulas 2 a 5
+
+| Aula | As ideias | Você sabe responder? |
+|:--:|:--------------------------------------|:----------------------------------------------|
+| **2** | Lei, moral e ética; consequências, deveres, virtudes | Algo pode ser legal e errado? Por quê? |
+| **3** | Agir sem inteligência; variável substituta | Por que tirar a coluna “raça” não basta? |
+| **4** | Cinco princípios; discurso ético vazio | Como alguém de fora cobraria esta promessa? |
+| **5** | Paz, controle e contexto; perfis | O que se perde quando tudo é registrado? |
+
+**Sozinho (2 min):** marque cada linha com **sei**, **mais ou menos** ou **não sei**.
+
+## O mapa da matéria: aulas 6 a 9
+
+| Aula | As ideias | Você sabe responder? |
+|:--:|:--------------------------------------|:----------------------------------------------|
+| **6** | Quase-identificador; k-anonimato; ruído | Por que tirar o nome não basta? |
+| **7** | Consentimento em quatro perguntas; dado sensível | Este “aceito” vale? O que falha? |
+| **8** | Opacidade, escala e dano; contrafactual | O que precisaria mudar para o sim? |
+| **9** | Direitos do titular; revisão | O que Carla pode exigir, e de quem? |
+
+**Marque também estas.** O “não sei” é o melhor lugar para começar o resumo de casa.
+
+## Não confunda
+
+| Parece igual… | …mas não é |
+|:-----------------------------|:--------------------------------------------------------|
+| **Legal** e **ético** | A lei diz o que é permitido. A ética pergunta se é certo |
+| **Anônimo** e **sem nome** | Sem nome, ainda dá para achar a pessoa cruzando tabelas |
+| **Aceitar** e **consentir** | Consentir exige ser livre, informado e inequívoco |
+| **Explicação** e **revisão** | Uma diz o motivo. A outra olha de novo |
+| **Explicar** e **justificar** | Saber a regra não mostra que ela é justa |
+
+**Com a turma:** que outra dupla de palavras confunde você?
+
+## Um caso para revisar tudo
+
+Uma imobiliária usa um programa que dá nota de 0 a 100 a quem quer alugar. Ele olha a **renda**, o **bairro atual** e as **postagens públicas** da pessoa. Abaixo de 50, a recusa sai na hora.
+
+Davi, estudante, recebeu: *“Cadastro não aprovado.”* No formulário que ele assinou, havia a frase:
+
+> “Autorizo o uso dos meus dados para análise e outros fins.”
+
+A imobiliária também quer publicar uma planilha “anônima” dos recusados, com **bairro**, **data de nascimento** e **profissão**.
+
+**Antes de analisar:** quem é afetado, além de Davi?
+
+::: {.legenda-figura}
+Caso fictício, criado para a disciplina.
+:::
+
+## Atividade: cada grupo, uma aula
+
+::::: {style="font-size: 0.89em;"}
+**Em grupos de três ou quatro (12 min).** Cada grupo responde a **uma** pergunta, com **fatos do caso**:
+
+| Aula | A pergunta |
+|:------:|:----------------------------------------------------------------|
+| **2 e 4** | Que lente e que princípio mostram melhor o problema? |
+| **3** | O programa pode discriminar sem usar a raça? Como? |
+| **5** | As postagens são públicas. Então, pode? |
+| **6** | A planilha é mesmo anônima? |
+| **7** | A autorização vale? O que falha? |
+| **8** | Que nota ele leva em opacidade, escala e dano? |
+| **9** | O que Davi pode pedir, e a quem? |
+
+**Com a turma:** cada grupo responde em **um minuto**.
+:::::
+
+## O que cada aula pode mostrar
+
+::::: {style="font-size: 0.87em;"}
+- **2 e 4:** pelos deveres, a imobiliária aceitaria essa regra se estivesse no lugar de Davi? Falta **explicabilidade**.
+- **3:** sim. O **bairro** pode ser uma variável substituta.
+- **5:** público não quer dizer “para qualquer uso”. A postagem saiu do **contexto**.
+- **6:** não. Bairro, nascimento e profissão, **juntos**, podem apontar uma pessoa.
+- **7:** não é para uma **finalidade determinada**: “outros fins” é genérico. Também pode faltar liberdade.
+- **8:** opaco, com dano sério. A **escala** depende de quantas imobiliárias o usam.
+- **9:** à **imobiliária**: acesso, correção, explicação e **revisão**, porque ninguém olhou o caso.
+:::::
+
+::: {.legenda-figura}
+Leituras possíveis, minhas. Não são um gabarito.
+:::
+
+## O que uma boa resposta tem
+
+**A pergunta:** a autorização que Davi assinou é um consentimento válido?
+
+| Resposta | O que falta ou sobra |
+|:----------------------------------------------------|:------------------------------------|
+| “Não, porque fere a LGPD.” | Falta dizer **o quê** e **por quê** |
+| “Consentimento é a manifestação livre, informada…” | Repete a definição e **não usa o caso** |
+| “Não. A frase ‘outros fins’ não diz para que os dados serão usados, e a lei exige uma finalidade determinada.” | Tem a **posição**, o **fato** e a **ideia** |
+
+A receita é sempre a mesma: **posição + fato do caso + ideia da aula**. No dilema, some o **melhor argumento contrário**.
+
+## Um segundo caso, para casa
+
+Uma empresa de ônibus instala câmeras que detectam **sinais de sono** no rosto dos motoristas. O sistema apita e avisa a central. Com três avisos no mês, o motorista perde o **bônus**, sem que ninguém reveja as imagens. A empresa diz que os acidentes caíram.
+
+1. Quem **ganha** e quem **perde**? Que princípios entram em conflito?
+2. O motorista pode **dizer não** à câmera?
+3. O sistema erra mais com quem usa **óculos**. O que isso muda?
+4. O que ele pode **pedir**, e a quem?
+5. A sua posição: usar, não usar ou usar **com condições**?
+
+::: {.legenda-figura}
+Caso fictício, criado para a disciplina. Sinais do rosto podem ser dados sensíveis: pense nisso na pergunta 2.
+:::
+
+## O que fica de hoje
+
+- Você pode **ver**, **corrigir**, **limitar** e **apagar** dados seus, dentro de limites. O pedido é gratuito.
+- Diante de uma decisão só da máquina, pode pedir **explicação** e **revisão**.
+- A lei de hoje **não garante** que uma pessoa faça a revisão.
+- Uma pessoa que só carimba não protege ninguém.
+
+**Na próxima aula (18/10):** a **prova**. Não há aula na segunda 11/10.
+
+**Depois dela:** você tem direitos. Mas continua livre quando um sistema escolhe o que você **vê**?
+
+## Para casa
+
+No mínimo **1h40**, até 17/10:
+
+- **Reler** as anotações das aulas 2 a 9 e fazer um **resumo de uma página** (1h).
+- **Analisar** os dois casos de revisão, o de Davi e o do motorista de ônibus, e **anotar as dúvidas** (40 min).
+
+::: {.callout-tip appearance="simple"}
+Comece pelas linhas que você marcou com **não sei**. Fazer o resumo à mão, com as suas palavras, já é estudar.
+:::
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
