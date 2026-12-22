@@ -9,7 +9,7 @@ Objetivos, ementa, cronograma e avaliação; critérios da autoavaliação; um d
 
 ## Materiais
 
-Vou publicar os slides aqui antes da aula.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-01-slides.pdf"}
 
 ## Entregas
 

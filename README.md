@@ -23,7 +23,7 @@ professor.qmd             apresentação do professor
 aulas/aula-NN/index.qmd   página da aula: conteúdo, materiais, entregas, estudo em casa
 exercicios/               enunciados dos três exercícios
 projeto/                  enunciado do seminário em grupo
-recursos/                 estilos do site e dos slides, capa e fundos
+recursos/                 estilos do site e dos slides, capa e fundos (`scripts/gerar-fundo-slides.py` gera o dos slides)
 scripts/                  geração da capa, dos fundos, dos slides em PDF e do mapa de progresso
 DECISOES.md               registro das decisões de planejamento
 MAPA_FONTES.md            ementa × bibliografia (apoio ao professor; não entra no site)

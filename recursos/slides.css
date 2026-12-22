@@ -1,5 +1,5 @@
 /* Estilo comum a todos os slides da disciplina */
-.reveal table { font-size: 0.6em; }
+.reveal table { font-size: 0.7em; }
 .reveal pre code { font-size: 0.85em; line-height: 1.35; }
 .reveal .slide p, .reveal .slide li { font-size: 0.9em; }
 .reveal .callout { font-size: 0.85em; }
@@ -73,7 +73,7 @@
      ::: {.aula-numero}
      Aula 04
      :::                                                                       */
-.reveal .slides section.level1.titulo-aula h1 { font-size: 2.2em; line-height: 1.1; padding-right: 20%; }
+.reveal .slides section.level1.titulo-aula h1 { font-size: 2.2em; line-height: 1.1; padding-right: 28%; }
 .reveal .slides section.level1.titulo-aula .aula-numero p {
   color: #e0a030; font-size: 0.7em; font-weight: 600;
   letter-spacing: 0.1em; text-transform: uppercase; margin-top: 0.6em;
@@ -87,8 +87,8 @@ html.print-pdf .reveal #title-slide { padding-left: 11% !important; padding-righ
    Reveal copia as classes de cada slide (level1, level2...) para o elemento de
    fundo correspondente, inclusive no modo de impressão (?print-pdf), por isso
    as regras abaixo valem para a tela e para o PDF.
-   - Slides de conteúdo (##): azul bem claro, para a leitura no projetor, com
-     redemoinhos no estilo Van Gogh e a constelação da capa esmaecidos nas bordas
+   - Slides de conteúdo (##): verde bem claro, para a leitura no projetor, com
+     redemoinhos no estilo Van Gogh e pontos ligados, como os da capa, esmaecidos nas bordas
      (recursos/fundo/slides-conteudo.svg, gerado por scripts/gerar-fundo-slides.py)
      e títulos no verde-petróleo da capa.
    - Slides de abertura de seção (#): o mesmo fundo escuro da capa. */
@@ -106,7 +106,7 @@ html.print-pdf .reveal #title-slide { padding-left: 11% !important; padding-righ
   background-position: center;
 }
 
-/* Títulos dos slides de conteúdo: verde-petróleo com o traço turquesa da capa. */
+/* Títulos dos slides de conteúdo: verde-petróleo com o traço dourado da capa. */
 .reveal .slides section.level2 > h2 { color: #08292a; }
 .reveal .slides section.level2 > h2::after {
   content: ""; display: block; width: 70px; height: 4px;
@@ -116,7 +116,7 @@ html.print-pdf .reveal #title-slide { padding-left: 11% !important; padding-righ
 .reveal .slides section.level2 > h2:empty::after { display: none; }
 
 /* Aberturas de seção: texto claro sobre o fundo escuro. */
-.reveal .slides section.level1 h1 { color: #ffffff; }
+.reveal .slides section.level1 h1 { color: #ffffff; font-size: 2.2em; padding-right: 28%; } /* não passa por cima da pessoa da capa */
 .reveal .slides section.level1 h1::after {
   content: ""; display: block; width: 110px; height: 5px;
   background: #e0a030; margin-top: 0.35em;
@@ -145,3 +145,6 @@ html.print-pdf .reveal .slides section.level1 { padding-left: 11% !important; bo
 .reveal .slides section.codigo-compacto pre { margin: 0.3em 0; }
 .reveal .slides section.codigo-compacto pre code { font-size: 0.8em; line-height: 1.3; }
 .reveal .slides section.codigo-compacto p { margin: 0.3em 0; }
+
+/* Número em destaque numa coluna (ex.: aula 1, o caso das notas na Inglaterra). */
+.reveal .numero-grande p { font-size: 2.6em; font-weight: 700; line-height: 1; color: #0f766e; margin: 0.1em 0 0.15em; text-align: left; }

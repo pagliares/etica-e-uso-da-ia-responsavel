@@ -46,3 +46,12 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 ## 2026-12-22 · Site
 
 **Decidido.** Mesma estrutura do site de Introdução à Ciência de Dados, com identidade própria: verde-petróleo e dourado, e a capa “Órbitas”, que mostra uma pessoa cercada pelos dados que deixa. Slides e notebooks entram depois, aula a aula.
+
+## 2026-12-22 · Slides das aulas 1 e 2
+
+**Em avaliação.** Mesmo formato dos slides de Introdução à Ciência de Dados: Quarto (reveal.js), com PDF gerado na publicação e link na página da aula. O fundo dos slides de conteúdo é o mesmo desenho, em verde e dourado.
+
+- **Aula 1:** o dilema vem primeiro, antes da apresentação do programa. É uma situação fictícia (o Enem cancelado e um algoritmo que dá as notas), seguida do caso real da Inglaterra em 2020. A posição escrita em casa volta na aula 2 e na aula 18.
+- **Aula 2:** ética, moral e lei; três lentes (consequências, deveres e virtudes), aplicadas ao experimento do Facebook de 2012.
+- As ideias de Cortella e Barros Filho na aula 2 vêm de uma resenha acadêmica do livro. Falta conferir no exemplar.
+- As fontes dos casos estão no pé de cada slide. As situações inventadas são identificadas como fictícias.

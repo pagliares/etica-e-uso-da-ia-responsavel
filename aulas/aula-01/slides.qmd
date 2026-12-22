@@ -1,0 +1,331 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 01 · Apresentação do Programa de Ensino"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Apresentação do Programa de Ensino {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 01
+:::
+
+## Roteiro da aula
+
+- Um dilema para abrir a conversa
+- A disciplina: ementa, objetivos e metodologia
+- Conteúdo programático: as seis unidades
+- Avaliação, autoavaliação justificada e uso de IA
+- Datas importantes e bibliografia
+
+## Boas-vindas
+
+- Disciplina do **2º período** do bacharelado em Ciência de Dados, ICSA/UNIFAL-MG, campus Varginha.
+- **30 h** em **18 aulas** de 1h40, de 2/8 a 15/12/2027.
+- **Segundas, das 19h às 20h40** (horário a confirmar).
+- Não é preciso ser bom em programação: só duas aulas usam Python, com o código pronto.
+- Todo o material fica no site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
+
+# Um dilema para abrir a conversa {background-color="#08292a"}
+
+## E se o Enem fosse cancelado?
+
+Uma emergência nacional cancela o Enem, e as universidades precisam preencher as vagas. O governo propõe um algoritmo que calcula a nota de cada estudante a partir de:
+
+- uma **classificação dos alunos** de cada escola, do melhor ao pior, feita pelos professores;
+- o **desempenho da escola** nos anos anteriores.
+
+No país inteiro, a distribuição das notas ficaria parecida com a dos anos anteriores.
+
+::: {.legenda-figura}
+Situação fictícia, criada para a disciplina.
+:::
+
+## Sua primeira posição
+
+**1. Sozinho (3 min)**
+
+Você usaria esse algoritmo? Escreva **sim**, **não** ou **sim, com condições**, e uma frase com o motivo.
+
+**2. Em duplas (7 min)**
+
+- Quem ganha e quem perde com essa decisão?
+- Uma aluna excelente estuda numa escola que nunca teve notas altas. Que nota ela recebe?
+- Se não for o algoritmo, o que você põe no lugar dele?
+
+## Aconteceu de verdade
+
+**Inglaterra, 2020.** A pandemia cancelou os *A-levels*, os exames que contam para entrar na universidade.
+
+- Os professores enviaram a nota que cada aluno provavelmente teria e uma classificação da turma.
+- O Ofqual, órgão que regula os exames, aplicou um modelo baseado no **histórico da escola** em cada matéria, ajustado pelo desempenho anterior dos alunos.
+- O objetivo era manter as notas comparáveis às dos outros anos. Segundo o órgão, algumas escolas mandaram previsões altas demais.
+
+::: {.legenda-figura}
+Fontes: Ofqual, relatório da avaliação de 2020 (resumo executivo); ITV News, 14/08/2020.
+:::
+
+## O resultado
+
+:::: {.columns}
+::: {.column width="38%"}
+::: {.numero-grande}
+39,1%
+:::
+das notas dadas pelos professores foram **reduzidas**. Só 2,3% subiram.
+:::
+::: {.column width="62%"}
+- Em turmas com até cinco alunos, valia a nota do professor, em geral mais alta que a do modelo.
+- Turmas pequenas eram mais comuns nas **escolas particulares**.
+- Houve protestos. Quatro dias depois, o governo recuou: valeu a nota do professor, ou a do modelo, se fosse maior.
+:::
+::::
+
+::: {.legenda-figura}
+Fontes: Tes, 13/08/2020; FFT Education Datalab, 08/2020; GOV.UK, 17/08/2020.
+:::
+
+## O que está em jogo
+
+| Pergunta | Tema da disciplina |
+|:------------------------------------------------------|:------------------------------|
+| O que torna uma decisão certa ou errada? | Ética (aulas 1 a 4) |
+| Os alunos sabiam como a nota era calculada? | Transparência (aula 8) |
+| Como contestar a nota dada por um modelo? | Direitos (aula 9) |
+| Quem responde pelo erro: o modelo, o órgão ou o governo? | Responsabilidades (aula 13) |
+| Por que alguns grupos perderam mais que outros? | Viés e justiça (aula 14) |
+
+## Sua posição, agora por escrito
+
+Você mudou de ideia depois de conhecer o caso inglês? Levante a mão: **sim**, **não** ou **com condições**.
+
+::: {.callout-tip appearance="simple"}
+**Em casa, escreva meia página** com a sua posição sobre o dilema e os motivos dela. Não é para entregar. Guarde o texto: na **aula 18** voltamos a ele, para ver o que mudou no seu modo de pensar.
+:::
+
+# A disciplina {background-color="#08292a"}
+
+## Ementa
+
+> Ética, Privacidade e Vigilância, Consentimento e Transparência. Direitos, Deveres e Liberdade Individuais. Uso de Dados Pessoais e Responsabilidades. Impactos Sociais.
+
+Cada tópico da ementa vira uma unidade do curso. Uma sexta unidade reúne os seminários e o fechamento.
+
+## Objetivos
+
+Ao final da disciplina, você deve conseguir:
+
+::: {style="font-size: 0.9em;"}
+- distinguir ética, moral e lei e analisar um caso de IA com princípios explícitos;
+- avaliar se uma coleta de dados respeita a privacidade e se o consentimento é válido;
+- dizer que direitos uma pessoa tem diante de uma decisão automatizada;
+- usar IA generativa de forma responsável e apontar quem responde por um dano;
+- medir uma diferença de tratamento entre grupos e discutir seus efeitos;
+- apresentar e defender a análise ética de um sistema real.
+:::
+
+## Como serão as aulas
+
+- Aulas expositivas dialogadas, sempre com **casos** e tempo para discussão.
+- **Dois laboratórios leves** no Google Colab, nas aulas 6 e 14, sem instalar nada.
+- **Três exercícios individuais** curtos, feitos em casa.
+- **Um seminário em grupo** sobre um sistema real que decide sobre pessoas.
+- Depois de cada aula, reserve **no mínimo 1h40** de estudo em casa.
+
+## Um combinado para as discussões
+
+- Discordar de um argumento não é atacar quem o defende.
+- Toda posição vem com um **motivo**, e não só com um “eu acho”.
+- Mudar de ideia diante de um bom argumento é sinal de que a aula funcionou.
+- Ninguém é obrigado a contar experiências pessoais. O que for contado aqui fica aqui.
+
+# Conteúdo programático {background-color="#08292a"}
+
+## Unidades I e II
+
+**I. Ética** [· Aulas 1 a 4]{.secao-inline}
+
+- O que é ética; por que a IA levanta questões éticas; princípios para uma IA responsável.
+
+**II. Privacidade e Vigilância, Consentimento e Transparência** [· Aulas 5 a 8]{.secao-inline}
+
+- Privacidade, publicidade dirigida e perfis.
+- Laboratório: tirar o nome de uma tabela basta para proteger as pessoas?
+- Consentimento na Lei Geral de Proteção de Dados (LGPD); caixas-pretas e explicação de decisões.
+
+## Unidades III e IV
+
+**III. Direitos, Deveres e Liberdades Individuais** [· Aulas 9 e 11]{.secao-inline}
+
+- Seus direitos diante do algoritmo.
+- Recomendação, eleições e autonomia; o dever que vai além da lei.
+
+**IV. Uso de Dados Pessoais e Responsabilidades** [· Aulas 12 e 13]{.secao-inline}
+
+- Usar IA generativa com responsabilidade.
+- Quem responde quando a IA erra; carros autônomos; o marco legal da IA.
+
+## Unidades V e VI
+
+**V. Impactos Sociais** [· Aulas 14 e 15]{.secao-inline}
+
+- Laboratório: comparar aprovações e erros entre dois grupos.
+- Trabalho, crédito e o custo ambiental da IA.
+
+**VI. Seminários e fechamento** [· Aulas 16 a 18]{.secao-inline}
+
+- Apresentação dos seminários.
+- Retrospectiva: o dilema de hoje revisto e um compromisso ético pessoal.
+
+# Avaliação {background-color="#08292a"}
+
+## Sistema de avaliação
+
+| Componente | Data | Pontos |
+|:-------------------------------------|:---------------------------|:----:|
+| Prova individual (aulas 2 a 9) | Seg 18/10 | 4,0 |
+| Exercícios individuais (três, de peso igual) | 30/08, 27/09 e 17/11* | 2,0 |
+| Seminário em grupo (até quatro integrantes) | 06/12 e 13/12 | 3,0 |
+| Autoavaliação justificada | Qua 15/12 | 1,0 |
+| **Total** | | **10,0** |
+
+\* A aula extra de 17/11 ainda será confirmada.
+
+## Exercícios individuais
+
+| Exercício | Tema | Lançamento | Entrega |
+|:--:|:------------------------------|:---------------:|:----------------:|
+| 1 | Um dilema, uma posição | Aula 4 (23/08) | Aula 5 (30/08) |
+| 2 | O que eu aceitei? | Aula 7 (20/09) | Aula 8 (27/09) |
+| 3 | Posso confiar nesta resposta? | Aula 12 (08/11) | Aula 13 (17/11, a confirmar) |
+
+- Cada exercício cabe em 1h40, o tempo de estudo em casa de uma aula.
+- A entrega é pelo Moodle, até o início da aula.
+
+## Seminário em grupo
+
+- Grupos de **até quatro integrantes**.
+- Tema: a análise ética de **um sistema real** que use dados ou IA para decidir sobre pessoas, de preferência no Brasil.
+- Lançado na **aula 11 (25/10)** e apresentado nas **aulas 16 e 17 (06/12 e 13/12)**.
+- **Entrega única**: os slides vão pelo Moodle no dia da apresentação do grupo.
+- O site sugere temas e uma divisão do trabalho em quatro etapas.
+
+## Autoavaliação justificada
+
+Você atribui a si mesmo uma nota de **0 a 1,0** e a justifica em cerca de uma página.
+
+::: {.callout-important appearance="simple"}
+**Avalio a qualidade e a coerência da justificativa, e não a nota que você se deu.** Reconhecer uma falha com franqueza não tira ponto.
+:::
+
+Apoie cada afirmação em um exemplo concreto:
+
+- sua participação nas aulas e sua contribuição para o seminário;
+- como você usou IA nos trabalhos, e se declarou esse uso;
+- o que você faria diferente.
+
+## Como avalio a justificativa
+
+| Critério | O que procuro |
+|:--------------|:------------------------------------------------------|
+| Evidências | As afirmações vêm com exemplos que dá para verificar |
+| Coerência | A nota combina com o que o texto conta |
+| Reflexão | O texto reconhece acertos e falhas e diz o que mudaria |
+
+- **Hoje:** os critérios.
+- **Aula 11 (25/10):** uma prévia curta em sala, sem nota.
+- **Aula 18 (15/12):** entrega pelo Moodle.
+
+## Qual das duas vale mais?
+
+:::: {.columns}
+::: {.column width="50%"}
+**Texto A · nota pedida: 1,0**
+
+“Fui um ótimo aluno, participei muito e me dediquei ao máximo ao seminário.”
+:::
+::: {.column width="50%"}
+**Texto B · nota pedida: 0,7**
+
+“Falei em quatro aulas. No seminário, fiz a parte sobre a LGPD, mas entreguei com dois dias de atraso, e o grupo teve pouco tempo para ensaiar. Eu combinaria prazos antes.”
+:::
+::::
+
+**Para pensar:** o que muda na nossa honestidade quando há um incentivo para inflar a própria nota?
+
+::: {.legenda-figura}
+Textos fictícios, escritos para a disciplina.
+:::
+
+## Uso de IA nos trabalhos
+
+- **Nos exercícios e no seminário, pode**, desde que você declare o uso e responda pelo resultado.
+- Na declaração, diga **qual ferramenta** usou, **para quê** e **o que verificou**.
+- Não coloque dados pessoais de outras pessoas nessas ferramentas.
+- **Na prova, não.**
+
+::: {.callout-note appearance="simple"}
+**Exemplo de declaração:** “Usei uma ferramenta de IA para revisar a gramática e sugerir um título. Conferi no texto da LGPD o artigo que ela citou e corrigi o número.”
+:::
+
+## Prova Especial e recuperação
+
+- Quem não obtiver nota mínima **6,0** tem direito ao **Instrumento de Recuperação de Aprendizagem**, sobre todo o conteúdo do semestre.
+- A nota final será a **maior** entre:
+  a) a nota do semestre; ou
+  b) a média simples entre a nota do semestre e a nota da recuperação.
+- As datas da Prova Especial e da recuperação ainda serão definidas.
+
+## Datas para anotar
+
+| Data | O que acontece |
+|:-------------------:|:------------------------------------------------|
+| Seg 30/08 | Entrega do exercício 1 |
+| Seg 27/09 | Entrega do exercício 2 |
+| Seg 18/10 | **Prova** |
+| Seg 25/10 | Lançamento do seminário · prévia da autoavaliação |
+| Qua 17/11 | Aula extra, a confirmar · entrega do exercício 3 |
+| Seg 06/12 e 13/12 | **Seminários** |
+| Qua 15/12 | Retrospectiva · entrega da autoavaliação |
+
+Sem aula nas segundas 06/09, 11/10, 01/11 e 15/11. O cronograma completo está no site.
+
+# Bibliografia {background-color="#08292a"}
+
+## Bibliografia básica
+
+- FLORIDI, Luciano. *The ethics of artificial intelligence: principles, challenges, and opportunities*. Oxford: Oxford University Press, 2023.
+- BOSTROM, Nick; YUDKOWSKY, Eliezer. The ethics of artificial intelligence. In: FRANKISH, Keith; RAMSEY, William M. (Eds.). *The Cambridge handbook of artificial intelligence*. Cambridge: Cambridge University Press, 2014. p. 316–334.
+- O'NEIL, Cathy. *Algoritmos de destruição em massa: como o Big Data aumenta a desigualdade e ameaça a democracia*. Tradução: Rafael Abraham. Santo André, SP: Editora Rua do Sabão, 2021.
+
+## Bibliografia complementar
+
+::: {style="font-size: 0.8em;"}
+- WALLACH, Wendell; ALLEN, Colin. *Moral Machines: Teaching Robots Right from Wrong*. New York; Oxford: Oxford University Press, 2008.
+- KEARNS, Michael; ROTH, Aaron. *The Ethical Algorithm: The Science of Socially Aware Algorithm Design*. New York: Oxford University Press, 2019.
+- FRAZÃO, Ana; MULHOLLAND, Caitlin (coord.). *Inteligência artificial e direito: ética, regulação e responsabilidade*. 2. ed. São Paulo: Revista dos Tribunais, 2020.
+- PINHEIRO, Patrícia Peck. *Proteção de dados pessoais: comentários à Lei n. 13.709/2018 (LGPD)*. 2. ed. São Paulo: Saraiva Jur, 2021.
+- CORTELLA, Mario Sergio; BARROS FILHO, Clóvis de. *Ética e vergonha na cara!*. Campinas, SP: Papirus, 2014.
+:::
+
+## Como vamos usar os livros
+
+- As leituras que peço em casa são **em português**: O'Neil, Frazão e Mulholland, Cortella e Barros Filho e a própria LGPD.
+- **Floridi**, **Bostrom e Yudkowsky**, **Kearns e Roth** e **Wallach e Allen** estão em inglês e servem de base para os meus slides. Quando eu indicar um trecho deles, a leitura será opcional.
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
