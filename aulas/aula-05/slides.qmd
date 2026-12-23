@@ -160,7 +160,7 @@ de queda, aproximadamente, nas visitas a artigos da Wikipédia ligados ao **terr
 ::: {.column width="66%"}
 - Ler uma enciclopédia não é crime, mas muita gente parece ter desistido.
 - O pesquisador chama isso de **efeito inibidor** (em inglês, *chilling effect*).
-- **Cuidado:** a queda veio **depois** da notícia, mas outros fatos da época também podem ter pesado.
+- **Cuidado:** os 30% vêm de um **modelo estatístico**. Na comparação simples das médias, a queda foi de quase 20%. E outros fatos da época também podem ter pesado.
 :::
 ::::
 
