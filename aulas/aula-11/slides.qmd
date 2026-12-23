@@ -212,6 +212,7 @@ Leituras minhas, para comparar com as das duplas.
 
 ## O botão “Eu votei”
 
+::::: {style="font-size: 0.9em;"}
 **Estados Unidos, 2 de novembro de 2010.** O Facebook mostrou a 60 milhões de pessoas um botão “Eu votei”, com fotos de **amigos** que já tinham clicado.
 
 :::: {.columns}
@@ -219,15 +220,17 @@ Leituras minhas, para comparar com as das duplas.
 ::: {.numero-grande}
 340 mil
 :::
-votos a mais, na estimativa do estudo. Cerca de **280 mil** por influência **entre amigos**.
+votos a mais, na estimativa do estudo.
 :::
 ::: {.column width="66%"}
 - **Sem os amigos**, o lembrete não teve efeito no voto.
 - Em cada pessoa, o efeito foi mínimo: **0,39 ponto percentual**.
+- Do total, cerca de **280 mil** vieram da influência **entre amigos**.
 :::
 ::::
 
 **Para discutir:** ninguém pediu voto para candidato. Há problema?
+:::::
 
 ::: {.legenda-figura}
 Fonte: BOND, R. et al. A 61-million-person experiment in social influence and political mobilization. *Nature*, v. 489, 2012.
