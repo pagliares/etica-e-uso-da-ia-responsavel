@@ -3,7 +3,7 @@ title: "Ética e uso responsável da IA"
 subtitle: "O livro da disciplina · Prof. Rodrigo Martins Pagliares"
 ---
 
-Este livro acompanha as aulas. Escrevo cada seção ao longo do semestre, com casos reais, muitos deles brasileiros, e publico aqui assim que fica pronta. Uma seção já publicada pode ganhar exemplos e correções depois das aulas, então vale voltar a ela.
+Este livro acompanha as aulas. Ele é escrito e revisado ao longo do semestre, com casos reais, muitos deles brasileiros. Uma seção já publicada pode ganhar exemplos e correções depois das aulas, então vale voltar a ela.
 
 O livro complementa a [bibliografia](../referencias.qmd) da disciplina e não a substitui. As leituras pedidas em **Estudo em casa**, na página de cada aula, continuam valendo.
 
@@ -18,6 +18,14 @@ A situação de cada seção aparece no sumário:
 - [Publicada]{.selo .selo-publicado} completa, pronta para estudar.
 
 Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **Criar uma issue**, ao lado de cada página.
+
+## Uso de IA neste livro
+
+Usei o Claude (Opus 5.6), da Anthropic, para escrever os rascunhos das seções, buscar as fontes e desenhar as figuras.
+
+A revisão é minha e ainda não terminou. Ela inclui abrir as fontes e conferir números, datas, leis e citações. Enquanto uma seção estiver [Em construção]{.selo .selo-construcao}, leia-a como rascunho. O que eu mudar de importante entra no [registro de mudanças](index.qmd#registro-de-mudancas).
+
+Quem assina, responde. A [seção 4.1](4-1-usar-ia-generativa-com-responsabilidade.qmd) explica por que declarar e o que uma boa declaração precisa dizer.
 
 ## Sumário
 
@@ -80,7 +88,7 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 
 : {tbl-colwidths="[62,16,22]"}
 
-## Registro de mudanças
+## Registro de mudanças {#registro-de-mudancas}
 
 | Data | O que mudou |
 |:-:|---|
@@ -92,5 +100,6 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 | 23/12/2026 | Rascunho do capítulo 5, Impactos sociais |
 | 23/12/2026 | Rascunho do capítulo 6, Da análise ao compromisso |
 | 23/12/2026 | Novo exemplo na seção 6.1 e correção dos 340 mil votos na 3.2 |
+| 23/12/2026 | Declaração do uso de IA, nesta página e no PDF |
 
 : {tbl-colwidths="[22,78]"}

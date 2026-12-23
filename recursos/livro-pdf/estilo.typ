@@ -45,11 +45,9 @@
   #text(fill: dourado, versao)
 ]
 
-#let sumario(nota) = {
+#let sumario() = {
   show outline.entry.where(level: 1): set block(above: 1.3em)
   show outline.entry.where(level: 1): set text(weight: "bold")
   show link: set text(fill: black)
   outline(title: [Sumário], depth: 2, indent: 1.2em)
-  v(1fr)
-  text(size: 0.9em, nota)
 }

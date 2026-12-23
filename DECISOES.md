@@ -248,3 +248,11 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 
 - **6.1:** o exemplo anterior, um sistema que prevê abandono de curso, era o mesmo caso do exercício 1 e antecipava a resposta. O novo, o Pontual, prevê faltas a consultas em postos de saúde. Foi comparado com os três exercícios, os temas do seminário, os dois laboratórios e os casos de revisão da aula 9. As questões da prova não estão no repositório.
 - **3.2 e aula 11:** os 340 mil votos não são a soma do efeito direto. São cerca de 60 mil de quem viu a mensagem e 280 mil por influência entre amigos.
+
+## 2026-12-23 · Declaração de uso de IA no livro
+
+**Decidido.** A apresentação do livro declara que os rascunhos foram feitos com ajuda de IA e que a revisão é do professor. A redação da nota está em avaliação.
+
+- Segue as partes ensinadas na seção 4.1: a ferramenta, para quê, o que foi verificado e o que mudou.
+- O PDF copia o texto da página do livro, logo abaixo do sumário. Basta mudar em `livro/index.qmd`.
+- Quando a revisão terminar, atualizar a nota, que hoje diz que ela ainda não terminou.

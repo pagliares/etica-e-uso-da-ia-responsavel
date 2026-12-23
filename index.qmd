@@ -9,7 +9,7 @@ title-block-banner-color: "#ffffff"
 Bem-vindo ao site da disciplina. Aqui ficam o livro, o cronograma, os slides, os notebooks e os enunciados dos exercícios e do seminário.
 
 ::: {.chamada-livro}
-**Ética e uso responsável da IA** é o livro da disciplina. Escrevo e publico as seções aqui no site, ao longo do semestre. Também dá para baixar tudo em PDF.
+**Ética e uso responsável da IA** é o livro da disciplina. As seções são publicadas aqui no site e revisadas ao longo do semestre. Também dá para baixar tudo em PDF.
 
 [Abrir o livro](livro/index.qmd){.btn .btn-success}
 :::
