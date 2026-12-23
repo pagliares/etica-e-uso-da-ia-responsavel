@@ -11,7 +11,8 @@ Laboratório: comparar aprovações e erros entre dois grupos; por que critério
 
 ## Materiais
 
-Vou publicar os slides aqui antes da aula. O notebook do laboratório também ficará aqui, com o botão **Abrir no Colab**.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-14-slides.pdf"}
+- Laboratório: [Abrir no Colab](https://colab.research.google.com/github/pagliares/etica-e-uso-da-ia-responsavel/blob/main/aulas/aula-14/laboratorio.ipynb){target="_blank"} · [ver o notebook aqui](laboratorio.ipynb) · tabela fictícia: [bolsa de teste](dados/bolsa_piloto.csv)
 
 ## Entregas
 

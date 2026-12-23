@@ -34,5 +34,10 @@ A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no 
 - **Aula 11 (eleições):** o STF julga a regra que proíbe as redes de recomendar perfis de campanha, com término previsto para 05/02/2027. Rever o slide 23 antes do semestre.
 - **Aula 12 (IA generativa):** a bibliografia não cobre o tema. Os slides usam normas e estudos de 2023 a 2026, citados em cada slide.
 - **Aula 12 (normas):** a UNIFAL-MG criou em dezembro de 2026 uma comissão para propor uma nova política de IA, com prazo de 90 dias. Rever os slides 22 e 26 antes do semestre.
-- **Aula 13 (marco legal da IA):** a Câmara adiou para fevereiro de 2027 a votação do PL 2338/2023. Rever antes do semestre.
+- **Aula 13 (marco legal da IA):** a Câmara adiou para fevereiro de 2027 a votação do PL 2338/2023. Os slides usam análises e reportagens sobre o texto do relator, e não o texto oficial. Rever os slides 30 a 33 da aula 13 e o 30 da aula 14 antes do semestre.
+- **Aula 13 (Mulholland e Gomes):** os slides partem do texto das leis, e não dos capítulos. Comparar a posição de Mulholland sobre responsabilidade com e sem culpa e a de Gomes sobre carros autônomos.
+- **Aula 13 (Wallach e Allen cap. 3):** os slides usam só a pergunta do capítulo. Comparar com o livro.
+- **Aula 13 (o que pode mudar):** o recurso da Tesla, o Tema 1.404 do STJ (dano presumido por repasse de dados), o PL 1317/2023 (carros autônomos) e um possível recurso no caso de Aracaju. Rever antes do semestre.
+- **Aula 14 (Kearns e Roth cap. 2):** os slides partem dos artigos originais. Comparar com o capítulo os nomes das medidas de justiça e os exemplos.
+- **Aula 14 (O'Neil cap. 5):** comparar com o livro o círculo do policiamento. O estudo de Oakland é citado pela *Science News*.
 - **LGPD, art. 20:** o texto vigente garante pedir a revisão de decisões automatizadas, mas já não exige que ela seja feita por uma pessoa.

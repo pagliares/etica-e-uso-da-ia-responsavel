@@ -124,3 +124,12 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 ## 2026-12-22 · Exercício 3 e seminário: enunciados aprovados
 
 **Decidido.** Os enunciados e os critérios do exercício 3 e do seminário estão aprovados, no site e nos slides das aulas 11 e 12. Substitui a observação da entrada "Slides das aulas 11 e 12" de que eram rascunho. Com isso, nenhum enunciado continua como rascunho.
+
+## 2026-12-23 · Slides das aulas 13 e 14 e laboratório
+
+**Em avaliação.** Mesmo formato das aulas anteriores.
+
+- **Aula 13:** o atropelamento de Tempe (2018) e o caso da Tesla (júri de 2025); quatro tipos de responsabilidade; controlador e operador na LGPD; o marco legal da IA, ainda projeto. O caso brasileiro é o da mulher confundida duas vezes por reconhecimento facial em Aracaju (sentença de 2026), contado sem o nome dela. No fim, os grupos começam a responder à quinta pergunta do seminário.
+- **Aula 14:** o COMPAS; três portas de entrada do viés; laboratório com uma tabela fictícia de bolsas, em que cada nota de corte iguala uma medida de justiça e desiguala as outras. O caso brasileiro é a falta de dados sobre os erros do reconhecimento facial.
+- O notebook lê a tabela da branch `main` no GitHub: só funciona no Colab depois da publicação. Os números citados nos slides vêm dessa tabela. Se ela mudar, conferir os slides.
+- As aulas têm cerca de 45 (aula 13) e 65 minutos (aula 14) de atividades. Se apertar, cortar o debate do slide 33 da aula 13 e o do slide 30 da aula 14.
