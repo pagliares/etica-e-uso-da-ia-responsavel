@@ -3,13 +3,147 @@ title: "1.1 Um dilema para começar"
 subtitle: "Capítulo 1 · Ética"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [1](../aulas/aula-01/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [1](../aulas/aula-01/index.qmd).
 
-## O que vem nesta seção
+Este livro começa com uma decisão, e não com uma definição. Você vai tomar uma posição agora, com o que já sabe. Depois vai conhecer um caso real parecido e ver se ela resiste. As definições chegam na [seção 1.2](1-2-o-que-e-etica.qmd).
 
-- E se o Enem fosse cancelado e um algoritmo desse as notas?
-- O que aconteceu na Inglaterra em 2020
-- Quem ganha, quem perde e quem decide
-- Como discordar com respeito e bons argumentos
+## E se o Enem fosse cancelado?
 
-**Na bibliografia:** O'Neil, introdução.
+Imagine que uma emergência nacional cancele o Enem. Não há como aplicar a prova, e as universidades precisam preencher as vagas. O governo propõe um algoritmo, isto é, uma sequência de passos que um computador executa, para calcular a nota de cada estudante. Ele usa duas informações:
+
+- uma **classificação dos alunos** de cada escola, do melhor ao pior, feita pelos professores;
+- o **desempenho da escola** nos anos anteriores.
+
+No país inteiro, a distribuição das notas ficaria parecida com a dos anos anteriores.
+
+A situação é fictícia. Na pandemia, o Enem de 2020 foi adiado para janeiro e fevereiro de 2021, mas não foi cancelado.
+
+::: {.callout-note}
+## Pare aqui e escreva
+Você usaria esse algoritmo? Responda **sim**, **não** ou **sim, com condições**, e dê o motivo em uma frase. Guarde a resposta. Vamos voltar a ela no fim da seção e, de novo, na [seção 6.2](6-2-um-compromisso-etico.qmd).
+:::
+
+## A mesma turma em duas escolas
+
+Para entender o que o algoritmo faz, vamos segui-lo numa turma inventada, com dez alunos. Em vez da nota do Enem, usaremos três conceitos: A, B e C.
+
+A turma estuda na Escola do Vale. Nos anos anteriores, de cada dez alunos dessa escola, um tirou A, três tiraram B e seis tiraram C. O algoritmo distribui os conceitos deste ano na mesma proporção, seguindo a classificação: o A vai para a primeira colocada, os três B para os seguintes e os seis C para os demais.
+
+Agora ponha **a mesma turma**, na mesma ordem, na Escola da Colina. Lá, de cada dez alunos, cinco costumam tirar A, quatro tiram B e um tira C.
+
+| Posição | Aluno | O professor esperava | Na Escola do Vale | Na Escola da Colina |
+|:-:|---|:-:|:-:|:-:|
+| 1 | Ana | A | A | A |
+| 2 | Bruno | A | **B** | A |
+| 3 | Carla | A | **B** | A |
+| 4 | Davi | B | B | **A** |
+| 5 | Elisa | B | **C** | **A** |
+| 6 | Fábio | B | **C** | B |
+| 7 | Gabi | B | **C** | B |
+| 8 | Hugo | C | C | **B** |
+| 9 | Iara | C | C | **B** |
+| 10 | João | C | C | C |
+
+: {tbl-colwidths="[12,16,24,24,24]"}
+
+Os dados são fictícios. Em negrito, os conceitos diferentes do que o professor esperava.
+
+No Vale, cinco alunos recebem menos do que o professor esperava. Na Colina, ninguém perde e quatro ganham. Elisa fica com C numa escola e com A na outra, sem que nada tenha mudado nela.
+
+Pense também no caso extremo. Se nenhum aluno do Vale tivesse tirado A nos anos anteriores, o algoritmo não teria nenhum A para distribuir. Nem Ana receberia um, por melhor que fosse.
+
+O algoritmo não errou nenhuma conta. Ele fez o que foi pedido: repetir o passado da escola. O problema, se houver um, está no pedido.
+
+## Aconteceu de verdade
+
+Em 2020, a pandemia cancelou na Inglaterra os *A-levels*, os exames que contam para entrar na universidade. Cada escola enviou, para cada aluno, a nota que ele provavelmente teria e uma classificação da turma. O Ofqual, órgão que regula os exames no país, aplicou então um modelo que previa a distribuição das notas de cada escola, com base no histórico dela, ajustado pelo desempenho anterior dos alunos daquele ano.
+
+O modelo inglês era mais cuidadoso que o da nossa turma inventada, mas partia da mesma ideia. As notas saíram em 13 de agosto:
+
+- **39,1%** das notas enviadas pelas escolas foram reduzidas, quase sempre em um nível;
+- cerca de **2,3%** subiram.
+
+Houve protestos nas ruas de Londres e de outras cidades. Quatro dias depois, em 17 de agosto, o governo e o Ofqual recuaram. Passou a valer a nota enviada pela escola, ou a do modelo, se fosse maior.
+
+## Quem ganha, quem perde e quem decide
+
+Essas três perguntas ajudam a começar a análise de quase qualquer sistema.
+
+**Quem perdeu?** O Ofqual sabia do risco para o ótimo aluno de uma escola com histórico fraco. Estimou que isso afetava cerca de 0,2% das notas. Disse também que não tinha como saber de antemão quais precisavam de correção, e contava com os recursos dos alunos para corrigi-las. Pouco no conjunto, mas para cada um desses alunos o que estava em jogo era a vaga.
+
+**Quem ganhou?** Nenhuma estatística prevê bem as notas de um grupo muito pequeno. Por isso, em matérias com até cinco alunos na escola, valia a nota enviada pelos professores, em geral mais alta que a do modelo. Turmas assim eram mais comuns nas escolas particulares. A regra tinha um motivo técnico, e o efeito foi uma vantagem para quem já tinha mais.
+
+**Quem decidiu?** Não foi o algoritmo. O ministro da Educação cancelou os exames e determinou que as notas fossem calculadas e padronizadas. O Ofqual desenhou o modelo. Pessoas escolheram o objetivo, os dados e as exceções. Quando alguém diz “foi o sistema”, vale perguntar quem pediu o sistema e para quê.
+
+## O outro lado
+
+Seria fácil concluir que bastava confiar nos professores. O Ofqual tinha bons argumentos contra isso.
+
+O primeiro é que, sem ajuste, as notas subiriam muito de um ano para outro. A nota máxima, A*, passaria de 7,7% para 13,9% do total. Um A de 2020 valeria menos que um A de 2019, e as escolas mais prudentes nas previsões sairiam prejudicadas.
+
+O segundo é que a análise do próprio órgão não encontrou sinal de que o modelo criasse viés contra algum grupo de alunos, como os mais pobres. Entre tipos de escola, a distância aumentou, mas a solução que substituiu o modelo também não foi neutra. Veja a parcela de notas A ou A*:
+
+| Notas A ou A* | 2019 | Modelo, 2020 | Nota final, 2020 |
+|---|:-:|:-:|:-:|
+| Escolas particulares | 43,3% | 48,7% | 60,4% |
+| Escolas públicas comuns | 19,5% | 22,1% | 32,7% |
+| **Diferença, em pontos percentuais** | **23,8** | **26,6** | **27,7** |
+
+: {tbl-colwidths="[40,18,20,22]"}
+
+Os números são do Ofqual, de dezembro de 2020, e a diferença foi calculada para este livro. As escolas públicas da tabela são as *comprehensive*, que não selecionam alunos por prova.
+
+A distância cresceu com o modelo e cresceu mais um pouco com a nota final. As duas opções tinham custo, e nenhuma dispensava uma escolha: o que é mais importante proteger, e quem paga por isso?
+
+Para o presidente do Ofqual, parecia improvável, olhando para trás, que aquela política pudesse dar certo. É fácil achar uma regra justa no conjunto, escreveu ele aos deputados, mas essa opinião muda depressa quando se sente o efeito dela na própria vida.
+
+## Discordar bem
+
+Num dilema como este, pessoas inteligentes e de boa-fé chegam a respostas diferentes. Quatro cuidados tornam a conversa útil:
+
+1. **Dê um motivo.** “Acho injusto” encerra a conversa. “Acho injusto porque Elisa responde pelo passado de outros alunos” permite que alguém responda.
+2. **Separe fatos de valores.** “O modelo reduziu 39% das notas” se confere numa fonte. “Isso é inaceitável” se defende com argumentos.
+3. **Responda ao melhor argumento contrário,** e não ao mais fraco. Aqui, o melhor é o das notas que perdem o valor.
+4. **Mude de ideia quando for o caso.** Não é derrota. É o que os bons argumentos fazem.
+
+## Para discutir
+
+1. Releia a sua resposta do começo da seção. Você a mantém? O que pesou mais?
+2. Está certo dar a um aluno uma nota que depende da escola em que ele estuda? A resposta muda se a previsão acertar quase sempre?
+3. Sem prova e sem algoritmo, como você preencheria as vagas? Quem sairia perdendo com a sua solução?
+4. O aluno tinha direito de saber como a nota dele foi calculada? E de pedir que uma pessoa a revisse?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+Não há gabarito. Uma boa resposta:
+
+- diz **quem** é afetado, e não só “a sociedade”;
+- compara a proposta com uma **alternativa real**, e não com um mundo sem problemas;
+- se for “sim, com condições”, diz quem cumpre cada condição e como alguém de fora confere;
+- na pergunta 2, separa duas coisas: acertar **na média** e ser justo com **cada pessoa**.
+:::
+
+## Resumo
+
+- Um algoritmo pode fazer todas as contas certas e ainda assim produzir um resultado injusto, porque alguém escolheu o que ele deve buscar.
+- Usar o passado de um grupo para decidir sobre uma pessoa faz com que ela responda pelo que outros fizeram.
+- Diante de um sistema, comece por três perguntas: quem ganha, quem perde e quem decide.
+- Não usar o algoritmo também é uma escolha, com seus próprios custos.
+- Uma posição ética vem com um motivo e responde ao melhor argumento contrário.
+
+O caso das notas volta em outros capítulos: a transparência na [seção 2.4](2-4-transparencia-e-caixas-pretas.qmd), o direito de contestar na [3.1](3-1-meus-direitos-diante-do-algoritmo.qmd), a responsabilidade na [4.2](4-2-quem-responde-quando-a-ia-erra.qmd) e a justiça entre grupos na [5.1](5-1-vies-e-justica-algoritmica.qmd).
+
+## Para saber mais
+
+A leitura desta semana é a introdução de *Algoritmos de destruição em massa*, de Cathy O'Neil ([Referências](../referencias.qmd)). Ela conta o caso de uma professora elogiada pela escola e demitida por causa da nota que um algoritmo lhe deu. Leia com as três perguntas em mente.
+
+## Fontes
+
+- OFQUAL. *Awarding GCSE, AS, A level, advanced extension awards and extended project qualifications in summer 2020: interim report. Executive summary*. Ago. 2020. [Texto](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/909035/6656-2_-_Executive_summary.pdf). O modelo, os grupos pequenos e a alta prevista das notas.
+- OFQUAL. *Summer 2020 results analysis: GCSE, AS and A level*. Dez. 2020, tabela 2. [Texto](https://dera.ioe.ac.uk/36997/1/Summer_2020_results_analysis_-_GCSE_AS_and_A_level_171220.pdf). As notas por tipo de escola.
+- OFQUAL. *Statement from Roger Taylor, Chair, Ofqual*. 17 ago. 2020. [Texto](https://www.gov.uk/government/news/statement-from-roger-taylor-chair-ofqual). O recuo.
+- OFQUAL. *Written statement from Chair of Ofqual to the Education Select Committee*. 2 set. 2020. [Texto](https://www.gov.uk/government/news/written-statement-from-chair-of-ofqual-to-the-education-select-committee). Quem decidiu, os 0,2% e a avaliação do presidente do órgão.
+- TES. *A levels 2020: 39% of teachers' grades moderated down*. 13 ago. 2020. [Texto](https://www.tes.com/news/levels-2020-39-teachers-grades-moderated-down). As notas que caíram e as que subiram.
+- FFT EDUCATION DATALAB. *A-level results 2020: why independent schools have done well out of this year's awarding process*. Ago. 2020. [Texto](https://ffteducationdatalab.org.uk/2020/08/a-level-results-2020-why-independent-schools-have-done-well-out-of-this-years-awarding-process/). As turmas pequenas.
+- ITV NEWS. *Students protest against A-level result downgrades*. 17 ago. 2020. [Texto](https://itv.com/news/central/2020-08-17/students-expected-to-protest-against-a-level-result-downgrades). Os protestos.
+- CNN BRASIL. *Enem 2020 será em 17 e 24 de janeiro de 2021, diz MEC*. 8 jul. 2020. [Texto](https://www.cnnbrasil.com.br/nacional/enem-2020-sera-em-17-e-24-de-janeiro-de-2021-diz-mec/). O adiamento do Enem.

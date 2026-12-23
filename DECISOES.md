@@ -161,4 +161,15 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 
 ## 2026-12-23 · Título do livro
 
-**Decidido.** O livro se chama *Ética e uso responsável da IA*, sem subtítulo. É parecido com o nome da disciplina, Ética e uso da IA responsável, mas não igual: conferir a ordem das palavras ao citar um e outro. Substitui o item "Título" da entrada "Livro da disciplina". A divisão em capítulos e seções continua em avaliação.
+**Decidido.** O livro se chama *Ética e uso responsável da IA*, sem subtítulo. É parecido com o nome da disciplina, Ética e uso da IA responsável, mas não igual: conferir a ordem das palavras ao citar um e outro. Substitui o item "Título" da entrada "Livro da disciplina".
+
+## 2026-12-23 · Divisão do livro
+
+**Decidido.** O livro tem seis capítulos, um por unidade da disciplina, com as seções propostas na entrada "Livro da disciplina".
+
+## 2026-12-23 · Rascunho da seção 1.1 do livro
+
+**Em avaliação.** Mesmo caso dos slides da aula 1. A seção fica como "Em construção" até a revisão do professor.
+
+- Acrescenta uma turma fictícia de dez alunos, que passa pelo mesmo algoritmo em duas escolas, e os argumentos do Ofqual a favor do modelo.
+- Não tem a parte "O que diz a lei" do modelo de seção: ética, moral e lei só aparecem na 1.2, e o direito de revisão, na 3.1.
