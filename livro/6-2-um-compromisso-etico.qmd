@@ -3,13 +3,190 @@ title: "6.2 Um compromisso ético"
 subtitle: "Capítulo 6 · Da análise ao compromisso"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [18](../aulas/aula-18/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [18](../aulas/aula-18/index.qmd).
 
-## O que vem nesta seção
+No começo deste livro, uma emergência cancelou o Enem. O governo propôs um algoritmo que calculava a nota de cada aluno pela classificação feita pelos professores e pelo passado da escola. Você respondeu: **sim**, **não** ou **sim, com condições**.
 
-- O dilema do começo, revisto
-- Honestidade quando há incentivo para não ser honesto
-- O que cada capítulo acrescentou
-- Um compromisso que dá para cumprir
+Procure essa resposta. Se não a guardou, escreva o que lembra dela, numa frase.
 
-**Na bibliografia:** Floridi, cap. 13; O'Neil, conclusão.
+O algoritmo é o mesmo. Quem mudou, talvez, foi você.
+
+## O dilema do começo, revisto
+
+Na [seção 1.1](1-1-um-dilema-para-comecar.qmd), havia três perguntas: quem ganha, quem perde e quem decide. Veja quantas cabem agora no mesmo caso:
+
+| O que vimos | A pergunta sobre o algoritmo das notas |
+|---|---|
+| **1. Ética** | É certo dar a Elisa a nota da escola dela? |
+| **2. Privacidade e transparência** | Quem vai ver a classificação? Elisa entende como a nota saiu? |
+| **3. Direitos e deveres** | Ela pode pedir que uma pessoa reveja? |
+| **4. Responsabilidades** | Quem responde pela vaga que ela perdeu? |
+| **5. Impactos sociais** | O erro cai mais sobre que grupo? |
+| **6. Análise** | Manter, mudar ou abandonar? E quem confere? |
+
+: {tbl-colwidths="[36,64]"}
+
+Releia a sua resposta com essas perguntas ao lado. O que você manteria, palavra por palavra? O que parece apressado?
+
+Mudar de ideia não é sinal de que a primeira resposta era tola. E mantê-la não é teimosia, se agora ela tem motivos que antes não tinha.
+
+## De “com condições” a condições
+
+Muita gente responde “sim, com condições”. É uma boa resposta, desde que as condições existam. Compare:
+
+| Em vez de… | Prefira… |
+|---|---|
+| “O algoritmo deve ser justo.” | “Antes de valer, o governo publica quantas notas caem, por tipo de escola.” |
+| “Deve haver transparência.” | “Cada aluno recebe a conta da própria nota.” |
+| “Cabe recurso.” | “Uma pessoa responde em cinco dias, antes da matrícula.” |
+| “Se der errado, a gente revê.” | “Se mais de 10% das notas caírem, vale a do professor.” |
+
+: {tbl-colwidths="[38,62]"}
+
+Os números são inventados. O que importa é a diferença entre as colunas. À esquerda, há desejos. À direita, alguém faz alguma coisa, outra pessoa pode conferir, e está escrito o que acontece se falhar.
+
+Saber o que é certo, porém, é só uma parte. A outra é **fazer** o que é certo quando custa. Sobre isso, um dado ajuda.
+
+## O dado secreto
+
+Imagine um jogo. Você joga um dado escondido e informa o número. Ganha em dinheiro o que disser: um real pelo 1, seis pelo 6. Ninguém vai conferir.
+
+O que você diria?
+
+Esse jogo foi repetido muitas vezes. O pesquisador não sabe quem mentiu. Mas sabe que, num grupo grande e honesto, cada número aparece mais ou menos o mesmo tanto. Se o 6 aparece demais, alguém mentiu. É como a regra da moeda, da [seção 2.2](2-2-tirar-o-nome-basta.qmd): mostra o grupo sem expor ninguém.
+
+Um estudo juntou 72 experimentos desse tipo, com mais de 32 mil pessoas. O resultado surpreende quem pensa mal da humanidade. Em média, **três quartos** do que daria para ganhar mentindo ficaram na mesa.
+
+Para os autores, a melhor explicação junta duas vontades: a de **ser** honesto e a de **parecer** honesto. A segunda incomoda um pouco. Parte da nossa honestidade depende de alguém poder desconfiar.
+
+## Quando a medida vira meta
+
+Na Universidade de Cádiz, na Espanha, 122 alunos deram nota a si mesmos. Só para metade ela contava na média:
+
+| A nota do aluno | O aluno se deu | O professor deu | As duas andavam juntas? |
+|---|:-:|:-:|---|
+| **Não contava** | 6,9 | 6,8 | Um pouco |
+| **Contava** | 7,7 | 7,4 | Quase nada |
+
+: {tbl-colwidths="[24,22,24,30]"}
+
+Não houve uma explosão de notas dez. O que aconteceu foi mais discreto: a nota deixou de **informar**. Quando não valia nada, ela dizia alguma coisa sobre quem tinha ido bem. Quando passou a valer, quase não dizia mais.
+
+A antropóloga Marilyn Strathern resumiu o problema numa frase: quando uma medida vira uma **meta**, deixa de ser uma boa medida. A ideia é conhecida como **lei de Goodhart**, e você já a encontrou aqui várias vezes. O clique media interesse, até virar meta e produzir títulos que enganam. As palavras do currículo mostravam experiência, até o candidato escrever para o robô.
+
+Ela vale também para a ética. Se a empresa premia quem marca “revisado” em todos os itens, terá todos os itens marcados. Terá revisão?
+
+## E se a IA responde por você?
+
+Em 2025, pesquisadores repetiram o jogo do dado com uma novidade. A pessoa podia mandar uma IA informar o número. Veja quantas foram honestas:
+
+![A parte de pessoas honestas, conforme o jeito de informar o número.](figuras/6-2-delegar.svg){fig-alt="Barras com a parte de pessoas honestas. Quem informa o número por conta própria: 95 por cento. Quem dá uma regra exata à IA: cerca de 75 por cento. Quem dá só um objetivo à IA: de 12 a 16 por cento." width="95%"}
+
+Olhe a última barra. Essas pessoas não escreveram “minta”. Escolheram um objetivo, como dar mais peso ao lucro do que à exatidão, e deixaram o resto com a máquina. Podiam dizer a si mesmas que não mandaram ninguém mentir.
+
+É a mesma distância que vimos em outros casos deste livro. “O sistema decidiu.” “Só pedi para aumentar o engajamento.” Entre a pessoa e o resultado, há agora alguma coisa que faz a parte desconfortável.
+
+Tarefas podem ser delegadas. O dever, não:
+
+| Você pode passar à IA | Continua sendo seu |
+|---|---|
+| Fazer a conta | Dizer para que serve a conta |
+| Sugerir um texto | Assinar embaixo do que ele afirma |
+| Ordenar os candidatos | Explicar por que aquela pessoa ficou de fora |
+| Avisar de um risco | Parar quando o risco é grande |
+
+: {tbl-colwidths="[42,58]"}
+
+Uma regra simples: dê à IA instruções que você teria coragem de **mostrar** a quem será afetado por elas.
+
+## O livro em seis perguntas
+
+Se você esquecer quase tudo, guarde isto. Diante de qualquer sistema que decide sobre pessoas:
+
+1. **Para quê?** Quem escolheu o que conta como acerto?
+2. **Com que dados?** As pessoas sabem, e puderam dizer não?
+3. **Dá para entender?** E para contestar?
+4. **Erra com quem?** Alguém mediu por grupo?
+5. **Quem responde** quando der errado?
+6. **Quem ganha e quem paga?**
+
+As leis citadas aqui vão mudar, e alguns casos ficarão velhos. As perguntas devem durar mais.
+
+## O passado não decide sozinho
+
+O programa da Amazon aprendeu com quem já se candidatava. O algoritmo das notas aprendeu com as notas que cada escola já tinha. Na conclusão do seu livro, Cathy O'Neil observa que esses processos **codificam o passado** e não inventam o futuro. Para isso é preciso imaginação moral, e só as pessoas a têm.
+
+É uma crítica e também um convite. O mesmo sistema que aponta quem “vai fracassar” poderia apontar onde falta ajuda. O que muda não é a matemática. É o objetivo, e quem o escolhe é gente.
+
+Floridi termina o livro dele com duas cores. O **verde** são os lugares em que vivemos, da floresta à cidade. O **azul** são as tecnologias digitais. O projeto do nosso século, para ele, é pôr o azul a favor do verde e das pessoas. O *data center* da [seção 5.3](5-3-o-custo-ambiental-da-ia.qmd) mostra que isso não acontece sozinho.
+
+## O outro lado
+
+Depois da crise financeira de 2008, Emanuel Derman e Paul Wilmott escreveram um juramento, como o dos médicos, para quem faz modelos. Em resumo:
+
+- Vou lembrar que não fiz o mundo, e que ele não obedece às minhas equações.
+- Não vou me impressionar demais com a matemática.
+- Não vou dar a quem usa o meu modelo uma falsa segurança sobre ele.
+
+É bonito. Mas serve para alguma coisa? Quem jurou continua tendo chefe, prazo e contas para pagar. O'Neil cita o juramento e avisa que ele não basta. É preciso também lei, auditoria e quem fiscalize. Cobrar heroísmo de um funcionário pode até ser um jeito de poupar a empresa. Seria mais um caso do discurso ético vazio da [seção 1.4](1-4-principios-para-uma-ia-responsavel.qmd).
+
+A objeção está certa. Um compromisso pessoal não substitui a regra. Mas a regra também não substitui a pessoa. Nenhuma lei consegue estar em toda reunião, e alguém precisa fazer a pergunta incômoda antes que o fiscal chegue. Além disso, quem já decidiu com calma o que não faria tem menos trabalho para decidir com pressa.
+
+## Um compromisso que dá para cumprir
+
+Escreva o seu, em poucas linhas. Alguns exemplos mostram o que funciona:
+
+| Em vez de… | Prefira… |
+|---|---|
+| “Serei ético.” | “Antes de usar dados de pessoas, vou perguntar de onde vieram.” |
+| “Vou combater o viés.” | “Vou medir o erro por grupo e mostrar a tabela.” |
+| “Nunca vou errar.” | “Quando errar, vou avisar no mesmo dia.” |
+| “Usarei bem a IA.” | “Não vou assinar o que não conferi.” |
+
+: {tbl-colwidths="[34,66]"}
+
+Passe cada frase por três testes. Ela é curta o bastante para ser lembrada? Alguém poderia conferir se você cumpriu? Ela ainda vale quando **custar** alguma coisa?
+
+Depois, peça a alguém que pergunte: “em que situação isso seria difícil?” Reescreva a frase para resistir a essa situação. Ponha uma data, daqui a dois anos, e guarde.
+
+Ninguém vai dar nota ao seu compromisso. Pelo que você leu sobre medidas e metas, é melhor assim.
+
+## Para discutir
+
+1. O que mudou na sua resposta sobre o algoritmo das notas? Que caso deste livro pesou mais?
+2. Quem age pior: a pessoa que mente sobre o dado ou a que manda a IA “ganhar o máximo”?
+3. Você daria uma nota a si mesmo com mais franqueza se ela não valesse nada? Que regra tornaria a autoavaliação mais honesta?
+4. O seu chefe pede algo que fere o seu compromisso. O que você pode fazer antes de pedir demissão?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 2, use as três lentes da [seção 1.2](1-2-o-que-e-etica.qmd). Elas podem discordar.
+- Na pergunta 3, pense no que a regra premia, e não só no que ela pede.
+- Na pergunta 4, há passos entre calar e sair: perguntar, registrar por escrito, mostrar um número, procurar aliados.
+:::
+
+## Resumo
+
+- Um algoritmo é cheio de escolhas, e escolhas têm autor.
+- Condição boa diz quem faz, quem confere e o que acontece se falhar.
+- Quando uma medida vira meta, ela deixa de medir bem.
+- Delegar a tarefa não é delegar o dever.
+- Um compromisso útil é curto, pode ser conferido e resiste quando custa.
+
+A primeira pergunta deste livro foi se você usaria o algoritmo. A última é outra. Um dia, numa sala, alguém vai propor o próximo, e quem vai pagar o custo provavelmente não estará lá. **Você vai lembrar dessa pessoa em voz alta?**
+
+## Para saber mais
+
+Leia a conclusão de O'Neil e o capítulo 13 de Floridi ([Referências](../referencias.qmd)). Os dois são curtos e pensam no que vem depois da crítica.
+
+## Fontes
+
+- A situação do Enem e as frases das tabelas são fictícias, criadas para a disciplina.
+- FISCHBACHER, U.; FÖLLMI-HEUSI, F. Lies in disguise. *Journal of the European Economic Association*, v. 11, 2013. O jogo do dado.
+- ABELER, J.; NOSENZO, D.; RAYMOND, C. Preferences for truth-telling. *Econometrica*, v. 87, 2019. Os números são da [versão preliminar](https://docs.iza.org/dp10188.pdf), de 2016. A versão final reúne mais estudos.
+- TEJEIRO, R. et al. Summative self-assessment in higher education. *Electronic Journal of Research in Educational Psychology*, v. 10, 2012. [Texto](https://www.redalyc.org/pdf/2931/293123547014.pdf). As correlações com a nota do professor foram 0,33 e 0,10.
+- STRATHERN, M. “Improving ratings”: audit in the British university system. *European Review*, v. 5, 1997. A frase é tradução minha.
+- KÖBIS, N. et al. Delegation to artificial intelligence can increase dishonest behaviour. *Nature*, 2025, conforme o [Instituto Max Planck](https://www.mpib-berlin.mpg.de/press-releases/delegation). Foram 13 estudos, com mais de 8 mil pessoas.
+- DERMAN, E.; WILMOTT, P. *The Financial Modelers' Manifesto*, 7 jan. 2009. [Texto](https://emanuelderman.com/the-financial-modelers-manifesto/). O resumo e a tradução são deste livro.
+- O'NEIL, C. *Algoritmos de destruição em massa*, conclusão.
+- FLORIDI, L. *The ethics of artificial intelligence*, cap. 13. [Página do capítulo](https://academic.oup.com/book/46748/chapter/413297938).
