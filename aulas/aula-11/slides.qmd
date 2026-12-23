@@ -219,7 +219,7 @@ Leituras minhas, para comparar com as das duplas.
 ::: {.numero-grande}
 340 mil
 :::
-votos a mais, na estimativa do estudo.
+votos a mais, na estimativa do estudo. Cerca de **280 mil** por influência **entre amigos**.
 :::
 ::: {.column width="66%"}
 - **Sem os amigos**, o lembrete não teve efeito no voto.
