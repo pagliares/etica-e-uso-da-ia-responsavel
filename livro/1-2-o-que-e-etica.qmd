@@ -3,13 +3,152 @@ title: "1.2 O que é ética?"
 subtitle: "Capítulo 1 · Ética"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [2](../aulas/aula-02/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [2](../aulas/aula-02/index.qmd).
 
-## O que vem nesta seção
+Na [seção 1.1](1-1-um-dilema-para-comecar.qmd), um governo usou um algoritmo para dar notas a milhares de estudantes. Duas perguntas parecidas ficaram no ar. O governo **podia** fazer isso? O governo **devia** fazer isso?
 
-- Ética, moral e lei: três perguntas diferentes
-- Quando o que é legal não é certo
-- Pensar pelas consequências, pelos deveres e pelas virtudes
-- Um caso visto pelas três lentes: o experimento do Facebook
+A primeira se responde com a lei na mão. A segunda, não. Esta seção trata da distância entre as duas e apresenta três maneiras de pensar sobre o que se deve fazer.
 
-**Na bibliografia:** Cortella e Barros Filho.
+## Três perguntas diferentes
+
+**Ética** vem do grego *ethos*, palavra ligada a costume e a caráter. **Moral** vem do latim *mores*, os costumes. Os romanos usaram a segunda para traduzir a primeira, e por isso muita gente trata as duas como sinônimos. Neste livro, vamos separá-las, e separar as duas da lei.
+
+Um exemplo. Um colega dormiu na aula, e alguém tirou uma foto. A ideia é passar um filtro de IA que o transforma em bebê e postar no grupo da turma.
+
+- **O que diz a lei?** A Constituição protege a imagem das pessoas e garante indenização a quem for prejudicado pelo uso dela (art. 5º, X).
+- **O que diz a moral?** Depende do grupo. Numa turma, essa brincadeira é comum. Em outra, seria um escândalo.
+- **O que diz a ética?** Ela pergunta se é certo expor alguém que não pôde escolher, mesmo que todos achem graça.
+
+| | Lei | Moral | Ética |
+|---|---|---|---|
+| **Pergunta** | O que é permitido ou proibido? | O que esperam de mim aqui? | O que devo fazer, e por quê? |
+| **De onde vem** | Do Estado | Dos costumes de um grupo | Da reflexão sobre as regras e os costumes |
+| **Quem cobra** | A polícia, a Justiça, os órgãos públicos | A família, os colegas, a comunidade | A própria consciência e quem pede razões |
+
+: {tbl-colwidths="[16,26,28,30]"}
+
+O quadro é simplificado, e os filósofos discutem essas fronteiras. Para nós, basta a ideia central: a ética é a reflexão que põe à prova a moral e a lei. Ela não é uma tabela pronta de certos e errados. É uma conversa em que as pessoas precisam dar razões.
+
+Cortella e Barros Filho lembram que um sentimento ajuda nessa conversa: a **vergonha**. A multa vem de fora. A vergonha vem de dentro, quando percebemos que a causa do problema está em nós. Um algoritmo que erra não sente vergonha. Fica a pergunta: quem deveria sentir?
+
+## Quando o legal não é o certo
+
+Até 13 de maio de 1888, a escravidão era legal no Brasil. E mais: ajudar quem fugia dela era crime. A Lei nº 3.270, de 1885, mandava punir quem desse abrigo a uma pessoa escravizada em fuga.
+
+Quem abria a porta para essa pessoa violava a lei. Quem a devolvia ao cativeiro cumpria a lei. Se a lei fosse a medida do certo, teríamos de dizer que o segundo agiu bem.
+
+A lei muda quando a sociedade a questiona, e isso leva tempo. A tecnologia costuma ser mais rápida. O Orkut e o Facebook são de 2004, e a Lei Geral de Proteção de Dados (LGPD) é de 2018. Nesse intervalo, quem criava e quem usava as redes decidiu muita coisa sem uma regra clara.
+
+Por isso, “não é proibido” é o começo da conversa, e não o fim. Vale também o contrário: não gostar de uma lei não basta para descumpri-la. Quem a desobedece por um motivo ético deve explicar esse motivo aos outros e assumir as consequências.
+
+## Três lentes
+
+Como dar razões sobre o que se deve fazer? A filosofia oferece várias respostas. Vamos usar três, que chamaremos de **lentes**, porque cada uma mostra algo que as outras escondem.
+
+### Pensar pelas consequências
+
+**A pergunta:** qual opção traz o melhor resultado para todos os afetados?
+
+A forma mais conhecida dessa lente é o **utilitarismo**, de Jeremy Bentham e John Stuart Mill: o maior bem para o maior número de pessoas. O bem de cada uma conta igual, seja ela rica ou pobre, conhecida ou não.
+
+Essa lente obriga a olhar para o que de fato acontece, e não só para as intenções. O risco é aceitar um dano grave a poucos em troca de um ganho pequeno para muitos.
+
+### Pensar pelos deveres
+
+**A pergunta:** que regra estou seguindo, e ela valeria para todos?
+
+O nome central é Immanuel Kant. Duas ideias dele nos servem muito. Aja só por uma regra que você aceitaria como lei para todos. E nunca trate uma pessoa **apenas como meio** para alcançar um fim.
+
+Essa lente protege direitos que nenhum bom resultado compensa. O risco é que dois deveres podem entrar em conflito, como dizer a verdade e proteger alguém.
+
+### Pensar pelas virtudes
+
+**A pergunta:** o que faria aqui uma pessoa justa, honesta e prudente?
+
+A origem é Aristóteles. Para ele, ninguém nasce virtuoso: a virtude se adquire pelo hábito e fica no meio-termo entre o excesso e a falta. A coragem, por exemplo, está entre a covardia e a imprudência.
+
+Essa lente olha para quem age, e não só para o ato. Que profissional eu me torno se fizer isto todos os dias? O risco é que pessoas de boa-fé discordam sobre o que é ser justo num caso concreto.
+
+### As lentes no caso das notas
+
+Volte a Elisa, a aluna que recebeu C na Escola do Vale e A na Escola da Colina.
+
+| Lente | O que ela mostra no algoritmo das notas |
+|---|---|
+| **Consequências** | As vagas são preenchidas a tempo, e as notas mantêm o valor. Alguns alunos perdem muito. O saldo compensa? |
+| **Deveres** | Elisa recebeu a nota pelo passado de outros. Você aceitaria essa regra sem saber em que escola estudaria? |
+| **Virtudes** | Uma autoridade honesta explicaria o método antes, ouviria os alunos e corrigiria os erros depressa. |
+
+: {tbl-colwidths="[22,78]"}
+
+Agora pegue a resposta que você escreveu na seção 1.1. O seu motivo falava de resultado, de regra ou de caráter?
+
+## Um caso: o experimento do Facebook
+
+Entre 11 e 18 de janeiro de 2012, o Facebook alterou o que 689.003 pessoas viam na rede. Para uma parte delas, escondeu algumas postagens com palavras positivas. Para outra, escondeu algumas com palavras negativas. A pergunta da pesquisa era se a emoção dos outros muda o que nós escrevemos.
+
+Muda, mas muito pouco. Quem viu menos postagens positivas passou a usar menos palavras positivas: cerca de uma a menos em cada mil.
+
+As pessoas não foram avisadas. Quando o estudo saiu, em junho de 2014, a reação foi forte. Os autores responderam que a pesquisa seguia a Política de Uso de Dados, aceita por todos ao criar a conta, e que isso valia como consentimento.
+
+A revista que publicou o artigo divulgou um alerta no mês seguinte. A coleta talvez não tivesse respeitado por completo dois princípios da pesquisa com pessoas: informar e permitir a recusa. Mas o Facebook, como empresa privada, não era obrigado a seguir a regra americana que trata disso. O artigo foi mantido.
+
+É a distância entre poder e dever, outra vez. O que cada lente mostra?
+
+- **Consequências.** O efeito médio foi minúsculo, e o conhecimento pode ser útil. Mas, entre quase 700 mil pessoas, algumas podiam estar num momento frágil. Ninguém verificou.
+- **Deveres.** As pessoas serviram à pesquisa sem saber. Aceitar os termos de uso de uma rede não é o mesmo que concordar com um experimento.
+- **Virtudes.** Quem é honesto avisa. Se a empresa não se sentiria à vontade para contar o que estava fazendo, isso já diz algo.
+
+## O outro lado
+
+Empresas testam versões diferentes de seus produtos o tempo todo: a cor de um botão, a ordem de uma lista. Ninguém pede autorização para isso. Por que o Facebook deveria? E o que é melhor para a sociedade: que a empresa publique o que descobriu ou que faça o mesmo teste em silêncio?
+
+São bons argumentos. Uma resposta possível é que há diferença entre testar um produto e testar o humor das pessoas. Outra é que o silêncio das demais empresas não torna o ato certo. Você decide se elas bastam.
+
+## Quando as lentes discordam
+
+As lentes nem sempre apontam para o mesmo lado, e nenhuma fórmula resolve o conflito. Este roteiro ajuda, e vamos usá-lo no livro todo:
+
+1. **Junte os fatos.** Muita discordância é sobre o que aconteceu, e não sobre valores.
+2. **Liste quem é afetado,** a começar por quem não está na sala.
+3. **Passe pelas três lentes** e anote o que cada uma mostra.
+4. **Decida e justifique,** dizendo o que pesou mais.
+5. **Responda ao melhor argumento contrário.**
+
+## Para discutir
+
+1. Dê um exemplo de algo permitido que lhe parece errado e outro de algo proibido que lhe parece certo. Que lente você usou em cada um?
+2. Que mudança simples faria as três lentes aprovarem o experimento do Facebook?
+3. Uma loja virtual mostra preços mais altos para quem acessa de um celular caro. Se isso for legal, é certo?
+4. Uma funcionária vaza um documento sigiloso para mostrar que a empresa esconde um risco à saúde. O que diz cada lente?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 2, pense em avisar antes, em permitir a recusa e em contar o resultado depois. O que cada medida custaria à pesquisa?
+- Na pergunta 3, separe duas coisas: cobrar preços diferentes e **esconder** que os preços são diferentes.
+- Na pergunta 4, pergunte se havia outro caminho antes do vazamento. A resposta muda alguma coisa?
+:::
+
+## Resumo
+
+- Lei, moral e ética fazem perguntas diferentes. Algo pode ser legal e errado.
+- A ética pede razões. Ela põe à prova a lei e os costumes.
+- Consequências, deveres e virtudes são três lentes. Cada uma mostra algo e deixa passar algo.
+- Aceitar um termo de uso não é o mesmo que concordar com tudo o que a empresa fizer.
+- Uma boa análise junta os fatos, ouve quem é afetado, usa mais de uma lente e enfrenta o argumento contrário.
+
+## Para saber mais
+
+*Ética e vergonha na cara!*, de Cortella e Barros Filho ([Referências](../referencias.qmd)), é uma conversa entre os dois autores sobre a ética no dia a dia. O consentimento volta na [seção 2.3](2-3-consentimento-de-verdade.qmd).
+
+## Fontes
+
+- BRASIL. *Constituição da República Federativa do Brasil*, 1988, art. 5º, X. [Texto](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm).
+- BRASIL. *Lei nº 3.270, de 28 de setembro de 1885*, art. 4º, § 3º. [Texto](https://planalto.gov.br/ccivil_03/leis/lim/LIM3270.htm). A punição a quem abrigasse pessoas em fuga.
+- BRASIL. *Lei nº 3.353, de 13 de maio de 1888*. [Texto](https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm). O fim da escravidão.
+- FIGUEIREDO, A. M.; GUILHEM, D. Ética e moral. *INTERthesis*, v. 5, 2008. A origem das palavras.
+- CAETANO, V. N. Ética e vergonha na cara. *e-Mosaicos*, UERJ. [Texto](https://www.e-publicacoes.uerj.br/e-mosaicos/article/view/17126). Resenha do livro de Cortella e Barros Filho.
+- STANFORD ENCYCLOPEDIA OF PHILOSOPHY. Verbetes [The History of Utilitarianism](https://plato.stanford.edu/entries/utilitarianism-history/), [Kant's Moral Philosophy](https://plato.stanford.edu/entries/kant-moral/) e [Virtue Ethics](https://plato.stanford.edu/entries/ethics-virtue/). As três lentes.
+- ARISTÓTELES. *Ética a Nicômaco*, livro II. O hábito e o meio-termo.
+- KRAMER, A.; GUILLORY, J.; HANCOCK, J. Experimental evidence of massive-scale emotional contagion through social networks. *PNAS*, v. 111, n. 24, 2014. [Texto](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066473). O experimento.
+- PNAS. *Editorial expression of concern*, v. 111, n. 29, 2014. [Texto](https://pmc.ncbi.nlm.nih.gov/articles/PMC4115552). O alerta da revista.

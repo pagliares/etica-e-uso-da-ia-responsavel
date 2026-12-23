@@ -173,3 +173,16 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 
 - Acrescenta uma turma fictícia de dez alunos, que passa pelo mesmo algoritmo em duas escolas, e os argumentos do Ofqual a favor do modelo.
 - Não tem a parte "O que diz a lei" do modelo de seção: ética, moral e lei só aparecem na 1.2, e o direito de revisão, na 3.1.
+
+## 2026-12-23 · Modo de trabalho do livro
+
+**Decidido.** O livro será escrito inteiro em rascunho, com uma revisão rápida do professor a cada capítulo. As seções ficam como "Em construção".
+
+## 2026-12-23 · Rascunho do capítulo 1 do livro
+
+**Em avaliação.** As seções 1.2 a 1.4 usam os mesmos casos dos slides das aulas 2 a 4.
+
+- **1.2:** as três lentes voltam à turma fictícia da seção 1.1 antes do experimento do Facebook. O roteiro de cinco passos vale para o livro todo.
+- **1.3:** traz a mesma tabela fictícia de seis pedidos da aula 3. Se uma mudar, mudar a outra.
+- **1.4:** acrescenta uma comparação entre os cinco princípios e o art. 6º da LGPD, que não está nos slides. O caso do exercício 1 não é citado, para não antecipar a resposta.
+- Três figuras dos slides foram copiadas para `livro/figuras/`, com fundo claro.
