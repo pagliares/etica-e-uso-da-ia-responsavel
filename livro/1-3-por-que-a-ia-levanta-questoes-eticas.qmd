@@ -3,13 +3,156 @@ title: "1.3 Por que a IA levanta questões éticas?"
 subtitle: "Capítulo 1 · Ética"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [3](../aulas/aula-03/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [3](../aulas/aula-03/index.qmd).
 
-## O que vem nesta seção
+Um candidato pede um financiamento para comprar a casa. O banco usa um algoritmo para decidir e nega o pedido. O candidato acusa o sistema de discriminar pessoas negras. O banco responde que isso é impossível, porque o algoritmo **não recebe a raça** de ninguém.
 
-- O que chamamos de IA: agir sem inteligência
-- As pessoas em volta do sistema
-- O banco que nega financiamentos
-- Como o passado entra no modelo
+Mesmo assim, a aprovação de pessoas negras vem caindo. Num teste com candidatos de qualificação igual, o algoritmo aceita os brancos e recusa os negros.
 
-**Na bibliografia:** Floridi, caps. 1 e 2; Bostrom e Yudkowsky; capítulo de Magrani, Silva e Viola em Frazão e Mulholland.
+O caso é hipotético, criado pelos filósofos Nick Bostrom e Eliezer Yudkowsky. Como ele é possível? E, se o algoritmo não quis discriminar ninguém, de quem é o problema? Para responder, precisamos primeiro saber o que é essa coisa que decide.
+
+## Agir sem inteligência
+
+O nome “inteligência artificial” vem de uma proposta de pesquisa de 1955. O problema, para John McCarthy e seus colegas, era fazer uma máquina se comportar de um modo que seria chamado de inteligente **se** um ser humano se comportasse assim.
+
+Repare no “se”. A frase fala do comportamento, e não do que se passa dentro da máquina. O filósofo Luciano Floridi dá um exemplo caseiro: a lava-louças limpa os pratos tão bem quanto nós, e ninguém a chama de inteligente. Ela chega ao mesmo resultado por outro caminho.
+
+Para Floridi, foi isso que a IA fez em grande escala. Ela separou a **capacidade de agir com sucesso** da **necessidade de ser inteligente**. Um sistema de IA recebe dados e produz um efeito no mundo. Tem alguma autonomia, pois não espera uma ordem a cada passo. E muda o seu modo de responder a partir dos dados. Nada disso exige entender, querer ou se importar.
+
+Um *chatbot* é um bom exemplo. Ele calcula, a partir de muitos textos, que palavras combinam com as anteriores. Por isso escreve bem sobre quase tudo. Pelo mesmo motivo, pode inventar uma referência com o mesmo tom seguro. Ele não mente como uma pessoa mente, porque não sabe que está errado.
+
+## Se ela não pensa, qual é o problema?
+
+O problema é justamente este: a IA **age sobre pessoas** sem entender o que faz.
+
+| O que a IA tem | A pergunta que aparece |
+|---|---|
+| Decide ou influencia decisões | Quem pode dizer “não” a alguém, e com que motivo? |
+| Aprende com o passado | E se o passado foi injusto? |
+| Atua em grande escala | Quantas pessoas um erro pequeno atinge? |
+| Pode ser difícil de entender | Como contestar o que ninguém explica? |
+| Não sente culpa nem vergonha | Quem responde pelo dano? |
+
+: {tbl-colwidths="[42,58]"}
+
+## As pessoas em volta do sistema
+
+Em volta de todo sistema há três grupos de pessoas:
+
+- **Quem cria** escolhe os dados, o objetivo e o que conta como acerto.
+- **Quem usa** decide onde aplicar o sistema e se confia no resultado.
+- **Quem é afetado** vive com a decisão, e muitas vezes nem sabe que o sistema existe.
+
+A IA não faz escolhas morais, mas está cheia de escolhas que alguém fez. No algoritmo das notas da [seção 1.1](1-1-um-dilema-para-comecar.qmd), alguém decidiu que o histórico da escola contaria.
+
+Frases como “o sistema negou” escondem essas pessoas. Um bom exercício é reescrevê-las com um responsável: “o banco decidiu usar um programa que negou o seu pedido”. A segunda frase é mais longa, e agora há com quem reclamar.
+
+Você estuda Ciência de Dados e, um dia, pode estar no primeiro grupo. É o terceiro que costuma faltar na reunião.
+
+## De volta ao banco
+
+Imagine que você é o auditor e recebeu seis pedidos. Os dados são fictícios.
+
+| Pedido | Renda mensal | Renda já comprometida | Bairro | Resultado |
+|:-:|:-:|:-:|:-:|---|
+| 1 | R$ 4.000 | 10% | A | Aprovado |
+| 2 | R$ 4.000 | 10% | B | Negado |
+| 3 | R$ 6.500 | 20% | A | Aprovado |
+| 4 | R$ 6.500 | 20% | B | Negado |
+| 5 | R$ 3.000 | 35% | A | Negado |
+| 6 | R$ 9.000 | 5% | B | Negado |
+
+: {tbl-colwidths="[14,20,28,16,22]"}
+
+Antes de continuar, tente descobrir que informação parece decidir o resultado.
+
+Compare os pedidos 1 e 2 e depois os pedidos 3 e 4. Em cada par, só o bairro é diferente, e o resultado muda. O pedido 6 tem a maior renda e a menor dívida, e foi negado. Se a maioria das pessoas negras da cidade mora no bairro B, a regra atinge esse grupo sem citar a raça.
+
+O bairro funciona aqui como uma **variável substituta** (em inglês, *proxy*): um dado que carrega informação sobre outro. Tirar a coluna “raça” não adianta quando o bairro conta quase a mesma história. E tirar o bairro pode não bastar, porque a escola, o CEP do trabalho ou as lojas onde a pessoa compra podem contá-la também.
+
+Seis pedidos dão uma pista, e não uma prova. Uma auditoria de verdade precisa de muitos casos.
+
+## Como o passado entra no modelo
+
+Por que o algoritmo aprenderia uma regra assim? Porque ele aprende com exemplos, e os exemplos são decisões antigas, tomadas por pessoas.
+
+![As decisões do modelo viram os dados do próximo treino.](figuras/1-3-ciclo-dados.svg){fig-alt="Decisões antigas, feitas por pessoas, ensinam o modelo. Ele aprende o padrão e o repete nas novas decisões, que viram os dados do próximo treino." width="95%"}
+
+Ninguém precisa querer discriminar. Basta treinar o modelo com decisões que já eram injustas. E o erro se esconde: quem teve o pedido negado nunca pôde mostrar que pagaria em dia. O banco não descobre que errou.
+
+## Dá para descobrir o motivo?
+
+Depende da técnica. Numa **árvore de decisão**, dá para ler a regra e achar o problema:
+
+![Uma árvore de decisão fictícia, que combina com os seis pedidos.](figuras/1-3-arvore-credito.svg){fig-alt="Se a renda é menor que 4 mil reais, negar. Se não é, pergunta se a pessoa mora no bairro B. Se sim, negar. Se não, aprovar." width="65%"}
+
+Numa **rede neural**, a decisão sai de muitos números combinados. Pode ser quase impossível dizer por que um pedido foi negado. Escolher a técnica é, portanto, também uma escolha ética, porque define quem vai conseguir conferir a decisão. O assunto volta na [seção 2.4](2-4-transparencia-e-caixas-pretas.qmd).
+
+## Aconteceu de verdade?
+
+Nos Estados Unidos, jornalistas do *The Markup* analisaram mais de 2 milhões de pedidos de crédito para a compra da casa, feitos em 2019. Compararam candidatos parecidos em 17 fatores, como renda e dívida. A chance de recusa era **80% maior** para candidatos negros do que para brancos com finanças parecidas. Para indígenas, era 70% maior. Para asiáticos, 50%. Para latinos, 40%.
+
+## O outro lado
+
+Uma associação de bancos respondeu que faltava na análise a **nota de crédito** de cada pessoa e que os números, sozinhos, não explicam as diferenças.
+
+A crítica tem fundamento. O estudo mostra uma diferença, e não a causa de cada recusa. As decisões dos principais programas de análise de crédito também ficaram de fora.
+
+Mas os jornalistas não usaram esses dados porque o governo os retira do que publica. E o órgão regulador, que tem acesso às notas, também encontrou diferenças entre pessoas com a mesma nota. Só foi possível fazer a pergunta porque parte dos dados é pública. Guarde essa ideia: sem acesso de alguém de fora, um problema assim pode nunca aparecer.
+
+## O que diz a lei
+
+No Brasil, a LGPD proíbe usar dados pessoais para fins discriminatórios ilícitos ou abusivos (art. 6º, IX). Repare que a discriminação do banco poderia passar despercebida: ele não usou a raça e talvez nem saiba o que o modelo faz. Por isso, não basta proibir. É preciso que alguém confira.
+
+## O que exigir da IA
+
+Quando um algoritmo assume uma tarefa que era de pessoas, deve cumprir o que se cobra de uma pessoa nessa função. Bostrom e Yudkowsky propõem seis exigências, numa lista que eles mesmos dizem ser incompleta:
+
+| Exigência | A pergunta |
+|---|---|
+| **Responsabilidade** | Quem responde se der errado? |
+| **Transparência** | Dá para entender por que decidiu assim? |
+| **Auditabilidade** | Alguém de fora consegue conferir? |
+| **Incorruptibilidade** | Resiste a quem tenta enganá-lo? |
+| **Previsibilidade** | Casos iguais recebem respostas iguais? |
+| **Não desamparar inocentes** | Quem foi prejudicado tem a quem recorrer? |
+
+: {tbl-colwidths="[38,62]"}
+
+Os autores fazem ainda um alerta. Quem teme levar a culpa por uma decisão difícil pode preferir **culpar a IA**, mesmo quando tem o poder de mudar o resultado. O atendente culpa o sistema, o gerente culpa o fornecedor, o fornecedor culpa os dados. No fim, ninguém responde.
+
+A IA pode agir sem inteligência. Ela não pode responder pelo que fez. Quem responde são pessoas e organizações.
+
+## Para discutir
+
+1. O gerente diz: “O algoritmo reduziu os calotes, e não usamos a raça.” Responda a ele em até três frases, usando uma das lentes da [seção 1.2](1-2-o-que-e-etica.qmd).
+2. Escolha duas das seis exigências. Que fato do caso mostra que o banco as descumpre? Que mudança concreta ele deveria fazer?
+3. Para saber se um sistema trata pior as pessoas negras, é preciso saber quem é negro. O banco deveria perguntar a raça dos clientes?
+4. Um *chatbot* inventa uma referência, e você a entrega num trabalho. Quem errou?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, note que “reduzir calotes” é uma consequência. Para quem ela é boa, e quem paga por ela?
+- Na pergunta 3, pense em quem guardaria essa informação, para que ela serviria e o que poderia dar errado. Uma auditoria feita por alguém de fora mudaria a sua resposta?
+- Na pergunta 4, reescreva a frase “a IA errou” com um responsável.
+:::
+
+## Resumo
+
+- A IA age sem ser inteligente: produz efeitos no mundo sem entender o que faz.
+- As questões éticas vêm das pessoas: de quem cria, de quem usa e de quem é afetado.
+- Tirar um dado sensível não garante justiça, porque outros dados podem contar a mesma história.
+- Um modelo treinado com decisões injustas aprende a repeti-las, mesmo que ninguém queira.
+- De quem decide sobre pessoas, exigimos transparência, auditoria e alguém que responda.
+
+## Para saber mais
+
+O capítulo de Magrani, Silva e Viola, no livro organizado por Frazão e Mulholland ([Referências](../referencias.qmd)), trata de ética e responsabilidade da IA. O viés volta na [seção 5.1](5-1-vies-e-justica-algoritmica.qmd), com contas.
+
+## Fontes
+
+- BOSTROM, N.; YUDKOWSKY, E. The ethics of artificial intelligence, 2014. [Versão dos autores](https://nickbostrom.com/ethics/artificial-intelligence.pdf). O caso do banco e as seis exigências. As perguntas da tabela são deste livro.
+- FLORIDI, L. What the near future of artificial intelligence could be. *Philosophy & Technology*, v. 32, 2019. [Texto](https://link.springer.com/content/pdf/10.1007/s13347-019-00345-y.pdf). A proposta de 1955, citada em tradução livre, e a lava-louças.
+- FLORIDI, L. AI as agency without intelligence. *Philosophy & Technology*, v. 36, 2023. Agir sem inteligência e o *chatbot*.
+- THE MARKUP. *The secret bias hidden in mortgage-approval algorithms*. 25 ago. 2021. [Texto](https://themarkup.org/denied/2021/08/25/the-secret-bias-hidden-in-mortgage-approval-algorithms). Os dados dos Estados Unidos e a resposta dos bancos.
+- BRASIL. *Lei nº 13.709, de 14 de agosto de 2018* (LGPD), art. 6º. [Texto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm).

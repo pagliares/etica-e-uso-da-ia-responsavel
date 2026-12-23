@@ -15,6 +15,7 @@ _quarto.yml               configuração do site (Quarto), com o menu lateral do
 index.qmd                 página inicial
 livro/index.qmd           apresentação, sumário e registro de mudanças do livro
 livro/N-M-titulo.qmd      seções do livro; `_modelo-secao.qmd` é o ponto de partida
+livro/figuras/            figuras do livro, em SVG com fundo claro, para o site e o PDF
 cronograma.qmd            cronograma do semestre
 _cronograma_tabela.md     tabela do cronograma (incluída em cronograma.qmd)
 estudo.qmd                regra e plano do estudo em casa (1h40 por aula)

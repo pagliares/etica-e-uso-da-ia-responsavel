@@ -3,13 +3,176 @@ title: "1.4 Princípios para uma IA responsável"
 subtitle: "Capítulo 1 · Ética"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [4](../aulas/aula-04/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [4](../aulas/aula-04/index.qmd).
 
-## O que vem nesta seção
+Nos Estados Unidos, um programa de computador ajudava a escolher que pacientes receberiam **cuidado extra**: mais atenção, para evitar que piorassem. O programa dava uma nota de risco a cada um. O objetivo era bom, e a raça não entrava na conta.
 
-- Beneficência, não maleficência, autonomia, justiça e explicabilidade
-- Um caso: o algoritmo que escolhia pacientes
-- Quando os princípios entram em conflito
-- O discurso ético vazio
+Em 2019, um estudo comparou pacientes com a **mesma nota**. Os negros estavam mais doentes que os brancos. Para receber a mesma atenção, precisavam estar pior.
 
-**Na bibliografia:** Floridi, caps. 4 e 5.
+O que deu errado? Você já tem uma pista na [seção 1.3](1-3-por-que-a-ia-levanta-questoes-eticas.qmd). Antes da resposta, vamos montar uma lista de perguntas que ajuda a examinar qualquer sistema.
+
+## Muitos documentos, poucas ideias
+
+Nos últimos anos, governos, empresas e universidades publicaram listas de princípios para a IA. Em 2021, os 193 países que então faziam parte da Unesco adotaram uma recomendação sobre o tema.
+
+Luciano Floridi e Josh Cowls compararam seis desses documentos. Somavam 47 princípios. Os dois notaram que as ideias se repetiam e as reuniram em cinco.
+
+Quatro vêm da **bioética**, a ética da medicina e da pesquisa com pessoas. Faz sentido: na consulta, o médico sabe muito mais que o paciente e decide coisas graves. Entre quem cria um sistema de IA e quem é afetado por ele, a relação é parecida. Faltava um princípio para um agente que decide sem que se entenda como. É o quinto, a **explicabilidade**.
+
+![Os cinco princípios de Floridi e Cowls.](figuras/1-4-cinco-principios.svg){fig-alt="Beneficência, não maleficência, autonomia e justiça aparecem apoiadas na explicabilidade: entender como funciona e saber quem responde." width="95%"}
+
+A explicabilidade sustenta os outros quatro. Sem saber como o sistema funciona e quem responde por ele, não dá para cobrar nenhum deles.
+
+## Princípio por princípio
+
+### Beneficência
+
+**A pergunta:** que bem este sistema faz, e para quem?
+
+Um bom exemplo é o aplicativo que descreve em voz alta o que a câmera do celular vê, para quem não enxerga. “É bom para a empresa” não basta como resposta. Às vezes, a pergunta certa é se o sistema precisa existir.
+
+### Não maleficência
+
+**A pergunta:** que mal este sistema pode causar, mesmo sem querer?
+
+Aqui entram a privacidade, a segurança e o cuidado de conhecer os limites do sistema. Antes de lançar um *chatbot* de saúde, por exemplo, é preciso testar o que ele responde a alguém em perigo. Este princípio não repete o anterior: um sistema pode fazer bem a muitos e, ainda assim, ferir alguns.
+
+### Autonomia
+
+**A pergunta:** as pessoas continuam podendo decidir?
+
+Podemos entregar decisões à máquina, desde que a escolha de entregar seja nossa e que se possa voltar atrás. O piloto pode desligar o piloto automático. Já um botão de recusar bem escondido não é escolha. E uma sugestão que ninguém tem tempo de conferir acaba virando decisão.
+
+### Justiça
+
+**A pergunta:** quem fica com os benefícios e quem fica com os danos?
+
+Um sistema de reconhecimento de voz deveria entender igualmente bem os sotaques de todo o país. Cuidado com a ideia de que basta tratar todos igual: no banco da seção 1.3, a regra era a mesma para todos, e o resultado não era justo.
+
+### Explicabilidade
+
+Este princípio junta duas perguntas:
+
+- **Como funciona?** A explicação precisa servir a quem a recebe. O especialista e a pessoa afetada precisam de explicações diferentes.
+- **Quem responde por isso?** Uma pessoa ou organização precisa prestar contas e corrigir o erro.
+
+Entregar o código-fonte não é explicar. Uma explicação útil seria: “O pedido foi negado porque a parcela passa de 30% da sua renda. Para pedir revisão, fale com tal setor.”
+
+## De volta aos pacientes
+
+O programa previa quanto cada paciente ia **custar**, como se custo fosse o mesmo que doença. Mas o acesso à saúde é desigual: gasta-se menos com pacientes negros que têm as mesmas doenças. Para o programa, gastar menos virou “estar mais saudável”.
+
+Ele acertava o que media. O erro estava na escolha do que medir. Sem a distorção, a parcela de pacientes negros com direito ao cuidado extra passaria de **17,7% para 46,5%**.
+
+| Princípio | O que ele mostra no caso |
+|---|---|
+| **Beneficência** | O objetivo era bom, e parte dos pacientes foi ajudada. |
+| **Não maleficência** | Gente doente ficou sem o cuidado extra. Ninguém quis esse dano, mas dava para medi-lo. |
+| **Autonomia** | Falta informação. Os pacientes sabiam da nota? Os médicos podiam discordar dela? |
+| **Justiça** | Com a mesma doença, um grupo precisava estar pior para receber a mesma nota. |
+| **Explicabilidade** | Só quando pesquisadores olharam o que o programa previa foi possível entender a falha. |
+
+: {tbl-colwidths="[24,76]"}
+
+Havia conserto. Os pesquisadores trocaram o que o programa previa, e a distorção caiu 84%. O problema não era “a tecnologia”. Era uma escolha de projeto, que podia ser outra. E só apareceu porque alguém teve acesso aos dados e fez a pergunta.
+
+## Quando os princípios entram em conflito
+
+Um sensor avisa a família quando um idoso sai de casa sozinho. A família quer protegê-lo. Ele não quer ser vigiado. A não maleficência puxa para um lado, e a autonomia, para o outro.
+
+Os princípios não vêm em ordem de importância, e nenhuma fórmula escolhe por você. O roteiro da [seção 1.2](1-2-o-que-e-etica.qmd) ajuda, com uma pergunta a mais: **existe uma opção que respeite os dois?** O idoso poderia, por exemplo, usar um botão que ele mesmo aciona, em vez de um sensor que o segue.
+
+Nem sempre essa opção existe. Aí é preciso dizer que princípio pesa mais **neste caso**, por quê, e o que se perde com a escolha.
+
+Princípios e lentes se completam. Os princípios dizem o que olhar. As lentes ajudam a justificar o que pesa mais.
+
+## O que diz a lei
+
+Alguns desses princípios já aparecem na lei brasileira. O art. 6º da LGPD lista dez princípios para o uso de dados pessoais. Quatro deles conversam diretamente com os nossos:
+
+| Na LGPD, art. 6º | O que pede, em resumo | Aproxima-se de |
+|---|---|---|
+| Transparência (VI) | Informações claras e fáceis de achar sobre o uso dos dados | Explicabilidade |
+| Prevenção (VIII) | Medidas para evitar danos | Não maleficência |
+| Não discriminação (IX) | Não usar dados para fins discriminatórios ilícitos ou abusivos | Justiça |
+| Responsabilização e prestação de contas (X) | Mostrar que adotou medidas que funcionam | Explicabilidade |
+
+: {tbl-colwidths="[34,42,24]"}
+
+A comparação é deste livro, e não da lei. A diferença importa: um princípio ético a empresa adota se quiser, e um princípio da LGPD ela é obrigada a cumprir. Mas a LGPD só alcança sistemas que usam dados pessoais.
+
+## O discurso ético vazio
+
+Princípios também servem para enfeitar. Floridi descreve cinco maneiras de parecer ético sem ser:
+
+| O risco | O que acontece |
+|---|---|
+| **Escolher sob medida** (*shopping*) | Adotar os princípios que já combinam com o que se faz |
+| **Maquiar** (*bluewashing*) | Anunciar mais ética do que se pratica |
+| **Fazer *lobby*** (*lobbying*) | Usar a autorregulação para adiar ou enfraquecer a lei |
+| **Exportar o problema** (*dumping*) | Fazer em outro país o que não seria aceito no seu |
+| **Esquivar-se** (*shirking*) | Fazer cada vez menos onde a cobrança parece menor |
+
+: {tbl-colwidths="[40,60]"}
+
+Dois episódios do Google ajudam a pensar. Em 26 de março de 2019, a empresa anunciou um conselho externo de ética da IA, do qual o próprio Floridi fazia parte. Milhares de funcionários assinaram um pedido contra a escolha de uma integrante, e em 4 de abril o conselho foi encerrado. Durou nove dias.
+
+O segundo é de fevereiro de 2025. A empresa retirou dos seus princípios a promessa de não criar IA para armas nem para vigilância que violasse normas internacionais. O texto novo fala em respeitar o direito internacional e os direitos humanos.
+
+## O outro lado
+
+A empresa deu um motivo para a mudança: as democracias devem liderar o avanço da IA, e empresas e governos precisam trabalhar juntos, também pela segurança nacional. Quem concorda dirá que um princípio pode ser revisto quando o mundo muda. Quem discorda dirá que uma promessa que a própria empresa apaga quando quer não era um compromisso.
+
+Há também uma defesa dos princípios em geral. Eles são vagos, mas dão um vocabulário comum. Depois que uma empresa escreve “nossa IA é justa”, qualquer pessoa pode perguntar: como vocês mediram?
+
+## Do discurso ao compromisso
+
+A pergunta que resolve quase tudo é esta: **como alguém de fora descobriria que isso não foi cumprido?**
+
+| Discurso vazio | Compromisso que dá para cobrar |
+|---|---|
+| “Levamos a ética a sério.” | Diz o que será feito e até quando |
+| “Nossa IA é justa.” | Mostra como mediu e publica o resultado |
+| “Você está no controle.” | Tem um botão de recusar fácil de achar |
+| “Contamos com um comitê de ética.” | O comitê pode barrar um projeto |
+| “Em caso de dúvida, fale conosco.” | Diz quem responde e em que prazo |
+
+: {tbl-colwidths="[44,56]"}
+
+As frases são fictícias. Você já leu alguma parecida?
+
+## Para discutir
+
+1. O modelo mais preciso para achar um tumor não consegue explicar o resultado. O que explica erra um pouco mais. Qual você usaria? Que princípios estão em conflito?
+2. Para proteger crianças, um aplicativo passa a exigir a foto do rosto de todos os usuários. Existe uma opção que respeite os princípios em conflito?
+3. “Nossa inteligência artificial é ética, justa e centrada no ser humano.” Transforme a frase num compromisso que dá para cobrar.
+4. Um conselho de ética que só pode opinar ajuda ou enfeita?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, diga quem escolheria entre os dois modelos: o hospital, o médico ou o paciente? Isso também é um princípio em jogo.
+- Na pergunta 2, pense no que acontece com as fotos depois.
+- Na pergunta 3, inclua a ação, o prazo, quem responde e como alguém de fora confere.
+:::
+
+## Resumo
+
+- Cinco princípios orientam a análise: beneficência, não maleficência, autonomia, justiça e explicabilidade.
+- Eles não decidem por você. Mostram o que olhar e o que está em conflito.
+- Um sistema pode acertar o que mede e errar no que importa. A escolha do que medir é uma escolha ética.
+- Alguns princípios já são lei no Brasil, quando há dados pessoais.
+- Um princípio só vale se alguém de fora puder cobrar.
+
+Com isso, termina o capítulo 1. Você tem as lentes, o roteiro e os princípios. O capítulo 2 usa tudo isso numa questão mais próxima: o que se perde quando tudo o que fazemos é [registrado](2-1-privacidade-e-vigilancia.qmd).
+
+## Fontes
+
+- FLORIDI, L.; COWLS, J. A unified framework of five principles for AI in society. *Harvard Data Science Review*, 2019. [Texto](https://philarchive.org/archive/FLOAUF). Os cinco princípios e o exemplo do piloto. Os demais exemplos são deste livro.
+- NAÇÕES UNIDAS. *193 countries adopt first-ever global agreement on the ethics of artificial intelligence*. Nov. 2021. [Texto](https://news.un.org/en/story/2021/11/1106612). A recomendação da Unesco.
+- OBERMEYER, Z. et al. Dissecting racial bias in an algorithm used to manage the health of populations. *Science*, v. 366, 2019. [Resumo](https://pubmed.ncbi.nlm.nih.gov/31649194/). O caso dos pacientes.
+- EUREKALERT!. Divulgação do estudo de Obermeyer e outros. 24 out. 2019. [Texto](https://www.eurekalert.org/news-releases/877184). A redução de 84%.
+- FLORIDI, L. Translating principles into practices of digital ethics: five risks of being unethical. *Philosophy & Technology*, v. 32, 2019. [Texto](https://philarchive.org/archive/FLOTPI-2). O discurso vazio. A tradução dos nomes é deste livro.
+- MIT TECHNOLOGY REVIEW. *Google has now cancelled its AI ethics board after a backlash from staff*. 5 abr. 2019. [Texto](https://www.technologyreview.com/2019/04/05/136188/google-has-now-cancelled-its-ai-ethics-board-after-a-backlash-from-staff/).
+- GOOGLE. *An external advisory council to help advance the responsible development of AI*. 26 mar. 2019. [Texto](https://blog.google/technology/ai/external-advisory-council-help-advance-responsible-development-ai/). Os integrantes do conselho.
+- AL JAZEERA. *Google drops pledge not to use AI for weapons, surveillance*. 5 fev. 2025. [Texto](https://www.aljazeera.com/economy/2025/2/5/chk_google-drops-pledge-not-to-use-ai-for-weapons-surveillance).
+- BRASIL. *Lei nº 13.709, de 14 de agosto de 2018* (LGPD), art. 6º. [Texto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm).
