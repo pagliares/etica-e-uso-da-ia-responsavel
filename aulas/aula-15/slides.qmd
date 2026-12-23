@@ -1,0 +1,577 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 15 · Trabalho, crédito e ambiente"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Trabalho, crédito e ambiente {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 15
+:::
+
+## Roteiro da aula
+
+- O robô que lê o currículo
+- Quando o chefe é um aplicativo
+- A nota de crédito fora do banco
+- A conta que chega ao ambiente
+- Os seminários começam na semana que vem
+
+## Para começar
+
+**Em duplas (5 min).** Você se candidata a **40 vagas** pela internet. Recebe 40 respostas iguais: “Seguimos com outros candidatos”. Algumas chegam **de madrugada**.
+
+1. O que você **supõe** que aconteceu?
+2. O que você gostaria de **perguntar** à empresa?
+3. Se nas 40 vagas o programa for **o mesmo**, o que muda?
+
+Na aula 14, medimos o erro de **um** sistema. Hoje, os sistemas estão em volta de **uma pessoa**: no emprego, no salário, no crédito e na água da cidade.
+
+::: {.legenda-figura}
+Situação fictícia, criada para a disciplina.
+:::
+
+# O robô que lê o currículo {background-color="#08292a"}
+
+## A ferramenta que a Amazon abandonou
+
+**A partir de 2014**, uma equipe da Amazon criou um programa que dava de **1 a 5 estrelas** a cada currículo.
+
+- Ele aprendeu com **dez anos** de currículos, a maioria de **homens**.
+- Passou a **tirar pontos** de quem citava, por exemplo, um “clube **feminino** de xadrez”.
+- A empresa corrigiu, mas ele podia achar **outros** sinais. O projeto acabou.
+
+**Para discutir:** qual das três portas da aula 14 ficou aberta?
+
+::: {.legenda-figura}
+Fonte: Reuters, em CNBC, 10/10/2018. Os recrutadores viam as notas, mas não decidiam só por elas.
+:::
+
+## O mesmo currículo, outro nome
+
+Em **2024**, um estudo pôs três modelos de IA para comparar currículos em que mudava **só o nome**.
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.numero-grande}
+85%
+:::
+das vezes, a IA preferiu o nome associado a **brancos**.
+:::
+::: {.column width="50%"}
+::: {.numero-grande}
+9%
+:::
+das vezes, a IA preferiu o nome associado a **negros**.
+:::
+::::
+
+**Limite:** foi um teste de laboratório, com nomes dos Estados Unidos. Não mostra o que cada empresa faz.
+
+**Para discutir:** tirar o nome do currículo resolve? Lembre a aula 6.
+
+::: {.legenda-figura}
+Fonte: Universidade de Washington, 31/10/2024, sobre estudo de WILSON, K. e CALISKAN, A. Nos outros casos, não houve preferência clara.
+:::
+
+## Reprovado sem saber por quê
+
+**Estados Unidos, 2012.** Kyle Behm, estudante, buscou trabalho em **sete** empresas. A inscrição incluía um teste de personalidade.
+
+- Uma das frases, para concordar ou não: “você está sempre alegre”.
+- Foi recusado **em todas**. Numa delas, o teste deu **“vermelho”**.
+- Ele tinha **transtorno bipolar** e não contou. O pai denunciou as empresas por discriminação.
+
+**Para discutir:** a empresa pode dizer que **não perguntou** sobre saúde. Isso basta?
+
+::: {.legenda-figura}
+Fonte: *The Wall Street Journal*, “Are workplace personality tests fair?”, set. 2014. A maioria das empresas negou culpa. O'Neil conta o caso no cap. 6.
+:::
+
+## Aconteceu aqui: as duas irmãs
+
+**Brasil, 2022.** Uma desenvolvedora fez os testes de uma seleção na **Gupy** e foi reprovada. A irmã, com o **mesmo perfil**, respondeu de qualquer jeito e **passou**.
+
+:::: {.columns}
+::: {.column width="50%"}
+**A candidata**
+
+Como foi aprovado um perfil que não fez direito nenhum teste?
+:::
+::: {.column width="50%"}
+**A plataforma**
+
+Foi um engano da **pessoa** que recrutava. A IA não participou.
+:::
+::::
+
+Antes, a plataforma dissera que a irmã “provavelmente” foi melhor, **sem saber** o motivo.
+
+**Para discutir:** a quem a candidata deveria pedir a explicação: à **plataforma** ou à **empresa** da vaga?
+
+::: {.legenda-figura}
+Fonte: *Intercept Brasil*, 24/11/2022. É um caso isolado. Hoje, a Gupy diz que a IA só ordena os candidatos e que quem reprova é o recrutador.
+:::
+
+## “Quem decide é o cliente”
+
+**Estados Unidos, desde 2023.** Derek Mobley diz ter sido recusado em mais de **100 vagas**, todas com o programa da **Workday**. Ele processou **a dona do programa**.
+
+:::: {.columns}
+::: {.column width="50%"}
+**Quem processa**
+
+O programa prejudica quem tem **40 anos ou mais**. Mais de 15 mil pessoas aderiram.
+:::
+::: {.column width="50%"}
+**A Workday**
+
+Quem contrata é o **cliente**. O programa olha só as qualificações.
+:::
+::::
+
+O processo segue. A Justiça **ainda não disse** se houve discriminação.
+
+**Para discutir:** no Brasil, quem seria o **controlador**? E o **operador** (aula 13)?
+
+::: {.legenda-figura}
+Fontes: Holland & Knight, 27/05/2025; Law360, 22/06/2026; Career Ahead, nov. 2026 (adesões). Situação em dez. 2026.
+:::
+
+## Atividade: quem o filtro deixa de fora?
+
+**Em duplas (8 min).** Uma loja de Varginha recebe 300 currículos para **uma vaga de vendas**. O programa oferece cinco filtros:
+
+| | O filtro | Quem ele elimina **sem querer**? |
+|:--:|:-----------------------------------------------|:------------------:|
+| A | Mora a menos de 5 km da loja | ? |
+| B | Não ficou mais de seis meses sem emprego | ? |
+| C | O currículo repete as palavras do anúncio | ? |
+| D | Estudou numa lista de faculdades | ? |
+| E | Gravou um vídeo, e a IA avaliou o “entusiasmo” | ? |
+
+**Depois:** escolham **um** filtro que vocês usariam. Que **condição** o tornaria aceitável?
+
+::: {.legenda-figura}
+Caso fictício, criado para a disciplina.
+:::
+
+## O que cada filtro pode mostrar
+
+| O filtro | Quem pode ficar de fora | O que ele mede de verdade |
+|:-----------------|:------------------------------------|:--------------------------------|
+| A. Distância | Quem mora longe do centro | Onde o aluguel é mais barato |
+| B. Tempo parado | Quem cuidou de um filho ou adoeceu | O que aconteceu na vida da pessoa |
+| C. Palavras | Quem fez o trabalho e usou outro nome | Saber escrever para o robô |
+| D. Faculdade | Quem não pôde escolher onde estudar | A renda da família |
+| E. Vídeo | Pessoas tímidas ou com deficiência | Parecer com quem já foi escolhido |
+
+**Repare:** nenhum filtro diz “não quero este grupo”. No projeto do marco legal, escolher candidatos é uso de **alto risco** (aula 13).
+
+::: {.legenda-figura}
+Leituras minhas, para comparar com as das duplas.
+:::
+
+# Quando o chefe é um aplicativo {background-color="#08292a"}
+
+## A escala de última hora
+
+**San Diego, 2014.** Jannette Navarro servia café na Starbucks e criava sozinha um filho de 4 anos. Um **programa** ajustava a escala ao movimento previsto.
+
+- Ela raramente sabia o horário com **mais de três dias** de antecedência.
+- Sem horário certo, teve de parar o **curso**.
+- Depois da reportagem, a empresa prometeu avisar com **uma semana**.
+
+**Para discutir:** a loja ganha precisão, e ela fica com a **incerteza**. O que mais o programa deveria **medir**?
+
+::: {.legenda-figura}
+Fontes: *The New York Times*, ago. 2014, republicado pela Portside; NBC News, ago. 2014. O'Neil trata dessas escalas no cap. 7.
+:::
+
+## Aconteceu aqui: 2 milhões de pessoas
+
+Em **2025**, quase **2 milhões** de brasileiros trabalhavam por aplicativos. Comparados aos demais trabalhadores:
+
+| | Por aplicativo | Os demais |
+|:-----------------------------------|:----------------:|:--------------:|
+| Rendimento por mês | R$ 3.147 | R$ 3.148 |
+| Horas por semana | **44,7** | 39,3 |
+| Rendimento **por hora** | **R$ 16,20** | R$ 18,40 |
+| Contribuem para a previdência | **34%** | 63% |
+
+Para cerca de **8 em cada 10** motoristas e entregadores, **só** o aplicativo define o valor da tarefa.
+
+**Para discutir:** o que conclui quem lê **só** a primeira linha?
+
+::: {.legenda-figura}
+Fonte: IBGE, Pnad Contínua, dados de 2025, conforme *O Povo*, 05/09/2026.
+:::
+
+## O que faz um chefe?
+
+| O que um chefe faz | Na loja | No aplicativo |
+|:----------------------|:-----------------------------|:-----------------------------------|
+| **Distribui** o trabalho | Conversa com a equipe | O sistema escolhe a quem oferecer |
+| **Define** quanto paga | Contrato, com aviso antes | O valor muda a cada tarefa |
+| **Avalia** | Vê o trabalho e ouve a pessoa | Média das estrelas dos clientes |
+| **Pune** | Precisa se explicar | Bloqueio, às vezes sem conversa |
+
+Isso tem nome: **gestão por algoritmo**. Ela cresceu nos aplicativos, mas também existe em lojas, depósitos e centrais de atendimento.
+
+**Para discutir:** lembre o motorista da aula 9. O que é mais difícil diante de um chefe que é um programa: **obedecer** ou **discordar**?
+
+::: {.legenda-figura}
+Quadro meu, simplificado. As regras variam de um aplicativo para outro.
+:::
+
+## Livre ou mandado?
+
+:::: {.columns}
+::: {.column width="50%"}
+**“Eu sou livre.”**
+
+Ligo e desligo quando quero. Escolho o dia e recuso corrida.
+:::
+::: {.column width="50%"}
+**“Eu sou mandado.”**
+
+Não escolho o preço nem sei a regra. Se me bloqueiam, fico sem renda.
+:::
+::::
+
+- As duas falas podem ser **da mesma pessoa**, em dias diferentes.
+- Na aula 11, vimos que coagir é **tirar as outras opções**. Aqui, isso acontece?
+
+**Vote com a mão:** qual das duas falas está mais perto da verdade? **Que fato** faria você mudar de lado?
+
+::: {.legenda-figura}
+Falas fictícias, escritas para a disciplina, com argumentos comuns no debate público.
+:::
+
+## A regra que ainda está sendo escrita
+
+| Onde | O que está em jogo | Como estava em dez. 2026 |
+|:----------------|:-----------------------------------------|:------------------------------|
+| **Supremo** | Motorista e entregador são **empregados** do aplicativo? | Sem decisão. Ficou para 2027 |
+| **Congresso** | Piso, previdência, aviso antes do bloqueio, revisão quando **só** a máquina decide | Projeto numa comissão da Câmara |
+| **OIT** | Explicação **por escrito** e participação humana ao rever o bloqueio | Convenção aprovada em junho. Ainda não vale |
+
+Uma convenção da **OIT**, a Organização Internacional do Trabalho, só obriga o país que a **ratifica**. **Confira este quadro antes de citar:** ele pode ter mudado.
+
+::: {.legenda-figura}
+Fontes: STF, Tema 1.291, conforme *A Rede*, dez. 2026; Câmara, PLP 152/2025, parecer de 07/04/2026, arts. 12, 13 e 17; OIT, Convenção nº 193, arts. 13 e 15. Resumo meu.
+:::
+
+## Atividade: escreva a regra do bloqueio
+
+Um aplicativo marcou o entregador Davi por **suspeita de fraude**. Pode ser fraude, ou o GPS falhou. Sem bloqueio, **clientes** correm risco. Com bloqueio, **Davi** fica sem renda.
+
+**Em grupos de três ou quatro (8 min).** Completem a regra, em até quatro frases:
+
+1. O sistema pode bloquear **sozinho**? Por quanto **tempo**?
+2. O que Davi fica **sabendo**, e quem **revê**?
+3. Se foi engano, quem **paga** os dias parados?
+
+**Com a turma:** um grupo lê. Os outros procuram uma **brecha**.
+
+::: {.legenda-figura}
+Caso fictício, criado para a disciplina.
+:::
+
+# A nota de crédito fora do banco {background-color="#08292a"}
+
+## Quando a nota vira currículo
+
+Na aula 8, a nota servia para **emprestar**. O'Neil critica o uso dela para **outras coisas**, como contratar.
+
+![](ciclo.svg){fig-alt="Um círculo com quatro etapas: a pessoa perde o emprego, atrasa uma conta, a nota de crédito cai e a empresa consulta a nota e não contrata. A última etapa leva de volta à primeira." width="78%" .nostretch}
+
+Cada passo parece **razoável**. O conjunto prende a pessoa. **Para discutir:** em qual das quatro setas uma regra quebraria o círculo?
+
+::: {.legenda-figura}
+Com base em O'NEIL, cap. 8, que trata dos Estados Unidos. Desenho e resumo meus.
+:::
+
+## Mais dados: bom para quem?
+
+No Brasil, o **Cadastro Positivo** reúne também as contas **pagas em dia**, e não só as dívidas. Desde 2019, a inclusão é **automática**, e a pessoa pode pedir para sair.
+
+Entre as pessoas incluídas, veja como mudou a **faixa de risco**:
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.numero-grande}
+41%
+:::
+melhoraram
+:::
+::: {.column width="33%"}
+::: {.numero-grande}
+33%
+:::
+ficaram iguais
+:::
+::: {.column width="33%"}
+::: {.numero-grande}
+26%
+:::
+pioraram
+:::
+::::
+
+**Para discutir:** a maioria não perdeu. Que **lente** da aula 2 fica satisfeita com isso? E o que ela diria aos **26%**?
+
+::: {.legenda-figura}
+Fonte: Banco Central, dados de dez. 2020, conforme *Forbes Brasil*, 03/05/2021. Os juros caíram, em média, para quem estava no cadastro.
+:::
+
+# A conta que chega ao ambiente {background-color="#08292a"}
+
+## A nuvem tem endereço
+
+A IA roda em ***data centers***: prédios cheios de computadores, que gastam **energia** e, muitas vezes, **água** para o resfriamento.
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.numero-grande}
+2 vezes
+:::
+**No mundo:** de 485 TWh (2025) para 950 (2030).
+:::
+::: {.column width="50%"}
+::: {.numero-grande}
+10 vezes
+:::
+**No Brasil:** de 3 TWh (2026) para 30 (2036).
+:::
+::::
+
+- Em 2030, seriam **3%** da eletricidade do mundo. Nem tudo é IA.
+- São **previsões**. Um TWh é um bilhão de kWh, a unidade da conta de luz.
+
+::: {.legenda-figura}
+Fontes: Agência Internacional de Energia (IEA), *Key Questions on Energy and AI*, 2026; EPE, plano decenal até 2036, conforme *Times Brasil*, 18/12/2026 (só os grandes).
+:::
+
+## Quanto gasta uma pergunta?
+
+Em **2025**, o Google publicou a conta de uma pergunta **de texto** típica no Gemini:
+
+| O que gasta | Quanto | Para comparar |
+|:--------------------|:--------------:|:------------------------------|
+| **Energia** | 0,24 Wh | 9 segundos de televisão |
+| **Água** | 0,26 mL | 5 gotas |
+
+**O que ficou de fora?** O **treinamento** do modelo, o seu aparelho e a água usada para **gerar** a energia.
+
+**E as tarefas pesadas?** Um vídeo pode gastar **centenas** de vezes mais, ou milhares.
+
+**Para discutir:** quem mediu foi a empresa. Isso **invalida** o número?
+
+::: {.legenda-figura}
+Fontes: ELSWORTH, C. et al., artigo do Google, arXiv 2508.15734, 2025; IEA, 2026 (tarefas pesadas).
+:::
+
+## Atividade: faça a conta
+
+**Em duplas (6 min), com a calculadora.** Use 0,24 Wh por pergunta.
+
+1. Você faz **20 perguntas por dia**, o ano todo. Quantos **kWh** isso dá? (1 kWh = 1.000 Wh)
+2. Um chuveiro de 5.500 W gasta **5,5 kWh por hora**. O seu ano de perguntas equivale a quantos **minutos** de banho?
+3. E se **100 milhões** de pessoas fizerem o mesmo?
+
+**Antes de calcular, dê um palpite** para a pergunta 2: 20 minutos, 20 horas ou 20 dias?
+
+::: {.legenda-figura}
+Exercício meu. As 20 perguntas e os 100 milhões de pessoas são suposições.
+:::
+
+## Pequeno para um, grande para todos
+
+| A conta | O resultado |
+|:------------------------------------------------|:-------------------------------------|
+| 20 × 365 × 0,24 Wh | **1,75 kWh** por ano |
+| 1,75 ÷ 5,5 kWh por hora de chuveiro | Cerca de **19 minutos** de banho |
+| 1,75 kWh × 100 milhões de pessoas | **175 milhões** de kWh por ano |
+
+- A sua pergunta, sozinha, **quase não pesa**. Pesam a **escala** e o tipo de uso.
+- Por isso, a decisão que mais conta é de quem **constrói**, **contrata** e **autoriza**.
+
+**Para discutir:** quando a culpa vai para o usuário, quem fica **protegido** (aula 13)?
+
+::: {.legenda-figura}
+Contas minhas, com o dado do Google (2025), só para perguntas de texto.
+:::
+
+## Aconteceu aqui: um vizinho gigante
+
+Em **Caucaia**, no Ceará, constrói-se um *data center* de **300 MW** para o TikTok, perto de terras do povo **Anacé** e numa região onde já faltou água.
+
+:::: {.columns}
+::: {.column width="50%"}
+**Ministério Público e Defensoria**
+
+O licenciamento foi **simplificado** demais. Os Anacé não foram consultados como a lei manda.
+:::
+::: {.column width="50%"}
+**Empresas do projeto**
+
+Houve estudos e diálogo. O resfriamento é em **circuito fechado**, e a energia virá de usinas **eólicas**.
+:::
+::::
+
+A empresa previu **19,7 mil** litros de água por dia. A autorização vai até **144 mil**: para ela, é o teto, e não o consumo.
+
+::: {.legenda-figura}
+Fontes: MPF, 10/09/2026; *Intercept Brasil*, 27/11/2025; *O Povo*, 24/11/2026; Abrazpe, 06/12/2026. Segundo a dona do TikTok, o prédio não foi projetado para treinar IA.
+:::
+
+## O que a Justiça já disse
+
+| Quando | O que aconteceu |
+|:-------------------|:-------------------------------------------------------------|
+| **Set. 2026** | Pedido para que a operação **não comece** sem consulta e estudo completo |
+| **Out. 2026** | O juiz **nega** o pedido urgente: não viu ameaça concreta à água |
+| **Nov. 2026** | O tribunal manda **consultar** as comunidades e **vigiar** a água do subsolo, sem parar a obra |
+| **2027** | Início da operação, na previsão da empresa |
+
+**Para discutir:** consultar **depois** que a obra começou ainda é consultar? Compare com o consentimento da aula 7.
+
+::: {.legenda-figura}
+Fontes: MPF, 10/09/2026; Diovane Franco Advogados, sobre a decisão da 1ª Vara Federal do Ceará; *O Povo*, 24/11/2026; *Exame*, 07/12/2026. Situação em dez. 2026: confira como está hoje.
+:::
+
+## Uma aposta calculada
+
+Para Floridi e colegas, usar IA contra a crise do clima é um **gambito**: no xadrez, entregar uma peça para ganhar posição.
+
+:::: {.columns}
+::: {.column width="50%"}
+**O que se espera ganhar**
+
+- prever chuvas e secas
+- equilibrar a rede elétrica
+- gastar menos na indústria
+:::
+::: {.column width="50%"}
+**O que se entrega antes**
+
+- energia e água
+- equipamentos que viram lixo
+- dinheiro que iria para outra solução
+:::
+::::
+
+“A IA vai salvar o planeta” é uma promessa. “Esta IA economizou **tanto** e gastou **tanto**” é uma prestação de contas.
+
+::: {.legenda-figura}
+Fonte: COWLS, J.; TSAMADOS, A.; TADDEO, M.; FLORIDI, L. The AI gambit. *AI & Society*, 2021. Parte da segunda coluna é minha.
+:::
+
+## Atividade: a audiência pública
+
+Uma empresa quer construir um *data center* **perto de Varginha**. **Em grupos de quatro (10 min)**, cada pessoa assume um papel:
+
+| Papel | O que a preocupa |
+|:---------------------------|:----------------------------------------------------|
+| **Prefeita** | Quer empregos e impostos |
+| **Produtor de café** | Usa a mesma água e teme a próxima seca |
+| **Engenheira da empresa** | Precisa de prazo, energia e uma resposta clara |
+| **Estudante de Ciência de Dados** | Quer trabalhar lá, e mora ao lado |
+
+Aprovem ou rejeitem, com **três condições**. Cada condição diz **o que medir**, **quem publica** o resultado e **o que acontece** se não for cumprida.
+
+::: {.legenda-figura}
+Caso e papéis fictícios, criados para a disciplina.
+:::
+
+# O que isso pede de você {background-color="#08292a"}
+
+## Quem ganha e quem paga?
+
+| | Quem ganha | Quem costuma pagar | A pergunta que falta |
+|:------------------|:--------------------|:----------------------|:-------------------------|
+| **Currículo** | A empresa | Quem não cabe no filtro | Quantos bons saíram? |
+| **Aplicativo** | A empresa e o cliente | Quem espera corrida | Quanto vale a espera? |
+| **Crédito** | Quem empresta | Quem já devia | Dá para subir de novo? |
+| **Ambiente** | Quem usa | Quem mora ao lado | Quanto se gasta, e onde? |
+
+**O padrão:** o ganho é **medido**, e o custo vai para quem **não aparece** na planilha.
+
+**Para discutir:** que **coluna** faria esse custo aparecer?
+
+::: {.legenda-figura}
+Quadro meu, a partir dos casos de hoje.
+:::
+
+## Quando você estiver do outro lado
+
+Em poucos anos, você pode ser a pessoa que **monta** um desses sistemas.
+
+| Em vez de… | Prefira… |
+|:------------------------------------|:-------------------------------------------------------|
+| Usar IA porque está na moda | Testar antes a solução **mais simples** |
+| Medir só o tempo economizado | Medir também **quem** foi recusado |
+| “O sistema reprovou você” | Dizer o motivo e **com quem falar** |
+| Rodar o maior modelo sempre | Usar o **menor** que resolve, e registrar o gasto |
+
+E uma pergunta para levar ao trabalho: **eu aceitaria ser avaliado por este sistema?**
+
+::: {.legenda-figura}
+Sugestões minhas.
+:::
+
+## Os seminários começam em 06/12
+
+**Agora (5 min):** sorteamos a ordem dos grupos para 06/12 e 13/12.
+
+- Os slides vão pelo **Moodle**, no dia em que o grupo apresenta.
+- Todos falam. O tempo é **cronometrado**, e depois há perguntas.
+- Traga também em **PDF**, num pendrive: a internet pode falhar.
+
+| Se o grupo fala | Pense em | Sobra para perguntas |
+|:-------------------:|:--------------------------:|:--------------------:|
+| 8 minutos | 6 a 8 slides | 3 minutos |
+| 10 minutos | 8 a 10 slides | 4 minutos |
+| 12 minutos | 9 a 12 slides | 5 minutos |
+
+**O tempo do dia** depende do número de grupos. Eu confirmo depois do sorteio.
+
+## O que fica de hoje
+
+- Um filtro não precisa **querer** excluir para excluir.
+- Um chefe que é um programa também precisa **se explicar**.
+- Uma nota usada fora do lugar pode **prender** a pessoa num círculo.
+- Uma pergunta gasta pouco. A **escala** gasta muito, e em algum **lugar**.
+- Antes de perguntar se funciona, pergunte **quem ganha e quem paga**.
+
+**Nas próximas aulas (06/12 e 13/12):** agora quem conduz são vocês.
+
+## Para casa
+
+No mínimo **1h40**, até 05/12, com o grupo do seminário:
+
+- **Ensaiar** a apresentação, com cronômetro (1h).
+- **Preparar respostas** para as perguntas mais prováveis (40 min).
+
+::: {.callout-tip appearance="simple"}
+Ensaiem **em voz alta** e parem no tempo combinado, mesmo no meio de uma frase. O que ficou de fora é o que precisa ser cortado. Para achar as perguntas, peçam a alguém de **outro grupo** que assista e discorde.
+:::
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>

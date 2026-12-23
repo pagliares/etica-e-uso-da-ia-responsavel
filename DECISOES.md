@@ -133,3 +133,17 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Aula 14:** o COMPAS; três portas de entrada do viés; laboratório com uma tabela fictícia de bolsas, em que cada nota de corte iguala uma medida de justiça e desiguala as outras. O caso brasileiro é a falta de dados sobre os erros do reconhecimento facial.
 - O notebook lê a tabela da branch `main` no GitHub: só funciona no Colab depois da publicação. Os números citados nos slides vêm dessa tabela. Se ela mudar, conferir os slides.
 - As aulas têm cerca de 45 (aula 13) e 65 minutos (aula 14) de atividades. Se apertar, cortar o debate do slide 33 da aula 13 e o do slide 30 da aula 14.
+
+## 2026-12-23 · Slides das aulas 15 a 18
+
+**Em avaliação.** Mesmo formato das aulas anteriores.
+
+- **Aula 15:** seleção de candidatos (Amazon, teste de personalidade, Workday), gestão por algoritmo, nota de crédito fora do banco e o gasto de energia e água. Os casos brasileiros são o das duas irmãs na Gupy, os dados do IBGE sobre trabalho por aplicativo, o Cadastro Positivo e o *data center* de Caucaia (CE).
+- **Aulas 16 e 17:** só orientações, porque o tempo é dos grupos. As duas terminam com uma conversa de 15 minutos que compara os casos.
+- **Proposta para os seminários:** ordem sorteada na aula 15 e 70 minutos de apresentações por noite. Com 4 grupos no dia, 12 minutos de fala e 5 de perguntas; com 5, 10 e 4; com 6, 8 e 3. Se mudar, mudar o slide 35 da aula 15 e o slide 3 das aulas 16 e 17.
+- **Aula 18:** o dilema da aula 1 com condições; o que muda na honestidade quando há incentivo (jogo do dado, sem prêmio nem nome, e um estudo em que a autoavaliação valia 5% da nota); o compromisso pessoal, que não vale nota nem é entregue; e uma avaliação anônima da disciplina.
+- As aulas 15 e 18 têm cerca de 45 minutos de atividades cada, fora os debates. Se apertar, cortar a audiência pública da aula 15 (slide 31) e a atividade do slide 20 da aula 18.
+
+## 2026-12-23 · Tempo dos seminários: aprovado
+
+**Decidido.** A ordem dos grupos é sorteada na aula 15, e cada noite tem 70 minutos de apresentações. Com 4 grupos no dia, são 12 minutos de fala e 5 de perguntas; com 5, 10 e 4; com 6, 8 e 3. Substitui o item "Proposta para os seminários" da entrada "Slides das aulas 15 a 18".

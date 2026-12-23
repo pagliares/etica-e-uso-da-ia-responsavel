@@ -11,7 +11,7 @@ Seleção de candidatos, gestão por algoritmo e crédito; o custo ambiental da 
 
 ## Materiais
 
-Vou publicar os slides aqui antes da aula.
+- [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-15-slides.pdf"}
 
 ## Entregas
 

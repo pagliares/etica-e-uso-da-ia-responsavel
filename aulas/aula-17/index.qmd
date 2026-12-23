@@ -9,7 +9,9 @@ Apresentação da segunda metade dos grupos e discussão.
 
 ## Materiais
 
-Os slides são dos grupos.
+- [Slides de orientação](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-17-slides.pdf"}
+
+Os slides das apresentações são dos grupos.
 
 ## Entregas
 

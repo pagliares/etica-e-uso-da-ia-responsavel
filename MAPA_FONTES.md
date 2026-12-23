@@ -40,4 +40,11 @@ A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no 
 - **Aula 13 (o que pode mudar):** o recurso da Tesla, o Tema 1.404 do STJ (dano presumido por repasse de dados), o PL 1317/2023 (carros autônomos) e um possível recurso no caso de Aracaju. Rever antes do semestre.
 - **Aula 14 (Kearns e Roth cap. 2):** os slides partem dos artigos originais. Comparar com o capítulo os nomes das medidas de justiça e os exemplos.
 - **Aula 14 (O'Neil cap. 5):** comparar com o livro o círculo do policiamento. O estudo de Oakland é citado pela *Science News*.
+- **Aula 15 (O'Neil caps. 6, 7 e 8):** os slides partem de reportagens e do argumento geral dos capítulos. Comparar com o livro o caso de Kyle Behm, o da Starbucks e o uso da nota de crédito na contratação.
+- **Aula 15 (Floridi cap. 11):** os slides partem do artigo *The AI gambit* (2021), do qual Floridi é coautor. Comparar com o capítulo.
+- **Aula 15 (o que pode mudar):** o julgamento do STF sobre aplicativos (Tema 1.291), o PLP 152/2025, a ratificação da Convenção nº 193 da OIT, o processo contra a Workday e o *data center* de Caucaia, que pode já estar funcionando. Rever os slides 10, 18, 28 e 29 antes do semestre.
+- **Aula 15 (fontes indiretas):** os dados do IBGE, da EPE e do Banco Central vêm de reportagens. A adesão de 15 mil pessoas ao processo contra a Workday vem de um site de carreiras.
+- **Aula 18 (O'Neil, conclusão):** os slides partem da edição em inglês. Comparar com a edição brasileira.
+- **Aula 18 (Floridi cap. 13):** os slides partem de um ensaio do autor sobre o verde e o azul, e não do capítulo. Comparar.
+- **Aula 18 (honestidade):** os números de Abeler e outros são da versão preliminar do artigo. Conferir na versão final, de 2019.
 - **LGPD, art. 20:** o texto vigente garante pedir a revisão de decisões automatizadas, mas já não exige que ela seja feita por uma pessoa.
