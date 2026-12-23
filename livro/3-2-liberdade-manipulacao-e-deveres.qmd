@@ -3,13 +3,190 @@ title: "3.2 Liberdade, manipulação e deveres"
 subtitle: "Capítulo 3 · Direitos, deveres e liberdades"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [11](../aulas/aula-11/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [11](../aulas/aula-11/index.qmd).
 
-## O que vem nesta seção
+São onze da noite. Você abre o aplicativo para ver **um** vídeo. Quando olha o relógio, passa da meia-noite e meia.
 
-- Quem escolhe o que você vê
-- Persuadir, coagir e manipular
-- Quando o que está em jogo é o voto
-- O dever que vai além da lei
+Ninguém obrigou você a nada. A porta estava aberta o tempo todo. Mesmo assim, você tem a impressão de que não escolheu aquela hora e meia.
 
-**Na bibliografia:** O'Neil, cap. 10; Floridi, cap. 6.
+Do outro lado da tela, um modelo registrou o que aconteceu. Para ele, foi um sucesso.
+
+Na [seção 3.1](3-1-meus-direitos-diante-do-algoritmo.qmd), a pergunta era o que você pode exigir de um sistema. Agora é outra: você continua **livre** diante dele?
+
+## Quem monta a lista
+
+Nenhum aplicativo consegue mostrar tudo. Há vídeos demais, e alguma ordem é preciso ter. Em geral, ela é montada assim:
+
+![O caminho de uma recomendação, simplificado.](figuras/3-2-recomendacao.svg){fig-alt="Quatro etapas: os sinais, como cliques e tempo; a previsão do que a pessoa tem mais chance de ver; a ordem, com o mais provável no topo; e a reação da pessoa, que vira um novo sinal." width="95%"}
+
+O ponto ético está escondido na segunda etapa. Prever o quê? O clique? O tempo assistido? A satisfação? Como todo modelo, este precisa de alguém que diga o que conta como sucesso.
+
+Veja o que muda. São cinco vídeos fictícios, com notas de 0 a 10, e só os três primeiros aparecem na tela:
+
+| Vídeo | Clique | “Valeu a pena” |
+|---|:-:|:-:|
+| A. Briga entre dois influenciadores | 9 | 3 |
+| B. Aula de violão para iniciantes | 4 | 9 |
+| C. Boato sobre a merenda da escola | 8 | 2 |
+| D. Os gols da rodada | 7 | 7 |
+| E. O que a Câmara da cidade votou ontem | 3 | 8 |
+
+: {tbl-colwidths="[58,16,26]"}
+
+- Se vale o **clique**, aparecem a briga, o boato e os gols.
+- Se vale o **“valeu a pena”**, aparecem o violão, a Câmara e os gols.
+- Se vale a **soma** dos dois, aparecem os gols, o violão e a briga.
+
+Os vídeos são os mesmos, e você também. Mudou o que alguém decidiu medir. Voltar à ordem de chegada não escapa do problema: ela favorece quem posta mais. **Nenhuma ordem é neutra.**
+
+## O que você faz e o que você quer
+
+Os sistemas costumam aprender com o que fazemos, porque é fácil de medir. Mas o que fazemos nem sempre mostra o que queremos. Quem passa por um acidente na estrada olha, e nem por isso quer ver mais acidentes.
+
+Em 2023, pesquisadores compararam duas listas para 806 usuários do Twitter: a do algoritmo e a que segue a ordem de chegada. O algoritmo destacava mais postagens com raiva e com hostilidade contra o outro lado da política. E o que os usuários achavam? No geral, gostaram um pouco mais da lista do algoritmo. Das postagens **políticas** que ele escolheu, gostaram **menos**.
+
+Foi um estudo de um só momento, com usuários dos Estados Unidos. Ele mostra, porém, como um modelo que só vê o clique pode confundir atenção com vontade.
+
+## Três jeitos de mover alguém
+
+Influenciar os outros não é errado. Professores, pais, amigos e médicos fazem isso todos os dias. O que separa uma influência boa de uma ruim?
+
+Daniel Susser, Beate Roessler e Helen Nissenbaum distinguem três jeitos:
+
+| | O que faz | Você percebe? | Um exemplo |
+|---|---|:-:|---|
+| **Persuadir** | Dá motivos para você avaliar | Sim | “Este curso tem nota alta. Veja a avaliação.” |
+| **Coagir** | Tira as outras opções | Sim | “Ou aceita, ou perde a conta.” |
+| **Manipular** | Explora um ponto fraco sem você notar | Em geral, não | Oferecer empréstimo na hora do desespero |
+
+: {tbl-colwidths="[17,32,17,34]"}
+
+Quem persuade e quem coage mostra a cara. Quem manipula precisa que você **não veja**. Por isso os autores dizem que a manipulação é uma influência escondida.
+
+Um exemplo fictício: um jogo percebe que você está prestes a parar e, só então, deixa você ganhar. Ninguém tirou as suas opções. Ninguém mentiu. Mas o truque só funciona se você não souber dele.
+
+Isso dá duas perguntas simples para desconfiar de uma influência:
+
+1. Se a pessoa **soubesse**, ainda funcionaria?
+2. Aquilo mira um **motivo** ou uma **fraqueza**?
+
+## Por que manipular é errado
+
+A resposta fácil seria: porque faz mal. O jogo toma o seu tempo, o anúncio toma o seu dinheiro. Mas e quando faz bem? Um aplicativo de saúde que provoca culpa pode levar você a caminhar mais.
+
+Para esses autores, o dano principal está no **modo como você decide**, e não no resultado. Ser livre é agir por motivos que você reconhece como seus. A manipulação põe no lugar os motivos de outra pessoa, sem avisar. Continua sendo um problema mesmo quando o resultado é bom.
+
+É a ideia de Kant, da [seção 1.2](1-2-o-que-e-etica.qmd), numa roupa nova. Quem manipula trata o outro como um mecanismo a acionar, e não como alguém capaz de pensar.
+
+## Quando o que está em jogo é o voto
+
+No dia da eleição americana de 2010, o Facebook mostrou a 60 milhões de pessoas um botão “Eu votei”, com fotos de amigos que já tinham clicado. O efeito em cada uma foi mínimo: 0,39 ponto percentual a mais de comparecimento. Um lembrete parecido, sem os amigos, não teve efeito. Somando tudo, os pesquisadores estimaram **340 mil votos** a mais.
+
+Votar é bom, e ninguém pediu voto para candidato. Onde está o problema?
+
+Cathy O'Neil responde que está no **poder**. Imagine o mesmo botão mostrado só em bairros que costumam votar num partido. Cada pessoa veria apenas um lembrete simpático. Ninguém perceberia a diferença, porque ninguém vê a tela dos outros. Não há prova de que a empresa tenha feito isso. O alerta é que seria difícil descobrir.
+
+A mesma dúvida vale para o **microdirecionamento** (em inglês, *microtargeting*), que manda a cada grupo a mensagem calculada para ele. Um candidato sempre pôde prometer ônibus a um bairro e menos impostos a outro. Mas, no comício, os outros ouviam. Na tela, não.
+
+E agora a mensagem conversa. Em estudos publicados em 2025, eleitores conversaram com um *chatbot* que defendia um candidato. No Canadá e na Polônia, os que estavam do lado oposto mudaram cerca de 10 pontos, numa escala de 100. Nos Estados Unidos, a mudança foi menor, de até 3,9 pontos. O robô era educado e citava fatos, quase sempre corretos, mas nem sempre. Era um teste, e todos sabiam que falavam com uma IA. Se não soubessem, em que linha da tabela estaríamos?
+
+## O outro lado
+
+É tentador culpar o algoritmo por tudo. As pesquisas pedem calma.
+
+Na eleição americana de 2020, outro estudo trocou, por três meses, a lista do Facebook e do Instagram pela ordem de chegada. As pessoas passaram menos tempo nos aplicativos. Viram **mais** conteúdo político e **mais** conteúdo de fontes não confiáveis. As opiniões e a polarização não mudaram de forma perceptível.
+
+Tirar o algoritmo, portanto, não consertou o debate. Isso não o inocenta. Três meses podem ser pouco, o estudo foi feito em parceria com a própria empresa, e mudar a tela de alguns não muda a conversa de todos. Mas o resultado lembra que família, escola, amigos e televisão também formam opiniões.
+
+Há outro cuidado. Se toda influência que nos desagrada virar “manipulação”, a palavra perde a força. Emocionar não é enganar. Uma campanha que pede sangue e mostra o estoque real do hemocentro comove e, ainda assim, dá um motivo que você pode avaliar.
+
+## O que diz a lei
+
+Nas eleições de 2026, o Tribunal Superior Eleitoral (TSE) regulou o uso de IA nas campanhas:
+
+| A regra | O que ela protege |
+|---|---|
+| Avisar que o conteúdo foi feito ou alterado por IA | Saber o que se está vendo |
+| Proibir *deepfake* para favorecer ou prejudicar candidato | Não ser enganado |
+| Nada novo com voz ou imagem de candidato feita por IA, de 72 horas antes a 24 horas depois do voto | Ter tempo de desmentir |
+| *Chatbot* não pode recomendar nem ranquear candidatos | Decidir por conta própria |
+
+: {tbl-colwidths="[62,38]"}
+
+Repare na coluna da direita. As regras não protegem só os candidatos. Protegem a **sua escolha**.
+
+O papel nem sempre chega à tela. Durante a campanha, mais de um veículo pediu a *chatbots* que comparassem candidatos e recebeu notas e listas. No teste do site *Tecnoblog*, em agosto de 2026, bastava mudar o tema da pergunta para a ordem mudar. A regra vale mesmo quando o usuário pede. E aqui a discussão recomeça: se você **pediu**, proibir a resposta protege ou limita a sua liberdade?
+
+## O dever que vai além da lei
+
+Muito do que vimos nesta seção não é proibido. O jogo que deixa você ganhar na hora certa pode estar dentro da lei. Isso encerra a conversa?
+
+Para Luciano Floridi, a lei é como a regra de um jogo. Ela diz que jogadas são **permitidas**, e não quais são **boas**. Quem só conhece a regra não sabe jogar bem. Ele separa dois trabalhos da ética:
+
+- a ética que **faz** a lei (*hard ethics*) pergunta se a regra é justa e luta para mudá-la. Foi ela que combateu a escravidão, que era legal;
+- a ética que vai **além** da lei (*soft ethics*) começa depois que a regra já é cumprida e pergunta: o que mais devo fazer?
+
+A segunda não substitui a primeira. Uma empresa que descumpre a lei e publica belos princípios só pratica o discurso vazio da [seção 1.4](1-4-principios-para-uma-ia-responsavel.qmd).
+
+Quem deve o quê? Cada um tem a sua parte:
+
+| Quem | Um dever que está na lei | Um dever que vai além |
+|---|---|---|
+| **A empresa** | Não usar perfis para vender a crianças | Medir se o produto faz mal, e contar |
+| **O governo** | Informar para que usa os seus dados | Perguntar antes a quem será afetado |
+| **Quem programa** | Proteger os dados que acessa | Dizer quando algo parece errado |
+| **Quem usa** | Não expor a imagem dos outros | Conferir antes de compartilhar |
+
+: {tbl-colwidths="[21,39,40]"}
+
+Direitos e deveres são dois lados da mesma relação. O seu direito de não ser enganado é o dever de alguém.
+
+## A reunião de segunda
+
+Termine com um caso fictício que pode ser o seu. Você trabalha num aplicativo de vídeos. Um teste mostrou que destacar vídeos de briga aumenta em 12% o tempo de uso. Nas pesquisas, as pessoas dizem sair mais irritadas. Nada disso é proibido. Seu chefe quer lançar hoje.
+
+Dizer “isso é antiético” costuma encerrar a conversa antes de ela começar. Há jeitos melhores:
+
+- **Traga o fato.** “As pessoas saem mais irritadas. Isso está na nossa pesquisa.”
+- **Traga uma alternativa.** “Proponho testar com o ‘valeu a pena’ junto do tempo.”
+- **Deixe registro.** Se ninguém ouvir, ponha a objeção por escrito.
+
+E faça a si mesmo três perguntas antes de lançar. Eu contaria aos usuários, com todas as letras, o que isto faz? Aceitaria que fizessem isto com alguém da minha família? Se der errado, quem responde? A última é o tema da [seção 4.2](4-2-quem-responde-quando-a-ia-erra.qmd).
+
+## Para discutir
+
+1. Quem deveria escolher a regra da sua lista de vídeos: a empresa, a lei ou você? O que aconteceria se cada pessoa tivesse de escolher?
+2. O aplicativo de saúde que provoca culpa faz você caminhar mais. Pode? O que ele poderia fazer no lugar?
+3. Uma loja mostra “restam 2 unidades”. É persuasão ou manipulação? A resposta muda se for verdade?
+4. Um *chatbot* não pode dizer em quem votar, mesmo que você peça. Você manteria essa regra?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Nas perguntas 2 e 3, use o teste: se a pessoa soubesse, ainda funcionaria?
+- Na pergunta 4, separe dois problemas: o robô que decide por você e o robô que muda de resposta conforme a pergunta.
+:::
+
+## Resumo
+
+- Uma recomendação mostra o que alguém decidiu medir. Nenhuma ordem é neutra.
+- O que clicamos nem sempre mostra o que queremos.
+- Persuadir dá motivos, coagir tira opções, e manipular explora uma fraqueza sem você notar.
+- Um efeito pequeno em cada pessoa pode ser enorme em escala.
+- A lei diz o que é permitido. O dever pergunta o que mais é certo fazer.
+
+## Para saber mais
+
+O capítulo 10 de O'Neil trata das eleições e do microdirecionamento. O capítulo 6 de Floridi discute as duas éticas. Os dois estão nas [Referências](../referencias.qmd).
+
+## Fontes
+
+- MILLI, S. et al. Engagement, user satisfaction, and the amplification of divisive content on social media. *PNAS Nexus*, v. 4, 2025. [Texto](https://pmc.ncbi.nlm.nih.gov/articles/PMC11894805/). As duas listas do Twitter.
+- SUSSER, D.; ROESSLER, B.; NISSENBAUM, H. Technology, autonomy, and manipulation. *Internet Policy Review*, v. 8, 2019. [Texto](https://policyreview.info/node/1410). Os três jeitos de influenciar. Os exemplos e as duas perguntas são deste livro.
+- BOND, R. et al. A 61-million-person experiment in social influence and political mobilization. *Nature*, v. 489, 2012. [Texto](https://pmc.ncbi.nlm.nih.gov/articles/PMC3834737). O botão “Eu votei”.
+- O'NEIL, C. *Algoritmos de destruição em massa*, cap. 10. O alerta sobre o poder das plataformas, a partir de um resumo do capítulo.
+- LIN, H. et al. Persuading voters using human–artificial intelligence dialogues. *Nature*, 2025; [notícia da Universidade Cornell](https://www.news.cornell.edu/stories/2025/12/ai-chatbots-can-effectively-sway-voters-either-direction). O *chatbot* e os eleitores.
+- GUESS, A. et al. How do social media feed algorithms affect attitudes and behavior in an election campaign? *Science*, v. 381, 2023. [Resumo](https://dare.uva.nl/id/d481168f-5e57-4e41-bfe0-c447851bde8b). A troca pela ordem de chegada.
+- TSE. Resolução nº 23.610/2019, com as mudanças da Resolução nº 23.755/2026; [resumo do Senado Verifica](https://www12.senado.leg.br/verifica/materias-especiais/2026/inteligencia-artificial-nas-eleicoes-veja-o-que-ficou-decidido-pelo-tse). As regras para 2026.
+- TECNOBLOG, 21 ago. 2026. O teste com os *chatbots*. A [Agência Aos Fatos](https://www.aosfatos.org/noticias/ferramentas-ia-violam-normas-tse-ranqueiam-pre-candidatos-criterios-vagos/) também noticiou respostas que ranqueavam pré-candidatos.
+- FLORIDI, L. Soft ethics and the governance of the digital. *Philosophy & Technology*, v. 31, 2018. [Texto](https://pmc.ncbi.nlm.nih.gov/articles/PMC6191665). As duas éticas, em tradução livre.
+- BRASIL. *Lei nº 15.211/2025*, art. 22; *LGPD*, arts. 23 e 46; *Constituição*, art. 5º, X. Os deveres da segunda coluna. A terceira é deste livro.
