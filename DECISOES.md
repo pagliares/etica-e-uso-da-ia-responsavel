@@ -220,3 +220,10 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **5.1:** usa os números fictícios das bolsas, do laboratório da aula 14. Se eles mudarem, mudar a seção.
 - **5.2:** não traz o caso da escala da Starbucks nem os detalhes dos projetos de lei, que estão nos slides da aula 15.
 - **5.3:** acrescenta a Constituição, art. 225, e a Convenção nº 169 da OIT, que não estão nos slides. O quadro "quem ganha e quem paga" fecha o capítulo.
+
+## 2026-12-23 · Rascunho do capítulo 6 do livro
+
+**Em avaliação.** A seção 6.1 é nova. A 6.2 usa os mesmos casos dos slides da aula 18.
+
+- **6.1:** a análise de exemplo usa um sistema fictício, o Farol, que prevê abandono de curso. Ele não está entre os temas sugeridos do seminário, para não fazer o trabalho de nenhum grupo.
+- **6.2:** retoma o dilema da seção 1.1 e fecha o livro. Se o texto da 1.1 mudar, conferir a abertura.

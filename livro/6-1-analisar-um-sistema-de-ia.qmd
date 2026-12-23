@@ -3,11 +3,197 @@ title: "6.1 Analisar um sistema de IA"
 subtitle: "Capítulo 6 · Da análise ao compromisso"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha as aulas [11](../aulas/aula-11/index.qmd), [16](../aulas/aula-16/index.qmd) e [17](../aulas/aula-17/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [11](../aulas/aula-11/index.qmd), [16](../aulas/aula-16/index.qmd) e [17](../aulas/aula-17/index.qmd).
 
-## O que vem nesta seção
+Uma universidade compra um sistema chamado Farol. Todo semestre, ele dá a cada aluno uma nota de 0 a 100: o risco de abandonar o curso. A reitoria está animada. “Vamos ajudar antes que seja tarde.”
 
-- Como escolher um sistema e achar boas fontes
-- As seis perguntas do [seminário](../projeto/index.qmd), uma a uma
-- Uma análise completa, como exemplo
-- Recomendar: manter, mudar ou abandonar
+Um aluno descobre que a nota dele é 82. Ele está com as contas em dia, foi bem nas provas e não pensa em sair. Quem mais viu esse número? E o que vão fazer com ele?
+
+O Farol é fictício, criado para este livro. Os sistemas parecidos com ele não são. Nos capítulos anteriores, vimos um assunto de cada vez. Agora vamos usar todos ao mesmo tempo, num sistema só, do começo ao fim.
+
+As perguntas são as seis do [seminário](../projeto/index.qmd). Elas servem também para uma reunião de trabalho ou para uma notícia que você leu hoje.
+
+## Antes das perguntas: escolher bem
+
+Metade de uma boa análise está na escolha do que analisar. Três testes ajudam:
+
+| O teste | Não passa | Passa |
+|---|---|---|
+| **Tem nome** | “A IA na educação” | “O Farol, usado por uma universidade para prever abandono” |
+| **Tem fontes** | Só a página do fabricante | Duas ou três fontes que não dependem uma da outra |
+| **Tem conflito** | Todo mundo já concorda | Duas pessoas sensatas podem discordar |
+
+: {tbl-colwidths="[18,34,48]"}
+
+O terceiro é o mais esquecido. Se a resposta já está pronta antes de começar, você não vai analisar. Vai só ilustrar.
+
+Depois, transforme o tema numa **pergunta central**. “O Farol é ruim?” pede um sim ou um não. “**Em que condições** uma universidade poderia usar o Farol?” obriga a pensar.
+
+## Onde procurar
+
+Cada fonte vê um pedaço do sistema e tem os seus interesses:
+
+| Quem conta | O que sabe bem | O que costuma faltar |
+|---|---|---|
+| **Quem vende ou usa** | O que o sistema promete e como funciona | Os erros |
+| **Quem fiscaliza ou julga** | Fatos apurados, documentos, a lei | O que ninguém denunciou |
+| **Quem pesquisa** | Medidas, com o método à vista | O caso brasileiro ou o atual |
+| **Quem é afetado, e a imprensa** | O que acontece com as pessoas | Se o caso é raro ou comum |
+
+: {tbl-colwidths="[28,38,34]"}
+
+Uma análise que só usa a primeira linha vira propaganda. Uma que só usa a última vira denúncia. Leia as políticas de privacidade, procure decisões da ANPD e da Justiça e, em sistemas públicos, lembre que a **Lei de Acesso à Informação** permite perguntar ao órgão. A resposta pode demorar semanas.
+
+Três cuidados: anote a **data** de tudo, porque os sistemas mudam. Vá à fonte **original** quando a notícia citar um estudo. E, se usar IA para buscar, confira cada referência, como na [seção 4.1](4-1-usar-ia-generativa-com-responsabilidade.qmd).
+
+“Não encontramos essa informação” é um resultado. Muitas vezes, é o mais importante da análise.
+
+Agora, ao Farol. Todos os fatos e números a seguir são fictícios.
+
+## 1. O que o sistema faz, e quem é afetado?
+
+Comece pelo que o sistema **faz**, e não pelo que promete. A propaganda diz que o Farol “reduz o abandono”. O que ele faz é calcular uma nota. Quem pode reduzir o abandono são as pessoas que a recebem.
+
+E o que fizeram com a nota? O grupo descobriu dois usos:
+
+- **O anunciado:** quem passa de 70 recebe um convite para conversar com a tutoria.
+- **O que apareceu depois:** um setor começou a consultar a nota ao distribuir bolsas de pesquisa. Afinal, para que dar bolsa a quem vai embora?
+
+A mesma nota, no primeiro uso, traz ajuda. No segundo, tira uma chance, e talvez empurre a pessoa para fora. É o círculo da [seção 5.2](5-2-trabalho-e-credito.qmd).
+
+**Afetados:** os 8 mil alunos, e não só os marcados. Também os tutores, que recebem a lista, e os professores, se ela chegar a eles. Os alunos que trabalham merecem atenção especial, como veremos.
+
+## 2. Que dados ele usa, e as pessoas sabem?
+
+| O dado | De onde veio | O aluno sabe que serve para isto? |
+|---|---|---|
+| Notas e faltas | Sistema acadêmico | Talvez |
+| Horário de acesso à plataforma | Registro automático | Provavelmente não |
+| Renda da família | Pedido de auxílio | Não |
+| Consultas no apoio psicológico | Serviço de saúde | Não |
+
+: {tbl-colwidths="[34,28,38]"}
+
+A tabela já diz muito. Os dois últimos foram entregues por outro motivo, num momento difícil. Pela ideia de **contexto** da [seção 2.1](2-1-privacidade-e-vigilancia.qmd), mudaram de lugar. E o último é um dado de saúde, que a lei protege mais.
+
+Há um efeito escondido. Se os alunos souberem que procurar o psicólogo aumenta a nota de risco, alguns deixarão de procurar. O sistema criado para ajudar afastaria as pessoas da ajuda.
+
+## 3. Que princípios entram em conflito?
+
+É tentador listar os cinco princípios da [seção 1.4](1-4-principios-para-uma-ia-responsavel.qmd) e escrever uma frase sobre cada um. Isso não é análise. Análise é mostrar onde eles **brigam**:
+
+- **Beneficência e autonomia.** A universidade quer ajudar quem não pediu ajuda. Pode insistir?
+- **Beneficência e não maleficência.** Usar mais dados pode acertar mais e invadir mais.
+- **Justiça.** Em quem o sistema erra?
+
+Para a última, é preciso medir. A universidade testou o Farol com os dados do ano anterior, sem avisar ninguém:
+
+| | Trabalham | Não trabalham | Todos |
+|---|:-:|:-:|:-:|
+| Alunos | 3.000 | 5.000 | 8.000 |
+| Marcados pelo sistema | 450 | 550 | 1.000 |
+| Abandonaram o curso | 700 | 500 | 1.200 |
+| Marcados que abandonaram | 300 | 300 | 600 |
+
+: {tbl-colwidths="[37,21,23,19]"}
+
+Faça as contas antes de continuar. De cada cem alunos que abandonaram, quantos o Farol tinha marcado, em cada grupo?
+
+Entre os que não trabalham, 60 (300 de 500). Entre os que trabalham, só **43** (300 de 700). A propaganda falaria em “seis acertos em cada dez marcados”, e seria verdade. Mas o sistema deixa passar justamente mais gente do grupo que mais abandona.
+
+O grupo levantou uma hipótese. Quem trabalha estuda de madrugada, em blocos curtos, e o modelo aprendeu com o padrão dos outros. É só uma hipótese, e o texto deve dizer isso.
+
+Repare que o erro que dói muda com o uso. Na tutoria, o pior é **não** ser marcado e ficar sem ajuda. Na bolsa, o pior é ser marcado por engano.
+
+## 4. Que direitos a LGPD dá?
+
+Evite copiar a lista da lei. Escolha os direitos que resolvem um problema **deste** caso:
+
+- **Finalidade** (art. 6º, I): a renda informada para pedir auxílio pode ser usada para prever abandono? E para negar bolsa? O segundo uso é muito mais difícil de defender.
+- **Dado sensível** (arts. 5º, II, e 11): o registro do apoio psicológico precisa de uma justificativa própria e forte.
+- **Acesso e correção** (art. 18): o aluno da nota 82 pode perguntar o que a universidade tem sobre ele.
+- **Explicação e revisão** (art. 20): se a nota sozinha tira alguém da disputa pela bolsa, ele pode pedir a revisão. Se uma pessoa analisa o caso de verdade, o artigo já não se aplica do mesmo modo. É a discussão da [seção 3.1](3-1-meus-direitos-diante-do-algoritmo.qmd).
+
+E o consentimento? Uma universidade pública pode tratar dados para cumprir a sua função, sem pedir autorização a cada um. Mas precisa **informar**. Não precisar do “sim” não é o mesmo que poder esconder.
+
+## 5. Quem responde se o sistema errar?
+
+Em vez de “a universidade”, procure pessoas e decisões:
+
+| Quem | O que decidiu |
+|---|---|
+| A **reitoria** | Comprar, e para quê |
+| A **empresa** | Que dados o modelo usa e o que informa sobre os erros |
+| O **setor de bolsas** | Dar à nota um uso que ninguém tinha previsto |
+| O **tutor** | Como conversar com quem foi marcado |
+
+: {tbl-colwidths="[30,70]"}
+
+Pela lei, a universidade é a **controladora**, e a empresa, a **operadora**. As duas podem responder ([seção 4.2](4-2-quem-responde-quando-a-ia-erra.qmd)). Cuidado com a zona de amortecimento: quando algo der errado, o dedo vai apontar para o tutor, que é quem está mais perto.
+
+E falta uma linha na tabela: **quem pode desligar o Farol?** O grupo procurou e não achou.
+
+## 6. Manter, mudar ou abandonar?
+
+É aqui que muitas análises desistem. “O sistema tem pontos positivos e negativos, e é preciso equilíbrio.” A frase é verdadeira para tudo e não ajuda ninguém. Uma recomendação diz **o que fazer** e decorre do que veio antes:
+
+> **Mudar.** A universidade pode usar o Farol para convidar alunos à tutoria, com quatro condições:
+>
+> 1. A nota não será usada para bolsas nem para nenhuma decisão que prejudique o aluno. O acesso do setor de bolsas será cortado já.
+> 2. Os dados do apoio psicológico e da renda saem do modelo.
+> 3. Todo aluno será avisado, poderá ver a própria nota e poderá recusar o convite.
+> 4. A cada semestre, a universidade publica quantos alunos que abandonaram não tinham sido marcados, separando quem trabalha de quem não trabalha.
+>
+> Se, em um ano, a diferença entre os grupos não cair, ou se a condição 1 for descumprida, o sistema deve ser **abandonado**.
+
+Compare cada condição com as cinco perguntas anteriores. Nenhuma apareceu do nada.
+
+## O outro lado
+
+A recomendação ainda não está pronta. Falta responder ao **melhor** argumento contrário, e não ao mais fraco.
+
+A reitoria poderia dizer: “Sem a renda, o sistema acerta menos. Alunos pobres que receberiam ajuda vão ficar sem ela. A sua privacidade vai custar o diploma de alguém.” É um argumento forte, e quem o faz também se importa com os alunos.
+
+Uma resposta possível: a universidade pode oferecer a tutoria a **todos** que recebem auxílio, sem calcular a nota de ninguém. A ajuda chega, e o dado não vira previsão. Outra pessoa pode responder que a tutoria não tem vagas para tanta gente, e a conversa continua.
+
+E há a pergunta da [seção 5.1](5-1-vies-e-justica-algoritmica.qmd), que nenhuma nota responde. **Por que** tantos alunos que trabalham abandonam o curso? Talvez uma disciplina oferecida em outro horário faça mais do que o Farol inteiro.
+
+## Do texto à apresentação
+
+- Comece pela **pessoa**, e não pela tecnologia. O aluno da nota 82 explica mais do que três slides sobre aprendizado de máquina.
+- Separe **fato**, **hipótese** e **opinião**, e avise quando passar de um para o outro.
+- Mostre **um** conflito a fundo em vez de cinco pela superfície.
+- Diga o que **não** conseguiram descobrir.
+- Prepare a resposta para “e se vocês estiverem errados?”.
+
+## Para discutir
+
+1. Você recomendaria manter, mudar ou abandonar o Farol? Que fato o faria mudar de ideia?
+2. O aluno da nota 82 deveria receber o convite da tutoria? Como você escreveria a mensagem?
+3. Um professor pede a lista de alunos marcados da turma dele, para ajudar. O que pode dar errado?
+4. Escolha um sistema que você usa toda semana. Qual das seis perguntas você não consegue responder? Por quê?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, escreva a condição de um jeito que alguém de fora consiga conferir.
+- Na pergunta 2, uma mensagem que diz “você tem 82% de risco” pode ajudar ou desanimar. Compare com uma que só oferece a conversa.
+- Na pergunta 3, pense no que o professor passa a esperar de cada aluno.
+:::
+
+## Resumo
+
+- Escolha um sistema com nome, fontes e conflito.
+- Descreva o que o sistema faz, e procure os usos que ninguém anunciou.
+- Princípios não são uma lista para preencher. Mostre onde eles brigam.
+- Recomende algo que se possa cumprir e conferir.
+- Responda ao melhor argumento de quem discorda.
+
+## Para saber mais
+
+As regras, as datas e os critérios do seminário estão na página [Seminário](../projeto/index.qmd). Para ver análises prontas e bem mais longas, leia um capítulo de O'Neil ([Referências](../referencias.qmd)) e procure nele as seis perguntas.
+
+## Fontes
+
+- O Farol, a universidade, os números e as falas são fictícios. As seis perguntas são as do seminário da disciplina.
+- BRASIL. *LGPD*, Lei nº 13.709/2018, arts. 5º, 6º, 7º, 11, 18, 20, 23 e 42. [Texto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm).
+- BRASIL. *Lei de Acesso à Informação*, Lei nº 12.527/2011, art. 11: o prazo é de até 20 dias, com mais 10 se o órgão justificar.
