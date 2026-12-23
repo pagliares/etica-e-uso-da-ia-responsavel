@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -12 1132 404" width="1132" height="404" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Aprovados e recusados em cada turno; cada bolinha vale cinco pessoas</title>
+<rect x="-16" y="-12" width="1132" height="404" rx="14" fill="#f6fbfa"/>
+<text x="272" y="30" text-anchor="middle" font-size="28" font-weight="700" fill="#08292a">Diurno</text>
+<rect x="10" y="48" width="257" height="262" rx="12" fill="#e3f1ee" stroke="#0f766e" stroke-width="2.5"/><text x="138" y="80" text-anchor="middle" font-size="23" fill="#08292a">Aprovados</text>
+<circle cx="36" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="70" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="104" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="138" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="172" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="206" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="240" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="36" cy="142" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="70" cy="142" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="104" cy="142" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="138" cy="142" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="172" cy="142" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="206" cy="142" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="240" cy="142" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="36" cy="176" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="70" cy="176" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="104" cy="176" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="138" cy="176" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="172" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="206" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="240" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="36" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="70" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="104" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<rect x="277" y="48" width="257" height="262" rx="12" fill="#fbf3e2" stroke="#e0a030" stroke-width="2.5"/><text x="405" y="80" text-anchor="middle" font-size="23" fill="#08292a">Recusados</text>
+<circle cx="303" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="337" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="371" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="405" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="439" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="473" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="507" cy="108" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="303" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="337" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="371" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="405" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="439" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="473" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="507" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="303" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="337" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<text x="827" y="30" text-anchor="middle" font-size="28" font-weight="700" fill="#08292a">Noturno</text>
+<rect x="565" y="48" width="257" height="262" rx="12" fill="#e3f1ee" stroke="#0f766e" stroke-width="2.5"/><text x="693" y="80" text-anchor="middle" font-size="23" fill="#08292a">Aprovados</text>
+<circle cx="591" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="625" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="659" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="693" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="727" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="761" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="795" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="591" cy="142" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="625" cy="142" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="659" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="693" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="727" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<rect x="832" y="48" width="257" height="262" rx="12" fill="#fbf3e2" stroke="#e0a030" stroke-width="2.5"/><text x="960" y="80" text-anchor="middle" font-size="23" fill="#08292a">Recusados</text>
+<circle cx="858" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="892" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="926" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="960" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="994" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="1028" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="1062" cy="108" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/>
+<circle cx="858" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="892" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="926" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="960" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="994" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="1028" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="1062" cy="142" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="858" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="892" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="926" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="960" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="994" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="1028" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="1062" cy="176" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="858" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="892" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="926" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="960" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="994" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="1028" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="1062" cy="210" r="12" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+<circle cx="255" cy="358" r="12" fill="#0f766e" stroke="#0f766e" stroke-width="3"/><text x="277" y="366" font-size="23" fill="#08292a">concluiu o projeto</text><circle cx="555" cy="358" r="12" fill="#fff" stroke="#0f766e" stroke-width="3"/><text x="577" y="366" font-size="23" fill="#08292a">não concluiu</text>
+</svg>

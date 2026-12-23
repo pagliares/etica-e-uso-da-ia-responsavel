@@ -31,6 +31,9 @@ A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no 
 - **Livro, seção 3.2 (O'Neil cap. 10; Floridi cap. 6):** a seção parte de um resumo do capítulo e do artigo de 2018. Comparar com os capítulos.
 - **Livro, seção 4.1 (normas):** rever antes do semestre a Resolução CNE/CP nº 1/2026, a Portaria CNPq nº 2.664/2026 e a política de IA da UNIFAL-MG.
 - **Livro, seção 4.2 (Mulholland, Gomes, Wallach e Allen):** a seção só indica os capítulos. Rever antes do semestre o PL 2338/2023, o recurso da Tesla, a decisão do STJ sobre dano presumido e o caso de Aracaju.
+- **Livro, seção 5.1 (Kearns e Roth cap. 2; O'Neil cap. 5):** a seção parte dos artigos e de reportagens. Comparar com os capítulos.
+- **Livro, seção 5.2 (O'Neil caps. 6 e 8):** comparar com o livro o caso de Kyle Behm e o uso da nota de crédito. Rever antes do semestre o processo da Workday e o Tema 1.291 do STF.
+- **Livro, seção 5.3 (Floridi cap. 11):** a seção parte do artigo de 2021. Rever antes do semestre o caso de Caucaia.
 - **Aula 5 (O'Neil cap. 4):** conferir no livro se o caso da rede Corinthian aparece como nos slides, que usam a ProPublica e a Procuradoria-Geral da Califórnia.
 - **Aula 5 (farmácias):** a condenação da RaiaDrogasil é de primeira instância, e o resultado do processo na ANPD só aparece na versão da empresa. Rever antes do semestre.
 - **Aula 6 (Kearns e Roth cap. 1):** comparar com o livro os casos do governador e da Netflix, o k-anonimato e a regra da moeda.

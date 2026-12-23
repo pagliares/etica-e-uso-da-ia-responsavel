@@ -3,12 +3,147 @@ title: "5.3 O custo ambiental da IA"
 subtitle: "Capítulo 5 · Impactos sociais"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [15](../aulas/aula-15/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [15](../aulas/aula-15/index.qmd).
 
-## O que vem nesta seção
+Caucaia, Ceará. Perto do porto, numa região onde já faltou água, constrói-se um *data center* de 300 megawatts para o TikTok. A poucos quilômetros vivem famílias do povo Anacé, que dependem de poços.
 
-- A nuvem tem endereço: energia, água e território
-- Pequeno para um, grande para todos
-- Quem ganha e quem paga
+A maioria das pessoas que vão usar aquelas máquinas nunca ouvirá falar de Caucaia. Para elas, o vídeo está “na nuvem”.
 
-**Na bibliografia:** Floridi, cap. 11.
+A nuvem tem endereço. Quem mora ao lado dela foi perguntado?
+
+## O que há dentro da nuvem
+
+A IA roda em ***data centers***: prédios cheios de computadores, ligados dia e noite. Eles gastam **energia** para funcionar e, muitas vezes, **água** para resfriar as máquinas. Também gastam terra, equipamentos que um dia viram lixo e a paciência de quem ouve os geradores.
+
+O consumo cresce depressa. A Agência Internacional de Energia calcula que os *data centers* do mundo usaram cerca de 485 TWh de eletricidade em 2025 e prevê perto de 950 em 2030, o dobro. No Brasil, o planejamento do governo fala em passar de 3 TWh, em 2026, para 30, em 2036, nos grandes.
+
+Um TWh é um bilhão de kWh, a unidade da sua conta de luz. Duas ressalvas ajudam a ler esses números. São previsões, e podem errar. E nem tudo é IA: ali também estão os seus e-mails, os bancos e os filmes. Em 2030, tudo isso somaria uns 3% da eletricidade do mundo.
+
+## Quanto gasta uma pergunta
+
+Em 2025, o Google publicou a conta de uma pergunta de texto típica no Gemini:
+
+| O que gasta | Quanto | Para comparar |
+|---|:-:|---|
+| **Energia** | 0,24 Wh | 9 segundos de televisão |
+| **Água** | 0,26 mL | 5 gotas |
+
+: {tbl-colwidths="[30,30,40]"}
+
+Vamos usar esse número. Suponha 20 perguntas por dia, o ano todo. Antes de ler o resultado, dê um palpite: isso equivale a 20 minutos, 20 horas ou 20 dias de chuveiro ligado?
+
+- 20 perguntas × 365 dias × 0,24 Wh dá cerca de **1,75 kWh** por ano.
+- Um chuveiro de 5.500 W gasta 5,5 kWh por hora. O seu ano de perguntas equivale a uns **19 minutos** de banho.
+- Se 100 milhões de pessoas fizerem o mesmo, são **175 milhões de kWh** por ano.
+
+A sua pergunta, sozinha, quase não pesa. A soma pesa. É o mesmo raciocínio do botão “Eu votei”, na [seção 3.2](3-2-liberdade-manipulacao-e-deveres.qmd): um efeito mínimo em cada um pode ser enorme em escala.
+
+## O que ficou de fora da conta
+
+Um bom hábito diante de qualquer número é perguntar o que ele não inclui. O do Google deixa de fora o **treinamento** do modelo, o seu aparelho e a água usada para gerar a energia. Vale só para perguntas de texto. Um vídeo pode gastar centenas ou milhares de vezes mais.
+
+E quem mediu foi a própria empresa. Isso invalida o número? Não. Ele foi publicado com o método, e outros podem criticá-lo. É melhor do que o silêncio de quem não publica nada. Mas convém tratá-lo como o que é: a parte da conta que a empresa quis mostrar.
+
+Repare também em para onde vai a conversa quando só se fala da sua pergunta. Se o problema for o seu uso, a solução será você se sentir culpado. A decisão que mais conta é de quem **constrói**, de quem **contrata** e de quem **autoriza**. Na [seção 4.2](4-2-quem-responde-quando-a-ia-erra.qmd), chamamos de zona de amortecimento a pessoa que leva a culpa pelo sistema. Aqui, ela pode ser o usuário.
+
+## Aconteceu aqui: um vizinho gigante
+
+Volte a Caucaia. O que cada lado diz?
+
+**O Ministério Público Federal e a Defensoria Pública da União** foram à Justiça em setembro de 2026. Para eles, o licenciamento foi simplificado demais para uma obra desse tamanho. Pediram um estudo completo de impacto, testes nos poços e a consulta ao povo Anacé, como manda uma convenção internacional que o Brasil assinou. Reuniões informativas, dizem, não substituem a consulta.
+
+**As empresas do projeto** respondem que houve estudos e diálogo. O resfriamento é em circuito fechado, e a energia virá de usinas eólicas. A empresa previu gastar 19,7 mil litros de água por dia. A autorização vai até 144 mil: para ela, é um teto, e não o consumo.
+
+**A Justiça** ainda não terminou. Em outubro, um juiz negou o pedido urgente. Em novembro, uma desembargadora mandou consultar as comunidades que podem ser afetadas. Ela não viu, numa primeira análise, irregularidade no licenciamento, e a obra não parou.
+
+Sobra uma pergunta desconfortável. Consultar **depois** que a obra começou ainda é consultar? Compare com o consentimento da [seção 2.3](2-3-consentimento-de-verdade.qmd). Um “sim” só vale quando o “não” ainda é possível.
+
+Esta é a situação em dezembro de 2026. Confira como está quando você ler.
+
+## O outro lado
+
+Um *data center* traz investimento, impostos e alguns empregos. O Brasil tem uma vantagem: boa parte da sua eletricidade vem de fontes renováveis. Se as máquinas vão existir em algum lugar, pode ser melhor que existam aqui do que onde se queima carvão.
+
+E a própria IA pode ajudar o ambiente. Ela serve para prever chuvas e secas, equilibrar a rede elétrica e gastar menos na indústria. Floridi e colegas chamam essa aposta de **gambito**. No xadrez, gambito é entregar uma peça para ganhar posição:
+
+| O que se espera ganhar | O que se entrega antes |
+|---|---|
+| Previsões melhores de secas e enchentes | Energia e água |
+| Uma rede elétrica mais equilibrada | Equipamentos que viram lixo |
+| Menos desperdício na indústria | Dinheiro que iria para outra solução |
+
+: {tbl-colwidths="[50,50]"}
+
+Um gambito pode ser uma boa jogada. Mas o jogador precisa saber o que entregou e conferir se a posição melhorou. Para os autores, a aposta só vale com regras e com medição.
+
+Compare duas frases. “A IA vai salvar o planeta” é uma promessa. “Esta IA economizou tanto e gastou tanto” é uma prestação de contas.
+
+## Quem ganha e quem paga
+
+Este capítulo passou por três assuntos que parecem distantes. Ponha-os lado a lado:
+
+| | Quem ganha | Quem costuma pagar | A pergunta que falta |
+|---|---|---|---|
+| **Currículo** | A empresa | Quem não cabe no filtro | Quantos bons saíram? |
+| **Aplicativo** | A empresa e o cliente | Quem espera corrida | Quanto vale a espera? |
+| **Crédito** | Quem empresta | Quem já devia | Dá para subir de novo? |
+| **Ambiente** | Quem usa | Quem mora ao lado | Quanto se gasta, e onde? |
+
+: {tbl-colwidths="[17,24,28,31]"}
+
+O padrão se repete. O ganho é **medido**, e o custo vai para quem **não aparece** na planilha. Muitas vezes, o trabalho ético começa por criar a coluna que falta.
+
+## O que diz a lei
+
+- A **Constituição** garante a todos um ambiente equilibrado, também para as gerações futuras, e exige estudo prévio de impacto para obras que possam causar dano grave (art. 225).
+- A **Convenção nº 169 da OIT**, da qual o Brasil faz parte, manda consultar os povos indígenas sobre medidas que os afetem.
+- Não há, na LGPD nem no que vimos até aqui, um direito de saber quanto gastou a IA que você usou.
+
+Compare com a transparência da [seção 2.4](2-4-transparencia-e-caixas-pretas.qmd). Lá, a pergunta era por que o sistema decidiu. Aqui, é quanto ele custou e a quem.
+
+## Usar menos ou usar melhor
+
+Quem trabalha com dados tem escolhas pequenas e frequentes:
+
+- Testar antes a solução **mais simples**. Muitas tarefas não precisam de IA.
+- Usar o **menor** modelo que resolve, em vez do maior disponível.
+- **Registrar** o gasto do que você treina e do que põe para rodar.
+- Perguntar **onde** o sistema vai funcionar e quem mora ali.
+
+Nenhuma delas salva o planeta sozinha. Elas fazem o custo aparecer na planilha, e o que aparece pode ser discutido.
+
+## Para discutir
+
+1. O número do Google foi medido pelo Google. Que informação a mais faria você confiar nele?
+2. Uma empresa quer construir um *data center* perto da sua cidade. Escreva três condições para aprová-lo. Cada uma deve dizer o que medir, quem publica e o que acontece se não for cumprida.
+3. A energia eólica resolve o problema de Caucaia? O que ela resolve e o que não resolve?
+4. Você deveria usar menos IA por causa do ambiente?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 2, ponha-se no lugar de um produtor rural, da prefeitura e da engenheira da empresa. A condição serve para os três?
+- Na pergunta 3, separe energia, água, terra e o direito de ser ouvido.
+- Na pergunta 4, compare um texto curto, um vídeo gerado por IA e um banho. Depois, pergunte quem toma as decisões maiores.
+:::
+
+## Resumo
+
+- A nuvem tem endereço, e alguém mora ao lado.
+- Uma pergunta gasta pouco. A escala gasta muito.
+- Diante de um número, pergunte o que ficou de fora e quem mediu.
+- A IA pode ajudar o ambiente, desde que alguém confira o que se gastou e o que se ganhou.
+- Antes de perguntar se funciona, pergunte quem ganha e quem paga.
+
+## Para saber mais
+
+O capítulo 11 de Floridi ([Referências](../referencias.qmd)) trata da IA e da crise do clima. O artigo sobre o gambito, abaixo, é aberto.
+
+## Fontes
+
+- MPF. *MPF e DPU vão à Justiça para impedir operação de data center no Complexo do Pecém*, set. 2026. [Texto](https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-vao-a-justica-para-impedir-operacao-de-data-center-no-complexo-do-pecem-em-caucaia-ce). Os fatos e os pedidos.
+- O POVO, 24 nov. 2026. [Texto](https://mais.opovo.com.br/colunistas/vertical/2026/11/24/justica-determina-consulta-a-povos-indigenas-em-obra-de-data-center.html). A decisão que manda consultar. A versão das empresas e os litros de água vêm do *Intercept Brasil*, 27 nov. 2025, e da *Exame*, 7 dez. 2026.
+- IEA. *Key questions on energy and AI*, 2026. [Resumo](https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary). O consumo no mundo e as tarefas pesadas.
+- EPE, plano decenal até 2036, conforme *Times Brasil*, 18 dez. 2026. O consumo no Brasil.
+- ELSWORTH, C. et al. *Measuring the environmental impact of delivering AI at Google scale*, 2025. [Texto](https://arxiv.org/abs/2508.15734v1). O gasto de uma pergunta. As contas do chuveiro são deste livro.
+- COWLS, J.; TSAMADOS, A.; TADDEO, M.; FLORIDI, L. The AI gambit. *AI & Society*, 2021. [Texto](https://pmc.ncbi.nlm.nih.gov/articles/PMC8522259). O gambito. Parte da segunda coluna da tabela é deste livro.
+- BRASIL. *Constituição Federal*, art. 225; OIT, *Convenção nº 169*.
