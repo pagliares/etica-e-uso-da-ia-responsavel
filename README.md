@@ -21,7 +21,7 @@ estudo.qmd                regra e plano do estudo em casa (1h40 por aula)
 avaliacao.qmd             pontos, autoavaliação justificada e uso de IA
 ambiente.qmd              como usar o Colab nos dois laboratórios
 referencias.qmd           bibliografia e legislação
-professor.qmd             apresentação do professor
+professor.html            redireciona o endereço antigo da página "Professor" ao site pessoal
 aulas/aula-NN/index.qmd   página da aula: conteúdo, materiais, entregas, estudo em casa
 aulas/aula-06/laboratorio.ipynb   notebook do laboratório; as tabelas fictícias estão em dados/ (`scripts/gerar-dados-aula-06.py`)
 aulas/aula-14/laboratorio.ipynb   idem, com a tabela gerada por `scripts/gerar-dados-aula-14.py`
