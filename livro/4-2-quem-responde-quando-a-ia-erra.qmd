@@ -3,14 +3,178 @@ title: "4.2 Quem responde quando a IA erra?"
 subtitle: "Capítulo 4 · Dados pessoais e responsabilidades"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [13](../aulas/aula-13/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [13](../aulas/aula-13/index.qmd).
 
-## O que vem nesta seção
+Tempe, Arizona, 18 de março de 2018. É noite. Um carro de teste da Uber dirige sozinho por uma avenida. No banco do motorista vai uma operadora, contratada para assumir se algo der errado.
 
-- O carro que não freou
-- Quatro jeitos de responder por um dano
-- Controlador e operador na LGPD
-- Um caso brasileiro: a pessoa errada no reconhecimento facial
-- O marco legal da IA
+Elaine Herzberg, de 49 anos, atravessa empurrando uma bicicleta, fora da faixa. O carro vem a cerca de 70 km/h e não freia a tempo. Ela morre. A operadora olhava para o celular.
 
-**Na bibliografia:** LGPD, arts. 42 a 48; capítulos de Mulholland e de Gomes em Frazão e Mulholland; Wallach e Allen, caps. 1 e 3.
+De quem é a culpa? Guarde a sua primeira resposta. Vamos voltar a ela com mais fatos.
+
+## O que o sistema viu
+
+A agência americana que investiga acidentes de transporte reconstruiu os últimos segundos:
+
+![Os segundos antes da batida, segundo a investigação.](figuras/4-2-linha-do-tempo.svg){fig-alt="Linha do tempo até a batida. A 5,6 segundos, o sistema vê um veículo. De 4,2 a 2,7 segundos, muda várias vezes entre veículo e outra coisa. A 2,6 segundos, uma bicicleta. A 1,2 segundo, bicicleta no caminho, e o carro não freia sozinho. A 0,02 segundo, a operadora vira o volante." width="98%"}
+
+O sistema **detectou** Elaine mais de cinco segundos antes. Nunca a reconheceu como pedestre, porque o projeto não previa pessoas atravessando fora da faixa. A cada mudança de opinião, ele recomeçava do zero e não conseguia prever para onde ela ia.
+
+O carro de fábrica tinha uma freada de emergência. Ela ficava desligada durante os testes. A empresa contava com a operadora, que antes tinha a companhia de um colega e agora trabalhava sozinha. E o estado do Arizona fiscalizava pouco os testes.
+
+A sua resposta mudou? Muita gente começa apontando uma pessoa e termina com uma lista.
+
+## A pessoa que amortece a batida
+
+A investigação concluiu que a causa provável foi a distração da operadora. Também concluiu que a empresa contribuiu: avaliou mal os riscos e supervisionou mal quem estava no carro.
+
+Na Justiça, o desfecho foi desigual. A operadora se declarou culpada de pôr outra pessoa em perigo e recebeu três anos de liberdade supervisionada. A promotoria não viu base para acusar a empresa de crime. Ela fez um acordo com a família, de valor não divulgado.
+
+A frente de um carro amassa para proteger quem está dentro. A pesquisadora Madeleine Elish viu algo parecido em acidentes com máquinas automáticas. A culpa cai na pessoa que estava **mais perto**, mesmo que ela controlasse pouco, e quem fica protegido é o sistema. Ela chama isso de **zona de amortecimento moral** (em inglês, *moral crumple zone*).
+
+Isso não desculpa a operadora, que assistia a um programa no celular. Mas lembra o viés de automação da [seção 3.1](3-1-meus-direitos-diante-do-algoritmo.qmd). Vigiar por horas uma máquina que quase nunca erra é uma tarefa em que pessoas falham, e a empresa podia saber disso.
+
+Outro caso teve outro resultado. Na Flórida, em 2019, um motorista usava o piloto automático de um Tesla, deixou cair o celular e se abaixou para pegá-lo. O carro atravessou um cruzamento e matou a jovem Naibel Benavides Leon. Em 2025, um júri atribuiu 67% da culpa ao motorista e **33% à Tesla**, condenada a pagar cerca de 243 milhões de dólares. A empresa recorreu, e em dezembro de 2026 eu não tinha notícia de decisão no recurso.
+
+## E o dilema do bonde?
+
+Quando o assunto é carro sem motorista, alguém sempre pergunta: ele deve salvar o passageiro ou o pedestre? O velho ou a criança? Uma pesquisa pela internet reuniu quase 40 milhões de decisões assim, de todo o mundo.
+
+É uma boa discussão, mas repare que em Tempe não havia dilema nenhum. O carro só precisava reconhecer uma pessoa e frear. Os casos de verdade costumam ser menos filosóficos e mais incômodos: alguém economizou, alguém não previu, alguém não conferiu.
+
+Há uma pergunta anterior, feita por Wendell Wallach e Colin Allen: **queremos** máquinas que tomem decisões morais?
+
+## Quatro jeitos de responder
+
+“Responder por um dano” quer dizer coisas diferentes:
+
+| Tipo | A pergunta | O que pode acontecer |
+|---|---|---|
+| **Moral** | O que eu devia ter feito? | Desculpar-se e mudar |
+| **Civil** | Quem paga o prejuízo? | Indenização à vítima |
+| **Penal** | Alguém cometeu um crime? | Pena, como a prisão |
+| **Administrativa** | Alguém descumpriu uma regra? | Multa ou proibição |
+
+: {tbl-colwidths="[23,41,36]"}
+
+Um mesmo caso pode ter os quatro. E em nenhum deles cabe a máquina. Ela não paga, não é presa e não se arrepende.
+
+Já tentaram. Em 2022, o *chatbot* da Air Canada disse a um cliente que ele podia pedir depois da viagem o desconto por luto. Era falso, e a empresa negou o dinheiro. No tribunal, ela alegou que não respondia pelo *chatbot*, como se ele fosse alguém separado, responsável pelos próprios atos. Em 2024, o tribunal discordou. O *chatbot* faz parte do site, e a empresa responde pelo que está no site dela.
+
+## Precisa ter culpa?
+
+Na regra geral, quem pede indenização precisa mostrar que alguém foi descuidado. Em alguns casos, a lei dispensa essa prova:
+
+| | Com culpa | Sem precisar de culpa |
+|---|---|---|
+| **Como é** | A vítima mostra que alguém foi descuidado | Basta mostrar o dano e a ligação com a atividade |
+| **Quando** | É a regra geral | Consumo, serviço público, atividade de risco |
+| **Exemplo** | O vizinho que quebrou a sua janela | O celular que explodiu na sua mão |
+
+: {tbl-colwidths="[17,39,44]"}
+
+Por que dispensar a culpa? Quem ganha com a atividade e pode evitar o risco paga por ele. E a vítima quase nunca consegue provar o que aconteceu dentro do produto. Imagine a família de Elaine tentando descobrir, sozinha, por que o sistema mudou de opinião tantas vezes.
+
+## O outro lado
+
+E quando ninguém podia prever? Um sistema que aprende pode fazer algo que nem o fabricante esperava. Em 2004, o filósofo Andreas Matthias chamou isso de **lacuna de responsabilidade**. Não parece justo culpar alguém pelo que não podia prever nem controlar.
+
+O argumento tem força. Uma empresa pequena e cuidadosa, que testou tudo o que sabia testar, pode quebrar por um erro que ninguém no mundo imaginava. Se toda falha custar tão caro, talvez ninguém tente fazer o sistema que salvaria vidas.
+
+A resposta mais comum é que a lacuna também é uma **escolha**. Quem põe na rua um sistema imprevisível escolheu correr o risco, e quase sempre em nome dos outros. Além disso, vale examinar cada caso antes de dizer “ninguém podia prever”. Pessoas atravessam fora da faixa todos os dias.
+
+## Quando o dano vem dos dados
+
+A LGPD separa quem manda de quem executa. O **controlador** decide para quê e como usar os dados. O **operador** trata os dados em nome dele. A escola que contrata um sistema de notas é controladora. A empresa que hospeda o sistema é operadora.
+
+Vale o que cada um **faz**, e não o nome que está no contrato. Se a empresa que hospeda usa as notas para vender cursos, sem a escola saber, ela decidiu. Nesse uso, passa a ser controladora.
+
+Quando há dano, a lei segue quatro regras:
+
+- Quem causa dano ao descumprir a lei de dados deve reparar (art. 42).
+- O operador responde **junto** se descumprir a lei ou as ordens do controlador. A vítima pode cobrar o valor inteiro de qualquer um (art. 42, § 1º).
+- O juiz pode passar para a empresa a obrigação de provar (art. 42, § 2º).
+- Quem pagou tudo pode cobrar a parte dos outros (art. 42, § 4º).
+
+A empresa se livra se provar que não tratou os dados, que não descumpriu a lei ou que a culpa foi só da vítima ou de um terceiro (art. 43). “Fomos invadidos por um *hacker*” não resolve sozinho. Se faltou a segurança que a lei exige, quem deixou de proteger responde (art. 44).
+
+E obedecer não basta. Se a escola manda publicar as notas com nome na internet, e a empresa sabe que é ilegal e publica, as duas respondem.
+
+Uma dúvida continua aberta: a vítima precisa provar que **sofreu**? Em 2025, duas turmas do STJ deram respostas diferentes para dados comuns repassados sem autorização. Uma disse que o dano se presume. A outra exigiu prova. O tribunal vai fixar uma regra só. Até a última análise que li, de outubro de 2026, não tinha julgado.
+
+## Aconteceu aqui: a pessoa errada
+
+Aracaju, novembro de 2023. Uma mulher vai a uma festa de rua, onde câmeras com reconhecimento facial procuram foragidos. O sistema a aponta. Policiais olham o documento e a liberam.
+
+Horas depois, o sistema a aponta **de novo**. Desta vez ela é algemada na frente de todos e levada. Só então descobrem o erro.
+
+Segundo as reportagens, a policial responsável notou diferenças entre a foto e o rosto. Seguiu em frente porque o protocolo mandava levar qualquer pessoa apontada.
+
+Em maio de 2026, a Justiça condenou os dois governos a pagar 120 mil reais: 80 mil do estado, pela abordagem, e 40 mil do município, que operava o sistema sem se preparar para o erro. Cabia recurso. O estado tinha alegado que a ferramenta trabalha com probabilidades, sujeita a falsos alarmes.
+
+Pense nessa defesa. “A ferramenta erra às vezes” diminui ou aumenta a responsabilidade de quem a usa? Se a falha era esperada, o que fazer quando ela acontecesse deveria estar escrito. Entre a compra do sistema e a algema houve várias decisões: escolher o programa, definir que semelhança dispara o alarme, escrever o protocolo, registrar ou não o primeiro erro. Em qualquer uma delas dava para parar.
+
+## O que diz a lei
+
+O Brasil ainda não tem uma lei geral de IA. O PL 2338/2023 passou no Senado em dezembro de 2024. A Câmara mudou o texto e, em dezembro de 2026, adiou a votação para fevereiro de 2027. Se for aprovado com mudanças, ele volta ao Senado.
+
+Na versão em discussão na Câmara, quanto maior o risco do sistema, mais deveres. Quem for afetado por um sistema de alto risco poderia pedir explicação e revisão humana. Sobre quem paga pelo dano, o projeto remete às leis que já existem.
+
+E elas existem. O Código Civil, o Código de Defesa do Consumidor e a LGPD valem para a IA hoje. Dizer que “não há lei” costuma ser uma desculpa.
+
+Projeto não é lei, e este parágrafo envelhece depressa. Confira a situação antes de citá-lo. É um bom uso do que você aprendeu na [seção 4.1](4-1-usar-ia-generativa-com-responsabilidade.qmd).
+
+## Decidir antes
+
+Todos os casos desta seção têm algo em comum. A pergunta “quem responde?” só foi feita depois. Ela custa menos antes:
+
+| A pergunta | O sinal de alerta |
+|---|---|
+| Quem **decide** usar o sistema? | “Foi uma decisão da equipe” |
+| Quem pode **desligar**? | Ninguém sabe onde fica o botão |
+| Onde ficam **registrados** os erros? | O primeiro erro não impede o segundo |
+| A quem a pessoa afetada **recorre**? | Um *chatbot* que não passa a ninguém |
+| Quem **paga**, se der errado? | “Está no contrato”, e ninguém leu |
+
+: {tbl-colwidths="[47,53]"}
+
+E você, que vai programar? Registre os limites que conhece e avise por escrito. Isso protege os outros. Também protege você de virar a zona de amortecimento de alguém.
+
+## Para discutir
+
+1. Distribua 100 pontos de responsabilidade moral pelo caso de Tempe entre a operadora, a empresa, quem programou, o estado e a pedestre. Que fato novo faria você mudar os pontos?
+2. O nome “piloto automático” aumenta a responsabilidade da Tesla?
+3. Uma IA de alto risco causa um dano. A vítima deveria precisar provar a culpa da empresa?
+4. No caso de Aracaju, quem errou: a máquina, a policial ou o protocolo?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, responsabilidade moral não precisa somar com a legal. Alguém pode ter pago mais do que devia, ou menos.
+- Na pergunta 3, imagine a vítima pedindo os registros internos do sistema. Depois, imagine a empresa pequena e cuidadosa.
+- Na pergunta 4, pergunte de cada um: o que podia ter feito diferente, naquele momento?
+:::
+
+## Resumo
+
+- A IA não responde. Pessoas e organizações respondem.
+- Cuidado com a culpa que cai só em quem estava mais perto.
+- Responder pode ser moral, civil, penal ou administrativo, e às vezes a lei dispensa a prova de culpa.
+- Na LGPD, controlador e operador podem responder juntos.
+- “A ferramenta erra às vezes” é motivo para se preparar.
+
+## Para saber mais
+
+No livro de Frazão e Mulholland, os capítulos de Mulholland e de Gomes tratam da responsabilidade civil e dos carros autônomos. Wallach e Allen, nos capítulos 1 e 3, perguntam se queremos máquinas morais. Todos estão nas [Referências](../referencias.qmd).
+
+## Fontes
+
+- NTSB. *Relatório HAR-19/03*, 2019. [Texto](https://ntsb.gov/investigations/accidentreports/reports/har1903.pdf). O acidente de Tempe, a linha do tempo e as causas.
+- KQED, 6 mar. 2019; NPR, 28 jul. 2023. A promotoria, o acordo e a pena da operadora.
+- ELISH, M. C. Moral crumple zones. *Engaging Science, Technology, and Society*, v. 5, 2019. [Versão da autora](https://papers.ssrn.com/abstract=2757236).
+- ELECTREK, 20 jul. 2026. [Texto](https://electrek.co/2026/07/20/florida-ag-tesla-243m-autopilot-verdict/). O júri da Tesla e o recurso.
+- AWAD, E. et al. The moral machine experiment. *Nature*, v. 563, 2018. As decisões pela internet.
+- *Moffatt v. Air Canada*, 2024 BCCRT 149. [Análise](https://www.mccarthy.ca/en/insights/blogs/techlex/moffatt-v-air-canada-misrepresentation-ai-chatbot). O *chatbot* da companhia aérea.
+- MATTHIAS, A. The responsibility gap. *Ethics and Information Technology*, v. 6, 2004. A resposta à lacuna é uma formulação deste livro.
+- BRASIL. *LGPD*, arts. 5º e 42 a 45. [Texto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm); *Código Civil*, arts. 186 e 927; *Código de Defesa do Consumidor*, arts. 12 e 14; *Constituição*, art. 37, § 6º.
+- MACHADO MEYER. *STJ busca consenso sobre compartilhamento e comercialização de dados pessoais não sensíveis*. [Texto](https://www.machadomeyer.com.br/inteligencia-juridica/contencioso/stj-busca-consenso-sobre-compartilhamento-e-comercializacao-de-dados-pessoais-nao-sensiveis). A divergência no STJ.
+- CARTACAPITAL, 12 maio 2026; FAN F1, 8 maio 2026. O caso de Aracaju e a condenação. O nome da vítima, que está nas reportagens, foi omitido.
+- CONGRESSO EM FOCO, dez. 2026. [Texto](https://www.congressoemfoco.com.br/noticia/132686/sem-acordo-camara-adia-votacao-do-marco-da-ia-para-2027). O adiamento do marco legal.
