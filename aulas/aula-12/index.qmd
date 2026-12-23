@@ -9,6 +9,8 @@ Autoria, verificação, dados pessoais em *prompts* e declaração de uso nos es
 
 **Base da aula:** Resolução CGD nº 02/2025, da UNIFAL-MG; Resolução CNE/CP nº 1/2026; Portaria CNPq nº 2.664/2026; Lei nº 9.610/1998, art. 11.
 
+**No livro:** [4.1 Usar IA generativa com responsabilidade](../../livro/4-1-usar-ia-generativa-com-responsabilidade.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-12-slides.pdf"}

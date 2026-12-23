@@ -9,6 +9,8 @@ Recomendação, eleições e autonomia; o dever que vai além da lei.
 
 **Base da aula:** O'Neil cap. 10; Floridi cap. 6.
 
+**No livro:** [3.2 Liberdade, manipulação e deveres](../../livro/3-2-liberdade-manipulacao-e-deveres.qmd) · [6.1 Analisar um sistema de IA](../../livro/6-1-analisar-um-sistema-de-ia.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-11-slides.pdf"}

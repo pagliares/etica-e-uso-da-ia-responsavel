@@ -6,7 +6,13 @@ title-block-banner: recursos/capa/capa-orbitas.svg
 title-block-banner-color: "#ffffff"
 ---
 
-Bem-vindo ao site da disciplina. Aqui ficam o cronograma, os slides, os notebooks e os enunciados dos exercícios e do seminário.
+Bem-vindo ao site da disciplina. Aqui ficam o livro, o cronograma, os slides, os notebooks e os enunciados dos exercícios e do seminário.
+
+::: {.chamada-livro}
+**Pessoas, Dados e Algoritmos** é o livro da disciplina. Escrevo e publico as seções aqui no site, ao longo do semestre. Também dá para baixar tudo em PDF.
+
+[Abrir o livro](livro/index.qmd){.btn .btn-success}
+:::
 
 ## Ementa
 
@@ -22,6 +28,7 @@ Bem-vindo ao site da disciplina. Aqui ficam o cronograma, os slides, os notebook
 | Horário | Segundas, das 19h às 20h40 (a confirmar) |
 | Semestre | 2027/02 (aulas de 2 de agosto a 15 de dezembro de 2027) |
 | Linguagem | Python em dois laboratórios leves, no Google Colab, sem precisar instalar nada |
+| Material | [Livro da disciplina](livro/index.qmd), escrito por mim e publicado aqui aos poucos, e a [bibliografia](referencias.qmd) |
 | Avaliação | Uma prova (4,0), três exercícios (2,0 no total), um seminário em grupo (3,0) e uma autoavaliação justificada (1,0) ([detalhes](avaliacao.qmd)) |
 | Estudo em casa | No mínimo 1h40 por aula, o mesmo tempo da sala ([detalhes](estudo.qmd)) |
 
@@ -36,7 +43,7 @@ Você não precisa ser bom em programação para acompanhar. Os dois laboratóri
 
 ## Organização
 
-A disciplina se divide em seis unidades:
+A disciplina se divide em seis unidades. Cada uma corresponde a um capítulo do [livro](livro/index.qmd):
 
 | Unidade | Aulas | Tópico da ementa |
 |---|:-:|---|

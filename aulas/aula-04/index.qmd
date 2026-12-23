@@ -9,6 +9,8 @@ Beneficência, não maleficência, autonomia, justiça e explicabilidade; o risc
 
 **Base da aula:** Floridi caps. 4 e 5.
 
+**No livro:** [1.4 Princípios para uma IA responsável](../../livro/1-4-principios-para-uma-ia-responsavel.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-04-slides.pdf"}

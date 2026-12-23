@@ -9,6 +9,8 @@ IA como capacidade de agir sem inteligência; o caso do banco que nega hipotecas
 
 **Base da aula:** Floridi caps. 1 e 2; Bostrom e Yudkowsky, seção *Ethics in Machine Learning and Other Domain-Specific AI Algorithms*.
 
+**No livro:** [1.3 Por que a IA levanta questões éticas?](../../livro/1-3-por-que-a-ia-levanta-questoes-eticas.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-03-slides.pdf"}

@@ -1,0 +1,15 @@
+---
+title: "1.4 Princípios para uma IA responsável"
+subtitle: "Capítulo 1 · Ética"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [4](../aulas/aula-04/index.qmd).
+
+## O que vem nesta seção
+
+- Beneficência, não maleficência, autonomia, justiça e explicabilidade
+- Um caso: o algoritmo que escolhia pacientes
+- Quando os princípios entram em conflito
+- O discurso ético vazio
+
+**Na bibliografia:** Floridi, caps. 4 e 5.

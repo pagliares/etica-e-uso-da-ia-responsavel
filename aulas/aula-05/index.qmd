@@ -9,6 +9,8 @@ O que se perde quando tudo é registrado; publicidade dirigida e perfis.
 
 **Base da aula:** O'Neil cap. 4.
 
+**No livro:** [2.1 Privacidade e vigilância](../../livro/2-1-privacidade-e-vigilancia.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-05-slides.pdf"}

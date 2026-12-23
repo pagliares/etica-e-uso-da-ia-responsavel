@@ -9,6 +9,8 @@ Consentimento na LGPD; dados sensíveis; crianças; termos de uso e interfaces q
 
 **Base da aula:** LGPD arts. 5º, 7º, 8º, 11 e 14; Pinheiro caps. 4 e 6.
 
+**No livro:** [2.3 Consentimento de verdade](../../livro/2-3-consentimento-de-verdade.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-07-slides.pdf"}

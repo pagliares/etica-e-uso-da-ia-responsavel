@@ -9,6 +9,8 @@ Opacidade, escala e dano; o que significa explicar uma decisão.
 
 **Base da aula:** O'Neil cap. 1; Floridi cap. 7.
 
+**No livro:** [2.4 Transparência e caixas-pretas](../../livro/2-4-transparencia-e-caixas-pretas.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-08-slides.pdf"}

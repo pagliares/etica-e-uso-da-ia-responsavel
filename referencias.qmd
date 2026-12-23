@@ -2,6 +2,8 @@
 title: "Referências"
 ---
 
+Esta é a bibliografia oficial da disciplina. O [livro](livro/index.qmd) que escrevo e publico neste site a complementa.
+
 ## Básicas
 
 - FLORIDI, Luciano. *The ethics of artificial intelligence: principles, challenges, and opportunities*. Oxford: Oxford University Press, 2023. ISBN 978-0198883098.

@@ -1,0 +1,15 @@
+---
+title: "2.3 Consentimento de verdade"
+subtitle: "Capítulo 2 · Privacidade, consentimento e transparência"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [7](../aulas/aula-07/index.qmd).
+
+## O que vem nesta seção
+
+- O que a lei chama de consentimento, em quatro perguntas
+- Dados sensíveis
+- Crianças e adolescentes
+- Telas que empurram o “sim”
+
+**Na bibliografia:** LGPD, arts. 5º, 7º, 8º, 11 e 14; Pinheiro, caps. 4 e 6.

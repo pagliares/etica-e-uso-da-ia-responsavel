@@ -9,6 +9,8 @@ Direitos do titular; pedir revisão de decisão automatizada; revisão para a pr
 
 **Base da aula:** LGPD arts. 18 e 20; Frazão e Mulholland, capítulo de Mulholland e Frajhof.
 
+**No livro:** [3.1 Meus direitos diante do algoritmo](../../livro/3-1-meus-direitos-diante-do-algoritmo.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-09-slides.pdf"}

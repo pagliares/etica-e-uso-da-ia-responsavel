@@ -1,0 +1,13 @@
+---
+title: "6.1 Analisar um sistema de IA"
+subtitle: "Capítulo 6 · Da análise ao compromisso"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha as aulas [11](../aulas/aula-11/index.qmd), [16](../aulas/aula-16/index.qmd) e [17](../aulas/aula-17/index.qmd).
+
+## O que vem nesta seção
+
+- Como escolher um sistema e achar boas fontes
+- As seis perguntas do [seminário](../projeto/index.qmd), uma a uma
+- Uma análise completa, como exemplo
+- Recomendar: manter, mudar ou abandonar

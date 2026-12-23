@@ -1,0 +1,14 @@
+---
+title: "5.3 O custo ambiental da IA"
+subtitle: "Capítulo 5 · Impactos sociais"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [15](../aulas/aula-15/index.qmd).
+
+## O que vem nesta seção
+
+- A nuvem tem endereço: energia, água e território
+- Pequeno para um, grande para todos
+- Quem ganha e quem paga
+
+**Na bibliografia:** Floridi, cap. 11.

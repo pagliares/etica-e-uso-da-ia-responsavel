@@ -13,6 +13,8 @@ O dilema da aula 1 revisto; a honestidade quando há incentivo para inflar a pr�
 
 **Base da aula:** Floridi cap. 13.
 
+**No livro:** [6.2 Um compromisso ético](../../livro/6-2-um-compromisso-etico.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-18-slides.pdf"}

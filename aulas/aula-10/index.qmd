@@ -7,6 +7,8 @@ subtitle: "Seg 18/10/2027 · 19h · Avaliação"
 
 Conteúdo das aulas 2 a 9.
 
+**No livro:** seções 1.2 a 3.1, para revisar ([sumário](../../livro/index.qmd#sumário))
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-10-slides.pdf"}
