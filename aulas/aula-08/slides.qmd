@@ -174,7 +174,7 @@ Fonte: *The Washington Post*, mar. 2012. Ela logo foi contratada por outra rede,
 
 ## Quem discorda de O'Neil
 
-- Um texto publicado pela Mathematica, instituto de pesquisa, lembra que o sistema usava **várias medidas**, e não só o modelo.
+- A Mathematica, instituto que **criou o modelo** de Washington, lembra que o sistema usava **várias medidas**, e não só o modelo.
 - Avaliadores de fora também **assistiam às aulas**. Se as duas medidas brigassem sempre, a rede perceberia.
 - O autor cita pesquisas em que o ensino na cidade **melhorou** no período.
 

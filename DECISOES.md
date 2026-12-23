@@ -174,6 +174,13 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - Acrescenta uma turma fictícia de dez alunos, que passa pelo mesmo algoritmo em duas escolas, e os argumentos do Ofqual a favor do modelo.
 - Não tem a parte "O que diz a lei" do modelo de seção: ética, moral e lei só aparecem na 1.2, e o direito de revisão, na 3.1.
 
+## 2026-12-23 · Correções nos slides das aulas 5 e 8
+
+**Em avaliação.** Surgiram na conferência das fontes para o capítulo 2 do livro.
+
+- **Aula 5:** a queda de 30% nas visitas à Wikipédia vem de um modelo estatístico. O slide passa a informar também a comparação simples das médias, quase 20%.
+- **Aula 8:** a Mathematica criou o modelo que avaliava os professores de Washington. O slide a apresentava só como instituto de pesquisa.
+
 ## 2026-12-23 · Modo de trabalho do livro
 
 **Decidido.** O livro será escrito inteiro em rascunho, com uma revisão rápida do professor a cada capítulo. As seções ficam como "Em construção".
