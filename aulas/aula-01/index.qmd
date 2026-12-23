@@ -7,6 +7,8 @@ subtitle: "Seg 02/08/2027 · 19h · Unidade I · Ética"
 
 Objetivos, ementa, cronograma e avaliação; critérios da autoavaliação; um dilema para abrir a conversa.
 
+**No livro:** [1.1 Um dilema para começar](../../livro/1-1-um-dilema-para-comecar.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-01-slides.pdf"}

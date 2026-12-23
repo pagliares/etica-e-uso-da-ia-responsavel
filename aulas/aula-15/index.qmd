@@ -9,6 +9,8 @@ Seleção de candidatos, gestão por algoritmo e crédito; o custo ambiental da 
 
 **Base da aula:** O'Neil caps. 6, 7 e 8; Floridi cap. 11.
 
+**No livro:** [5.2 Trabalho e crédito](../../livro/5-2-trabalho-e-credito.qmd) · [5.3 O custo ambiental da IA](../../livro/5-3-o-custo-ambiental-da-ia.qmd)
+
 ## Materiais
 
 Vou publicar os slides aqui antes da aula.

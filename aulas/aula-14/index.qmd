@@ -9,6 +9,8 @@ Laboratório: comparar aprovações e erros entre dois grupos; por que critério
 
 **Base da aula:** Kearns e Roth cap. 2; O'Neil cap. 5.
 
+**No livro:** [5.1 Viés e justiça algorítmica](../../livro/5-1-vies-e-justica-algoritmica.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-14-slides.pdf"}

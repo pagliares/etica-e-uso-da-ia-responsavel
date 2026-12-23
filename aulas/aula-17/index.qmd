@@ -7,6 +7,8 @@ subtitle: "Seg 13/12/2027 · 19h · Unidade VI · Seminários e fechamento"
 
 Apresentação da segunda metade dos grupos e discussão.
 
+**No livro:** [6.1 Analisar um sistema de IA](../../livro/6-1-analisar-um-sistema-de-ia.qmd)
+
 ## Materiais
 
 Os slides são dos grupos.

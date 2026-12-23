@@ -1,0 +1,16 @@
+---
+title: "4.2 Quem responde quando a IA erra?"
+subtitle: "Capítulo 4 · Dados pessoais e responsabilidades"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [13](../aulas/aula-13/index.qmd).
+
+## O que vem nesta seção
+
+- O carro que não freou
+- Quatro jeitos de responder por um dano
+- Controlador e operador na LGPD
+- Um caso brasileiro: a pessoa errada no reconhecimento facial
+- O marco legal da IA
+
+**Na bibliografia:** LGPD, arts. 42 a 48; capítulos de Mulholland e de Gomes em Frazão e Mulholland; Wallach e Allen, caps. 1 e 3.

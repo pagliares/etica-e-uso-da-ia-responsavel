@@ -1,0 +1,15 @@
+---
+title: "1.3 Por que a IA levanta questões éticas?"
+subtitle: "Capítulo 1 · Ética"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [3](../aulas/aula-03/index.qmd).
+
+## O que vem nesta seção
+
+- O que chamamos de IA: agir sem inteligência
+- As pessoas em volta do sistema
+- O banco que nega financiamentos
+- Como o passado entra no modelo
+
+**Na bibliografia:** Floridi, caps. 1 e 2; Bostrom e Yudkowsky; capítulo de Magrani, Silva e Viola em Frazão e Mulholland.

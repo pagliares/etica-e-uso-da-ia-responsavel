@@ -1,0 +1,15 @@
+---
+title: "3.2 Liberdade, manipulação e deveres"
+subtitle: "Capítulo 3 · Direitos, deveres e liberdades"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [11](../aulas/aula-11/index.qmd).
+
+## O que vem nesta seção
+
+- Quem escolhe o que você vê
+- Persuadir, coagir e manipular
+- Quando o que está em jogo é o voto
+- O dever que vai além da lei
+
+**Na bibliografia:** O'Neil, cap. 10; Floridi, cap. 6.

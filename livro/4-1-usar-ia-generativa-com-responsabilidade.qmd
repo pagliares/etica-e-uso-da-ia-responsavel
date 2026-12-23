@@ -1,0 +1,14 @@
+---
+title: "4.1 Usar IA generativa com responsabilidade"
+subtitle: "Capítulo 4 · Dados pessoais e responsabilidades"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [12](../aulas/aula-12/index.qmd).
+
+## O que vem nesta seção
+
+- Por que a IA inventa
+- Verificar antes de confiar
+- De quem é o texto
+- O que não colar num *prompt*
+- Declarar o uso

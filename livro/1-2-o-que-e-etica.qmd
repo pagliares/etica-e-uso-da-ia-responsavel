@@ -1,0 +1,15 @@
+---
+title: "1.2 O que é ética?"
+subtitle: "Capítulo 1 · Ética"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [2](../aulas/aula-02/index.qmd).
+
+## O que vem nesta seção
+
+- Ética, moral e lei: três perguntas diferentes
+- Quando o que é legal não é certo
+- Pensar pelas consequências, pelos deveres e pelas virtudes
+- Um caso visto pelas três lentes: o experimento do Facebook
+
+**Na bibliografia:** Cortella e Barros Filho.

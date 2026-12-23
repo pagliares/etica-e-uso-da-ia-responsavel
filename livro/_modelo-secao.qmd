@@ -1,0 +1,39 @@
+---
+title: "N.M Título da seção"
+subtitle: "Capítulo N · Nome do capítulo"
+---
+
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [X](../aulas/aula-0X/index.qmd).
+
+## O caso
+
+Um caso real, de preferência brasileiro, contado em poucos parágrafos: o que aconteceu, com quem e quando, com a fonte. Se a situação for inventada, diga que é fictícia. Termine com a pergunta que a seção vai responder.
+
+## Primeira ideia
+
+Um conceito por título, com uma definição curta e um exemplo do dia a dia. Não suponha que o aluno saiba programar.
+
+## O que diz a lei
+
+O artigo que se aplica ao caso, em linguagem simples, com link para o texto oficial. Se a seção não tratar de lei, apague este título.
+
+## O outro lado
+
+O melhor argumento de quem discorda, ou o que ainda está em aberto.
+
+## Para discutir
+
+1. Pergunta sem resposta única, que peça uma posição e um motivo.
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+O que uma boa resposta leva em conta. Não é um gabarito.
+:::
+
+## Resumo
+
+- Uma frase por ideia da seção.
+
+## Fontes
+
+- Fontes do caso e capítulo correspondente da [bibliografia](../referencias.qmd).

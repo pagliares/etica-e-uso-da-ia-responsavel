@@ -14,6 +14,8 @@ Controlador, operador e reparação de danos; carros autônomos; o marco legal d
 
 **Base da aula:** LGPD arts. 42 a 48; Frazão e Mulholland, capítulos de Mulholland (responsabilidade civil) e de Gomes (carros autônomos).
 
+**No livro:** [4.2 Quem responde quando a IA erra?](../../livro/4-2-quem-responde-quando-a-ia-erra.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-13-slides.pdf"}

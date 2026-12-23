@@ -9,6 +9,8 @@ Laboratório: reidentificar pessoas numa tabela fictícia “anônima”; a idei
 
 **Base da aula:** Kearns e Roth cap. 1.
 
+**No livro:** [2.2 Tirar o nome basta?](../../livro/2-2-tirar-o-nome-basta.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-06-slides.pdf"}

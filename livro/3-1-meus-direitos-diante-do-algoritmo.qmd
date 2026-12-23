@@ -1,0 +1,16 @@
+---
+title: "3.1 Meus direitos diante do algoritmo"
+subtitle: "Capítulo 3 · Direitos, deveres e liberdades"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [9](../aulas/aula-09/index.qmd).
+
+## O que vem nesta seção
+
+- O que a LGPD permite pedir
+- Quando quem decide é o algoritmo: o artigo 20
+- A pessoa que só carimba a decisão da máquina
+- Um caso brasileiro: o motorista desligado do aplicativo
+- Como escrever um bom pedido
+
+**Na bibliografia:** LGPD, arts. 18 e 20; capítulo de Mulholland e Frajhof em Frazão e Mulholland.

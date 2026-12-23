@@ -1,0 +1,15 @@
+---
+title: "1.1 Um dilema para começar"
+subtitle: "Capítulo 1 · Ética"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [1](../aulas/aula-01/index.qmd).
+
+## O que vem nesta seção
+
+- E se o Enem fosse cancelado e um algoritmo desse as notas?
+- O que aconteceu na Inglaterra em 2020
+- Quem ganha, quem perde e quem decide
+- Como discordar com respeito e bons argumentos
+
+**Na bibliografia:** O'Neil, introdução.

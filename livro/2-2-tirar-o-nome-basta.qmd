@@ -1,0 +1,15 @@
+---
+title: "2.2 Tirar o nome basta?"
+subtitle: "Capítulo 2 · Privacidade, consentimento e transparência"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [6](../aulas/aula-06/index.qmd).
+
+## O que vem nesta seção
+
+- Como se descobre de quem é uma linha sem nome
+- Deixar os dados menos exatos, e o que se perde com isso
+- Um caso brasileiro: os dados dos estudantes
+- Privacidade com ruído: a regra da moeda
+
+**Na bibliografia:** Kearns e Roth, cap. 1.

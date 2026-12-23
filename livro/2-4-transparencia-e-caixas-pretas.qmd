@@ -1,0 +1,16 @@
+---
+title: "2.4 Transparência e caixas-pretas"
+subtitle: "Capítulo 2 · Privacidade, consentimento e transparência"
+---
+
+[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [8](../aulas/aula-08/index.qmd).
+
+## O que vem nesta seção
+
+- O que é um modelo
+- Opacidade, escala e dano
+- Por que a caixa é preta
+- O que é explicar uma decisão
+- Um caso brasileiro: a nota de crédito
+
+**Na bibliografia:** O'Neil, cap. 1; Floridi, cap. 7.

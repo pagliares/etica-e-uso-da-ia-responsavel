@@ -9,6 +9,8 @@ subtitle: "Seg 09/08/2027 · 19h · Unidade I · Ética"
 
 **Base da aula:** Cortella e Barros Filho.
 
+**No livro:** [1.2 O que é ética?](../../livro/1-2-o-que-e-etica.qmd)
+
 ## Materiais
 
 - [Slides](slides.qmd) · [baixar em PDF](slides.pdf){download="etica-ia-aula-02-slides.pdf"}

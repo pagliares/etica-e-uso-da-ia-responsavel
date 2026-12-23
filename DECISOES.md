@@ -125,6 +125,17 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 
 **Decidido.** Os enunciados e os critérios do exercício 3 e do seminário estão aprovados, no site e nos slides das aulas 11 e 12. Substitui a observação da entrada "Slides das aulas 11 e 12" de que eram rascunho. Com isso, nenhum enunciado continua como rascunho.
 
+## 2026-12-23 · Livro da disciplina
+
+**Decidido.** A disciplina terá um livro do professor, escrito e revisado aos poucos e publicado no site, como em Algoritmos e Estruturas de Dados I. Ele fica na pasta `livro/`, no mesmo projeto Quarto, com item no menu logo depois de Início, menu lateral, chamada na página inicial, link em cada aula e versão em PDF gerada a cada publicação.
+
+**Em avaliação.** O que segue é proposta:
+
+- **Título:** *Pessoas, Dados e Algoritmos: uma introdução à ética da IA*.
+- **Divisão:** seis capítulos, um por unidade, e 17 seções. A aula 15 se divide em duas (5.2 e 5.3), e a seção 6.1 serve de guia para o seminário. A aula 10 é a prova e não tem seção.
+- **Papel:** o livro complementa a bibliografia da ementa. As leituras de Estudo em casa não mudam.
+- **Formato da seção:** caso, conceitos, o que diz a lei, o outro lado, perguntas para discutir, resumo e fontes (`livro/_modelo-secao.qmd`).
+
 ## 2026-12-23 · Slides das aulas 13 e 14 e laboratório
 
 **Em avaliação.** Mesmo formato das aulas anteriores.
