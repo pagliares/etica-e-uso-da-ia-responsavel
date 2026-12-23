@@ -158,3 +158,7 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 ## 2026-12-23 · Tempo dos seminários: aprovado
 
 **Decidido.** A ordem dos grupos é sorteada na aula 15, e cada noite tem 70 minutos de apresentações. Com 4 grupos no dia, são 12 minutos de fala e 5 de perguntas; com 5, 10 e 4; com 6, 8 e 3. Substitui o item "Proposta para os seminários" da entrada "Slides das aulas 15 a 18".
+
+## 2026-12-23 · Título do livro
+
+**Decidido.** O livro se chama *Ética e uso responsável da IA*, sem subtítulo. É parecido com o nome da disciplina, Ética e uso da IA responsável, mas não igual: conferir a ordem das palavras ao citar um e outro. Substitui o item "Título" da entrada "Livro da disciplina". A divisão em capítulos e seções continua em avaliação.
