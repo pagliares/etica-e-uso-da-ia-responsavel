@@ -1,13 +1,13 @@
 ---
-title: "Pessoas, Dados e Algoritmos"
-subtitle: "Uma introdução à ética da IA · O livro da disciplina · Prof. Rodrigo Martins Pagliares"
+title: "Ética e uso responsável da IA"
+subtitle: "O livro da disciplina · Prof. Rodrigo Martins Pagliares"
 ---
 
 Este livro acompanha as aulas. Escrevo cada seção ao longo do semestre, com casos reais, muitos deles brasileiros, e publico aqui assim que fica pronta. Uma seção já publicada pode ganhar exemplos e correções depois das aulas, então vale voltar a ela.
 
 O livro complementa a [bibliografia](../referencias.qmd) da disciplina e não a substitui. As leituras pedidas em **Estudo em casa**, na página de cada aula, continuam valendo.
 
-[Baixar o livro em PDF](livro.pdf){.btn .btn-primary .botao-livro download="pessoas-dados-e-algoritmos.pdf"}
+[Baixar o livro em PDF](livro.pdf){.btn .btn-primary .botao-livro download="etica-e-uso-responsavel-da-ia.pdf"}
 
 O PDF é gerado de novo a cada mudança no site. A capa traz a data da versão.
 

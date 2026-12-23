@@ -19,7 +19,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 ESTILO = RAIZ / "recursos" / "livro-pdf"
 SITE = "https://pagliares.github.io/etica-e-uso-da-ia-responsavel/"
-TITULO = "Pessoas, Dados e Algoritmos: uma introdução à ética da IA"
+TITULO = "Ética e uso responsável da IA"
 AUTOR = "Prof. Rodrigo Martins Pagliares"
 LINHAS_CAPA = [
     "Livro da disciplina Ética e uso da IA responsável · 2027/02",
@@ -81,6 +81,8 @@ def montar():
     versao = datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y")
     # O texto em JSON também é um texto válido entre aspas no Typst e no YAML.
     s = lambda valor: json.dumps(valor, ensure_ascii=False)
+    # Na capa, "da IA" fica junto, para não sobrar "IA" sozinho numa linha.
+    titulo_capa = TITULO.replace(" da IA", " da\u00a0IA")
     partes = [f"""---
 lang: pt-BR
 endereco-site: {s(SITE)}
@@ -98,7 +100,7 @@ format:
 
 ```{{=typst}}
 #set document(title: {s(TITULO)}, author: {s(AUTOR.removeprefix("Prof. "))})
-#capa({s(TITULO)}, {s(AUTOR)}, ({", ".join(map(s, LINHAS_CAPA))},), {s("Versão de " + versao)})
+#capa({s(titulo_capa)}, {s(AUTOR)}, ({", ".join(map(s, LINHAS_CAPA))},), {s("Versão de " + versao)})
 #sumario({s(NOTA)})
 ```
 """]
