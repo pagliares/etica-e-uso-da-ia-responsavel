@@ -143,3 +143,7 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **Proposta para os seminários:** ordem sorteada na aula 15 e 70 minutos de apresentações por noite. Com 4 grupos no dia, 12 minutos de fala e 5 de perguntas; com 5, 10 e 4; com 6, 8 e 3. Se mudar, mudar o slide 35 da aula 15 e o slide 3 das aulas 16 e 17.
 - **Aula 18:** o dilema da aula 1 com condições; o que muda na honestidade quando há incentivo (jogo do dado, sem prêmio nem nome, e um estudo em que a autoavaliação valia 5% da nota); o compromisso pessoal, que não vale nota nem é entregue; e uma avaliação anônima da disciplina.
 - As aulas 15 e 18 têm cerca de 45 minutos de atividades cada, fora os debates. Se apertar, cortar a audiência pública da aula 15 (slide 31) e a atividade do slide 20 da aula 18.
+
+## 2026-12-23 · Tempo dos seminários: aprovado
+
+**Decidido.** A ordem dos grupos é sorteada na aula 15, e cada noite tem 70 minutos de apresentações. Com 4 grupos no dia, são 12 minutos de fala e 5 de perguntas; com 5, 10 e 4; com 6, 8 e 3. Substitui o item "Proposta para os seminários" da entrada "Slides das aulas 15 a 18".
