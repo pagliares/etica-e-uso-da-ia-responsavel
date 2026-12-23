@@ -3,13 +3,190 @@ title: "5.1 Viés e justiça algorítmica"
 subtitle: "Capítulo 5 · Impactos sociais"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [14](../aulas/aula-14/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [14](../aulas/aula-14/index.qmd).
 
-## O que vem nesta seção
+Nos Estados Unidos, um programa chamado COMPAS dá a cada acusado uma nota de 1 a 10: a chance de ele voltar a cometer crimes. Juízes podem usá-la, por exemplo, ao decidir quem espera o julgamento em liberdade. O programa não pergunta a raça.
 
-- Dois tipos de erro, dois tipos de dano
-- Por onde o viés entra
-- Três ideias de justiça
-- Por que não dá para ter tudo ao mesmo tempo
+Em 2016, jornalistas da ProPublica compararam as notas de cerca de 7 mil pessoas de um condado da Flórida com o que aconteceu nos dois anos seguintes. Concluíram que o programa prejudicava os negros. A empresa respondeu que tratava os dois grupos do mesmo jeito.
 
-**Na bibliografia:** Kearns e Roth, cap. 2; O'Neil, cap. 5.
+Os números dos dois lados estavam corretos. Como isso é possível?
+
+## A acusação e a defesa
+
+| | Negros | Brancos |
+|---|:-:|:-:|
+| Não voltaram ao crime, mas foram marcados como risco | 45% | 23% |
+| Voltaram, mas foram marcados como baixo risco | 28% | 48% |
+| Entre os marcados como risco, quantos voltaram | 63% | 59% |
+
+: {tbl-colwidths="[62,19,19]"}
+
+“Voltar ao crime” quer dizer, aqui, ter uma nova acusação em dois anos. “Risco” reúne as notas médias e altas.
+
+A ProPublica olhava para as duas primeiras linhas. Entre os que não voltaram ao crime, os negros tinham quase o dobro de chance de levar a marca de risco. A defesa olhava para a última. Uma marca de risco queria dizer quase a mesma coisa para os dois grupos.
+
+Cada lado escolheu uma **medida** de justiça. Para entender a briga, precisamos separar dois erros.
+
+## Dois erros, duas dores
+
+- **Falso positivo:** o sistema disse “risco”, e a pessoa não voltaria ao crime. Ela pode ficar presa sem motivo.
+- **Falso negativo:** o sistema disse “sem risco”, e a pessoa voltou. Alguém pode se tornar vítima.
+
+Num mesmo sistema, diminuir um costuma aumentar o outro. Quanto vale cada um não é uma conta. É uma escolha, e ela muda com o caso. Num filtro de *spam*, perder um e-mail importante incomoda mais do que ler uma propaganda. Num primeiro exame de câncer, um susto pode ser preferível a um tumor que ninguém viu.
+
+## Por onde o viés entra
+
+Chamamos de **viés** o erro que puxa sempre para o mesmo lado e prejudica um grupo. Ele costuma entrar por três portas.
+
+**Quem falta nos dados.** Em 2018, Joy Buolamwini e Timnit Gebru testaram três programas que diziam se um rosto era de homem ou de mulher. Com homens de pele clara, o erro foi de no máximo 0,8%. Com mulheres de pele escura, chegou a **34,7%**. Os bancos de rostos mais usados na área tinham perto de 80% de pele clara. O erro médio escondia o problema. Ele só apareceu quando alguém mediu **por grupo**. Os programas mudaram desde então, e a lição continua.
+
+**O que se mede.** Às vezes, o que importa é difícil de medir, e o sistema prevê outra coisa no lugar. Na [seção 1.4](1-4-principios-para-uma-ia-responsavel.qmd), um hospital queria achar os mais doentes e previu os que gastariam mais.
+
+**O que se repete.** A decisão de hoje cria os dados de amanhã. Imagine dois bairros fictícios com o mesmo número de crimes:
+
+| Bairro | Crimes reais | Rondas | Crimes registrados | Rondas no mês seguinte |
+|---|:-:|:-:|:-:|:-:|
+| Colina | 100 | 6 | 60 | 8 |
+| Várzea | 100 | 4 | 40 | 2 |
+
+: {tbl-colwidths="[18,20,16,22,24]"}
+
+A polícia vai aonde o mapa manda, encontra crimes ali, e o mapa manda mais polícia. O registro mede as rondas tanto quanto os crimes. Em Oakland, na Califórnia, um estudo de 2016 simulou o uso de um programa desses para crimes de drogas. Ele miraria pessoas negras cerca de duas vezes mais do que brancas, embora o uso de drogas estimado fosse parecido.
+
+Nenhuma das três portas exige alguém mal-intencionado. E tirar a coluna “raça” não fecha nenhuma.
+
+## O caso das bolsas
+
+Vamos fazer a conta num exemplo menor, com dados fictícios. Uma faculdade usa um sistema que dá de 0 a 100 pontos a cada candidato a uma bolsa, conforme a chance de **concluir** um projeto. Com 60 ou mais, a pessoa ganha.
+
+Os alunos do noturno reclamam. A empresa diz que trata os dois turnos do mesmo jeito.
+
+No ano de teste, todos os 400 candidatos receberam a bolsa. Por isso sabemos quem concluiria, até entre os que seriam recusados. Na vida real isso é raro: quem é recusado não pode mostrar que conseguiria.
+
+![Cada bolinha vale cinco pessoas. Dados fictícios.](figuras/5-1-bolinhas.svg){fig-alt="Diurno: 24 bolinhas aprovadas, das quais 18 concluíram; 16 recusadas, das quais 6 concluíram. Noturno: 12 aprovadas, das quais 9 concluíram; 28 recusadas, das quais 7 concluíram." width="98%"}
+
+Conte antes de ler a tabela. Em cada turno, que parte foi aprovada? Dos que concluíram, que parte seria barrada? Dos aprovados, que parte concluiu?
+
+| A pergunta | Diurno | Noturno |
+|---|:-:|:-:|
+| Quantos foram aprovados? | 60% | 30% |
+| Dos que concluíram, quantos seriam barrados? | 25% | 44% |
+| Dos aprovados, quantos concluíram? | 75% | 75% |
+
+: {tbl-colwidths="[60,20,20]"}
+
+É a discussão do COMPAS outra vez. Os alunos têm razão nas duas primeiras linhas, e a empresa, na última. “O sistema é justo” é uma frase incompleta. Falta dizer: justo **segundo qual medida**?
+
+## Três ideias de justiça
+
+A faculdade pode mudar a nota de corte do noturno e deixar a do diurno em 60. Veja o que acontece. Em cada par, o primeiro número é do diurno:
+
+| Corte do noturno | Aprovados | Barrados entre os que concluíram | Concluíram entre os aprovados |
+|:-:|:-:|:-:|:-:|
+| 60 | 60% e 30% | 25% e 44% | **75% e 75%** |
+| 50 | 60% e 45% | **25% e 25%** | 75% e 67% |
+| 40 | **60% e 60%** | 25% e 12% | 75% e 58% |
+
+: {tbl-colwidths="[19,23,29,29]"}
+
+Cada corte iguala uma coluna e desiguala as outras. Por trás de cada um há uma ideia de justiça:
+
+- **Aprovação igual.** Combina com quem pensa que a diferença entre os grupos vem de uma injustiça anterior.
+- **Oportunidade igual.** Quem conseguiria concluir deve ter a mesma chance, em qualquer turno.
+- **Nota com o mesmo sentido.** Uma aprovação deve querer dizer a mesma coisa para todos.
+
+As três parecem razoáveis quando lidas sozinhas. E baixar o corte custa: a faculdade passa de 180 para 210 ou 240 bolsas, e mais gente não conclui.
+
+## Por que não dá para ter tudo
+
+Talvez falte um sistema melhor, você pode pensar. Em 2016 e 2017, pesquisadores demonstraram que o problema é mais fundo. Se os grupos têm taxas **diferentes** e o sistema erra às vezes, medidas como essas não ficam todas iguais ao mesmo tempo. No nosso caso, 60% do diurno concluíram, e só 40% do noturno.
+
+Não é falta de esforço nem defeito do código. É aritmética. O COMPAS e os seus críticos estavam presos nela.
+
+Isso não quer dizer que nada melhora. Dá para **reduzir** muito uma diferença. Pesquisadores da Unifesp treinaram modelos de saúde para acertar e, ao mesmo tempo, tratar os grupos de modo parecido. Com dados de arritmia, a diferença entre homens e mulheres caiu 78%. O que não dá é zerar **todas** as diferenças de uma vez.
+
+Alguém precisa escolher uma medida e dizer qual escolheu. A conta mostra o preço de cada opção. Ela não escolhe.
+
+## A pergunta que a tabela não faz
+
+Ficou faltando uma pergunta: **por que** menos alunos do noturno concluíram?
+
+Porque as reuniões do projeto eram às 15h, e muitos deles trabalham.
+
+O sistema olhou para as pessoas e viu quem tinha menos chance. Não podia ver que o horário era parte do problema. Mudar a nota de corte faz entrar mais gente, e uma parte não conclui. Mudar o horário faz mais gente **conseguir** concluir, e a diferença diminui.
+
+Às vezes, a solução justa está fora do algoritmo. Quem só discute a nota de corte pode não perceber.
+
+## Aconteceu aqui: o que falta medir
+
+Entre março e outubro de 2019, 151 pessoas foram presas no Brasil com ajuda do reconhecimento facial, em cinco estados. Entre as que tinham informação de raça, **90,5%** eram negras.
+
+O número assusta, e com razão. Mas ele prova que a câmera erra mais com pessoas negras? Sozinho, não. Falta saber quantas prisões foram engano, quem passa pelas câmeras e quem está na lista de procurados. O viés pode estar na câmera, na lista ou no lugar onde ela foi instalada. Também não se pode concluir que está tudo bem.
+
+O que falta é a informação. Em 2025, um estudo contou 376 projetos de reconhecimento facial na segurança pública, que podem alcançar 40% da população. Reuniu 24 casos de falha. Nenhum dos estados que responderam publicava relatórios sobre erros.
+
+Quem não mede pode dizer, com sinceridade, que não conhece problema nenhum.
+
+## O outro lado
+
+Se todo sistema tem algum viés, não seria melhor deixar a decisão com as pessoas?
+
+Cuidado com a comparação. O juiz também erra e também tem preconceitos. A diferença é que o dele raramente aparece numa tabela. Um programa, ao menos, pode ser **auditado**: dá para testá-lo com milhares de casos e publicar o resultado. Foi assim que descobrimos o problema do COMPAS. Abandonar o sistema pode só devolver a injustiça ao lugar onde ninguém a via.
+
+O argumento é bom, com uma condição: alguém precisa ter acesso para auditar e poder para mudar. E sobra uma objeção que nenhuma auditoria resolve. Prever o crime de uma pessoa a partir do que fizeram outras **parecidas** com ela é justo, mesmo que o erro caia igualmente sobre todos os grupos?
+
+## O que diz a lei
+
+- A **Constituição** proíbe o preconceito de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação (art. 3º, IV).
+- A **LGPD** proíbe usar dados pessoais para fins discriminatórios ilícitos ou abusivos (art. 6º, IX) e permite que a ANPD audite um sistema para verificar discriminação (art. 20, § 2º).
+- O projeto do **marco legal da IA**, na versão em discussão na Câmara, proíbe avaliar o risco de crime por características pessoais, para fins penais. Em dezembro de 2026, ainda não é lei.
+
+A lei diz que não pode discriminar. Não diz qual das três medidas usar.
+
+## Quatro perguntas para qualquer sistema
+
+1. Quem **falta** nos dados?
+2. O que o sistema prevê é o que **importa** ou um substituto?
+3. Que **erro** dói mais, e em que grupo ele cai?
+4. Que **medida** de justiça foi escolhida, e por quem?
+
+E compare duas respostas. “O sistema é justo” não informa nada. “Igualamos a chance de quem conseguiria concluir. Quem perde é o grupo tal, e por isso oferecemos isto. Em um ano, publicamos as três medidas” é uma frase que alguém pode cobrar.
+
+## Para discutir
+
+1. Que corte você recomendaria à faculdade: 60, 50 ou 40? Quem perde com a sua escolha?
+2. Um aluno do diurno, com 58 pontos, descobre que no noturno o corte é 50. O que você diria a ele?
+3. No caso do COMPAS, o que seria o equivalente a “mudar o horário da reunião”?
+4. Quem deveria ser obrigado a medir e a publicar os erros do reconhecimento facial?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, diga primeiro que medida você quis igualar e por quê. O número vem depois.
+- Na pergunta 2, use a lente dos deveres, da [seção 1.2](1-2-o-que-e-etica.qmd): a regra é aceitável para quem está do lado que perde?
+- Na pergunta 3, pense no que faz uma pessoa voltar ao crime e que está fora do alcance dela.
+:::
+
+## Resumo
+
+- A média esconde. Meça o erro por grupo.
+- O viés entra por quem falta, pelo que se mede e pelo que se repete.
+- Há várias medidas de justiça, e elas entram em conflito quando os grupos têm taxas diferentes.
+- A conta mostra o preço. Escolher é tarefa de pessoas, que precisam explicar a escolha.
+- Às vezes, a solução está fora do algoritmo.
+
+## Para saber mais
+
+O capítulo 2 de Kearns e Roth trata das medidas de justiça, e o capítulo 5 de O'Neil, do policiamento ([Referências](../referencias.qmd)). No [laboratório da aula 14](../aulas/aula-14/index.qmd), você mexe nas notas de corte e refaz as tabelas desta seção.
+
+## Fontes
+
+- PROPUBLICA. *How we analyzed the COMPAS recidivism algorithm*, 2016. [Texto](https://www.propublica.org/article/how-we-analyzed-the-compas-recidivism-algorithm). Os números do COMPAS.
+- BUOLAMWINI, J.; GEBRU, T. Gender shades. *PMLR*, v. 81, 2018. [Página do projeto](https://www.media.mit.edu/publications/gender-shades-intersectional-accuracy-disparities-in-commercial-gender-classification/). Os programas que classificavam rostos.
+- LUM, K.; ISAAC, W. To predict and serve? *Significance*, 2016, conforme [Science News](https://www.sciencenews.org/blog/science-public/data-driven-crime-prediction-fails-erase-human-bias). O estudo de Oakland. O círculo do policiamento é de O'NEIL, cap. 5. A tabela dos dois bairros é fictícia.
+- As tabelas e a figura das bolsas são fictícias e fazem parte do laboratório da aula 14.
+- KLEINBERG, J.; MULLAINATHAN, S.; RAGHAVAN, M. *Inherent trade-offs in the fair determination of risk scores*, 2016. [Texto](https://arxiv.org/abs/1609.05807); CHOULDECHOVA, A. *Fair prediction with disparate impact*, 2017. A demonstração. As medidas deles são parecidas com as deste livro, e não idênticas.
+- HARDT, M.; PRICE, E.; SREBRO, N. *Equality of opportunity in supervised learning*, 2016. A oportunidade igual.
+- AGÊNCIA FAPESP, 26 jan. 2026. Os modelos de saúde da Unifesp.
+- INTERCEPT BRASIL, 21 nov. 2019. [Texto](https://intercept.com.br/2019/11/21/presos-monitoramento-facial-brasil-negros/). Levantamento da Rede de Observatórios da Segurança.
+- CESEC; DPU. *Mapeando a vigilância biométrica*, 2025, conforme [Forbes Brasil](https://forbes.com.br/forbes-tech/2025/05/estudo-aponta-riscos-de-tecnologias-de-reconhecimento-facial/). Os projetos e os casos de falha.
+- CONGRESSO EM FOCO, dez. 2026. O marco legal da IA.

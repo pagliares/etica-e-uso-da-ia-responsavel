@@ -3,12 +3,165 @@ title: "5.2 Trabalho e crédito"
 subtitle: "Capítulo 5 · Impactos sociais"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [15](../aulas/aula-15/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [15](../aulas/aula-15/index.qmd).
 
-## O que vem nesta seção
+Você se candidata a 40 vagas pela internet e recebe 40 respostas iguais: “Seguimos com outros candidatos”. Algumas chegam de madrugada.
 
-- O robô que lê o currículo
-- Quando o chefe é um aplicativo
-- A nota de crédito fora do banco
+Ninguém trabalha às três da manhã recusando currículos. Você começa a desconfiar. E se nas 40 vagas o programa for **o mesmo**?
 
-**Na bibliografia:** O'Neil, caps. 6, 7 e 8.
+Antes, um chefe preconceituoso fechava uma porta. As outras continuavam lá. Um filtro usado por muitas empresas pode fechar todas ao mesmo tempo, e pelo mesmo motivo.
+
+Na [seção 5.1](5-1-vies-e-justica-algoritmica.qmd), medimos o erro de um sistema. Agora os sistemas estão em volta de **uma pessoa**: na contratação, no trabalho e no crédito.
+
+## O robô que lê o currículo
+
+A partir de 2014, uma equipe da Amazon criou um programa que dava de uma a cinco estrelas a cada currículo. Ele aprendeu com dez anos de candidaturas, a maioria de homens. E passou a tirar pontos de quem citava a palavra “feminino”, como em “clube feminino de xadrez”.
+
+A empresa corrigiu esses termos, mas não tinha garantia de que o programa não acharia outros sinais. O projeto acabou. Os recrutadores viam as notas, embora não decidissem só por elas.
+
+É a porta do que se **repete**. O programa não odiava mulheres. Ele aprendeu quem já se candidatava e tomou aquilo por um bom candidato.
+
+Os modelos atuais melhoraram? Em 2024, pesquisadores da Universidade de Washington puseram três modelos de IA para comparar currículos em que mudava só o nome. Em 85% das vezes, os modelos preferiram o nome associado a pessoas brancas. Em 9%, o associado a pessoas negras. Foi um teste de laboratório, com nomes dos Estados Unidos. Ele não mostra o que cada empresa faz. Mostra o que pode acontecer quando ninguém testa.
+
+## O que o filtro mede de verdade
+
+Os casos acima têm um culpado fácil. O mais comum é o filtro que parece razoável. Uma loja fictícia recebe 300 currículos para uma vaga de vendas, e o programa oferece cinco opções:
+
+| O filtro | Quem pode ficar de fora | O que ele mede de verdade |
+|---|---|---|
+| Mora a menos de 5 km | Quem mora longe do centro | Onde o aluguel é mais barato |
+| Não ficou parado mais de seis meses | Quem cuidou de um filho ou adoeceu | O que aconteceu na vida da pessoa |
+| Repete as palavras do anúncio | Quem fez o trabalho e usou outro nome | Saber escrever para o robô |
+| Estudou numa lista de faculdades | Quem não pôde escolher onde estudar | A renda da família |
+| “Entusiasmo” num vídeo, avaliado por IA | Pessoas tímidas ou com deficiência | Parecer com quem já foi escolhido |
+
+: {tbl-colwidths="[33,34,33]"}
+
+Nenhum filtro diz “não quero este grupo”. Um filtro não precisa **querer** excluir para excluir.
+
+O caso de Kyle Behm mostra isso com um rosto. Estudante americano, ele buscou trabalho em sete empresas, em 2012. A inscrição incluía um teste de personalidade, com frases como “você está sempre alegre”. Foi recusado em todas. Kyle tinha transtorno bipolar. As empresas podiam dizer que não perguntaram sobre a saúde dele, e era verdade. O pai achou que o teste perguntava de outro jeito e as denunciou por discriminação. A maioria negou.
+
+## De quem é a decisão
+
+No Brasil, em 2022, uma desenvolvedora fez os testes de uma seleção pela plataforma Gupy e foi reprovada. A irmã, com um perfil idêntico, colou um texto genérico, marcou sempre a mesma alternativa e **passou**.
+
+Primeiro, a plataforma disse que a irmã “provavelmente” tinha ido melhor, sem saber o motivo. Depois, afirmou que tinha sido um engano da pessoa que recrutava e que a IA não participou. É um caso isolado, e a explicação pode ser verdadeira. O que chama a atenção é a candidata não ter a quem perguntar com alguma chance de resposta.
+
+A mesma dúvida está na Justiça americana. Derek Mobley diz ter sido recusado em mais de cem vagas, todas com o programa da empresa Workday. Ele processou a **dona do programa**, por discriminação contra quem tem 40 anos ou mais. A Workday nega a acusação e sustenta que quem decide é o cliente. Em 2025, a juíza autorizou que outros candidatos aderissem ao processo. Até dezembro de 2026, não encontrei decisão sobre se houve discriminação.
+
+É a cadeia da [seção 4.2](4-2-quem-responde-quando-a-ia-erra.qmd). Quem decidiu para quê e como usar os dados? No Brasil, a empresa da vaga costuma ser a controladora. A ela se dirige o pedido de explicação.
+
+## Quando o chefe é um aplicativo
+
+O algoritmo que contrata também pode mandar. Veja o que faz um chefe:
+
+| O que um chefe faz | Na loja | No aplicativo |
+|---|---|---|
+| **Distribui** o trabalho | Conversa com a equipe | O sistema escolhe a quem oferecer |
+| **Define** quanto paga | Contrato, com aviso antes | O valor muda a cada tarefa |
+| **Avalia** | Vê o trabalho e ouve a pessoa | Média das estrelas dos clientes |
+| **Pune** | Precisa se explicar | Bloqueio, às vezes sem conversa |
+
+: {tbl-colwidths="[26,34,40]"}
+
+O quadro é simplificado, e as regras variam de um aplicativo para outro. Isso tem nome: **gestão por algoritmo**. Ela cresceu nos aplicativos, mas também existe em lojas, depósitos e centrais de atendimento.
+
+Em 2025, quase 2 milhões de brasileiros trabalhavam por aplicativos. O IBGE os comparou com os demais trabalhadores:
+
+| | Por aplicativo | Os demais |
+|---|:-:|:-:|
+| Rendimento por mês | R$ 3.147 | R$ 3.148 |
+| Horas por semana | 44,7 | 39,3 |
+| Rendimento por hora | R$ 16,20 | R$ 18,40 |
+| Contribuem para a previdência | 34% | 63% |
+
+: {tbl-colwidths="[46,27,27]"}
+
+Quem lê só a primeira linha conclui que dá no mesmo. A terceira conta outra história: ganha-se igual trabalhando mais horas. E a quarta mostra um custo que só aparece no dia do acidente ou da velhice. Para cerca de oito em cada dez motoristas e entregadores, só o aplicativo define o valor da tarefa.
+
+## O outro lado
+
+Muita gente que trabalha por aplicativo defende o modelo, e não por engano. “Ligo e desligo quando quero. Escolho o dia e recuso corrida.” Para quem cuida de um filho, estuda ou perdeu o emprego ontem, isso vale muito. Ninguém faz entrevista, e nenhum recrutador olha o endereço no currículo.
+
+A mesma pessoa, noutro dia, pode dizer: “Não escolho o preço nem sei a regra. Se me bloqueiam, fico sem renda.” As duas frases são verdadeiras. A liberdade está na hora de **entrar**. Ela falta na hora de saber por que se ganhou menos ou de discordar de um bloqueio.
+
+Por isso a pergunta “livre ou mandado?” talvez seja a errada. Uma melhor: que explicações deve um chefe que é um programa? O motorista da [seção 3.1](3-1-meus-direitos-diante-do-algoritmo.qmd) já ajudou a responder.
+
+## A nota que saiu do lugar
+
+Na [seção 2.4](2-4-transparencia-e-caixas-pretas.qmd), a nota de crédito servia para emprestar dinheiro. Cathy O'Neil critica o uso dela para outras coisas, como contratar. Veja o que acontece:
+
+![O círculo da nota de crédito usada na contratação.](figuras/5-2-ciclo.svg){fig-alt="Um círculo com quatro etapas: a pessoa perde o emprego, atrasa uma conta, a nota de crédito cai e a empresa consulta a nota e não contrata. A última etapa leva de volta à primeira." width="85%"}
+
+Cada passo parece razoável. O conjunto prende a pessoa. Ela não arruma emprego porque deve, e deve porque não tem emprego. A nota, que devia **prever** o problema, passou a **causá-lo**. O'Neil fala dos Estados Unidos, onde esse uso é conhecido.
+
+É outra vez o contexto da [seção 2.1](2-1-privacidade-e-vigilancia.qmd). A informação que é aceitável no banco pode ser injusta no departamento de pessoal.
+
+## Mais dados: bom para quem?
+
+E dentro do banco, mais dados ajudam? No Brasil, o **Cadastro Positivo** reúne também as contas pagas em dia, e não só as dívidas. Desde 2019, a inclusão é automática, e a pessoa pode pedir para sair.
+
+O Banco Central comparou as pessoas antes e depois. Com os novos dados, 41% passaram a uma faixa de risco melhor, 33% ficaram na mesma e **26%** pioraram. Em média, os juros caíram para os novos clientes do cadastro.
+
+Quem olha as consequências pode ficar satisfeito: mais gente ganhou do que perdeu, e quem nunca teve dívida nem histórico finalmente aparece. Mas a média não paga a conta de ninguém. O que se diz aos 26%? Alguns tinham mesmo mais risco do que parecia. Outros talvez tenham um dado errado. Só dá para saber quem é quem se cada um puder ver o próprio registro e contestá-lo.
+
+## O que diz a lei
+
+- **LGPD:** quem foi avaliado só por máquina pode pedir explicação e revisão, e o texto cita os perfis profissional, de consumo e de crédito (art. 20).
+- **Trabalho por aplicativo:** em dezembro de 2026, o Supremo ainda não tinha decidido se motoristas e entregadores são empregados. O julgamento ficou para 2027. No Congresso, um projeto (PLP 152/2025) trata de piso, previdência e aviso antes do bloqueio. A Organização Internacional do Trabalho aprovou em junho uma convenção sobre o tema, que só obriga os países que a ratificarem.
+- **Seleção de candidatos:** no projeto do marco legal da IA, é um uso de **alto risco**, com mais deveres. Ainda não é lei.
+
+Esta parte muda depressa. Confira antes de citar.
+
+## Quando você estiver do outro lado
+
+Em poucos anos, você pode ser a pessoa que monta um desses sistemas. Algumas trocas fazem diferença:
+
+| Em vez de… | Prefira… |
+|---|---|
+| Usar IA porque está na moda | Testar antes a solução mais simples |
+| Medir só o tempo economizado | Medir também quem foi recusado |
+| “O sistema reprovou você” | Dizer o motivo e com quem falar |
+
+: {tbl-colwidths="[43,57]"}
+
+E há uma pergunta para levar à reunião: **eu aceitaria ser avaliado por este sistema?**
+
+## Para discutir
+
+1. Escolha um dos cinco filtros da loja. Que condição o tornaria aceitável para você?
+2. Um aplicativo marcou um entregador por suspeita de fraude. Pode ser fraude, ou o GPS falhou. O sistema pode bloquear sozinho? Por quanto tempo? Se foi engano, quem paga os dias parados?
+3. Em qual das quatro setas do círculo do crédito uma regra faria mais efeito?
+4. Tirar o nome do currículo resolve o problema do estudo de 2024?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 2, os clientes correm risco sem o bloqueio, e o entregador fica sem renda com ele. A sua regra protege os dois?
+- Na pergunta 3, compare proibir a consulta, limitar o tempo da dívida no registro e ajudar quem perdeu o emprego.
+- Na pergunta 4, lembre os quase-identificadores da [seção 2.2](2-2-tirar-o-nome-basta.qmd).
+:::
+
+## Resumo
+
+- Um filtro não precisa querer excluir para excluir.
+- Quando muitas empresas usam o mesmo programa, um erro fecha muitas portas.
+- Um chefe que é um programa também precisa se explicar.
+- Uma nota usada fora do lugar pode prender a pessoa num círculo.
+- Uma melhora na média não responde a quem piorou.
+
+## Para saber mais
+
+O'Neil trata da contratação no capítulo 6, das escalas de trabalho no 7 e do crédito no 8 ([Referências](../referencias.qmd)).
+
+## Fontes
+
+- REUTERS, em CNBC, 10 out. 2018. [Texto](https://www.cnbc.com/2018/10/10/amazon-scraps-a-secret-ai-recruiting-tool-that-showed-bias-against-women.html). O programa da Amazon.
+- UNIVERSIDADE DE WASHINGTON, 31 out. 2024. [Texto](https://www.washington.edu/news/2024-10-31/ai-bias-resume-screening-race-gender), sobre estudo de WILSON, K. e CALISKAN, A. Nos outros casos, não houve preferência clara.
+- THE WALL STREET JOURNAL. *Are workplace personality tests fair?*, set. 2014; O'NEIL, cap. 6. O caso de Kyle Behm.
+- INTERCEPT BRASIL, 24 nov. 2022. [Texto](https://www.intercept.com.br/?p=415068). As duas irmãs e as respostas da Gupy.
+- HOLLAND & KNIGHT, 27 maio 2025. [Texto](https://www.hklaw.com/en/insights/publications/2025/05/federal-court-allows-collective-action-lawsuit-over-alleged). O processo contra a Workday.
+- IBGE, Pnad Contínua, dados de 2025, conforme [O Povo](https://mais.opovo.com.br/jornal/economia/2026/09/05/brasil-tem-2-milhoes-de-pessoas-que-trabalham-por-meio-de-aplicativos.html), 5 set. 2026. O quadro do chefe e as falas são deste livro.
+- O'NEIL, C. *Algoritmos de destruição em massa*, cap. 8. O uso da nota de crédito, a partir de um resumo do capítulo.
+- BANCO CENTRAL, dados de dez. 2020, conforme [Forbes Brasil](https://forbes.com.br/forbes-money/2021/05/credito-para-inscritos-em-cadastro-positivo-tem-spread-104-menor-diz-banco-central/), maio 2021. O Cadastro Positivo.
+- ITATIAIA, dez. 2026. [Texto](https://www.itatiaia.com.br/politica/stf-adia-julgamentos-uberizacao-2027/). O julgamento no Supremo. O projeto e a convenção: PLP 152/2025 e Convenção nº 193 da OIT.
+- BRASIL. *LGPD*, art. 20. [Texto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm).

@@ -212,3 +212,11 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **4.1:** a resposta fictícia do *chatbot*, com a referência inventada a Souza e Lima (2022), e o *prompt* sobre Júlia são os da aula 12. Se mudarem, mudar os dois.
 - **4.1:** cita as normas da UNIFAL-MG só pelo nome, porque uma nova política está em estudo.
 - **4.2:** não cita o PL 1317/2023, sobre carros autônomos, nem o prazo de aviso de vazamentos, que estão nos slides.
+
+## 2026-12-23 · Rascunho do capítulo 5 do livro
+
+**Em avaliação.** As seções 5.1 a 5.3 usam os mesmos casos dos slides das aulas 14 e 15.
+
+- **5.1:** usa os números fictícios das bolsas, do laboratório da aula 14. Se eles mudarem, mudar a seção.
+- **5.2:** não traz o caso da escala da Starbucks nem os detalhes dos projetos de lei, que estão nos slides da aula 15.
+- **5.3:** acrescenta a Constituição, art. 225, e a Convenção nº 169 da OIT, que não estão nos slides. O quadro "quem ganha e quem paga" fecha o capítulo.
