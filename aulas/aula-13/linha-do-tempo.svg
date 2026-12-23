@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 35 1100 260" width="1100" height="260" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>O que o sistema registrou nos segundos antes da batida</title>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<line x1="20" y1="165" x2="1085" y2="165" stroke="#0f766e" stroke-width="5" marker-end="url(#s)"/>
+<circle cx="90" cy="165" r="13" fill="#0f766e" stroke="#fff" stroke-width="3"/>
+<text x="20" y="88" text-anchor="start" font-size="28" font-weight="700" fill="#08292a">5,6 s</text><text x="20" y="120" text-anchor="start" font-size="23" fill="#08292a">Um veículo</text>
+<circle cx="360" cy="165" r="13" fill="#0f766e" stroke="#fff" stroke-width="3"/>
+<text x="360" y="222" text-anchor="middle" font-size="28" font-weight="700" fill="#08292a">4,2 a 2,7 s</text><text x="360" y="254" text-anchor="middle" font-size="23" fill="#08292a">Veículo? Outra coisa?</text>
+<text x="360" y="282" text-anchor="middle" font-size="23" fill="#08292a">Muda várias vezes</text>
+<circle cx="630" cy="165" r="13" fill="#0f766e" stroke="#fff" stroke-width="3"/>
+<text x="630" y="88" text-anchor="middle" font-size="28" font-weight="700" fill="#08292a">2,6 s</text><text x="630" y="120" text-anchor="middle" font-size="23" fill="#08292a">Uma bicicleta</text>
+<circle cx="850" cy="165" r="13" fill="#e0a030" stroke="#fff" stroke-width="3"/>
+<text x="850" y="222" text-anchor="middle" font-size="28" font-weight="700" fill="#08292a">1,2 s</text><text x="850" y="254" text-anchor="middle" font-size="23" fill="#08292a">Bicicleta no caminho</text>
+<text x="850" y="282" text-anchor="middle" font-size="23" fill="#08292a">Não freia sozinho</text>
+<circle cx="1020" cy="165" r="13" fill="#e0a030" stroke="#fff" stroke-width="3"/>
+<text x="1085" y="60" text-anchor="end" font-size="28" font-weight="700" fill="#08292a">0,02 s</text><text x="1085" y="92" text-anchor="end" font-size="23" fill="#08292a">A operadora</text>
+<text x="1085" y="120" text-anchor="end" font-size="23" fill="#08292a">vira o volante</text>
+</svg>

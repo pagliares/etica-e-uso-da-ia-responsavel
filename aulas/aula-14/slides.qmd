@@ -1,0 +1,471 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 14 · Viés e justiça algorítmica"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Viés e justiça algorítmica {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 14
+:::
+
+## Roteiro da aula
+
+- Um programa que prevê quem vai cometer crimes
+- Por onde o viés entra
+- **Laboratório:** auditar um sistema de bolsas
+- Por que não dá para ter todas as justiças ao mesmo tempo
+- Aconteceu aqui: o que falta medir no Brasil
+
+## Para começar
+
+**Em duplas (5 min).** Há **uma** bolsa e **dois** candidatos com a mesma nota. Ana estuda de dia. Bruno trabalha de dia e estuda à noite. O que é **justo**?
+
+1. Sortear: a nota é igual, e ponto final.
+2. Dar a Bruno: ele chegou à mesma nota com menos tempo.
+3. Dar a quem tem **mais chance** de concluir o projeto.
+4. Dar a quem **precisa mais** do dinheiro.
+
+**Escolham uma.** Que princípio está por trás? Um programa só segue **a regra que alguém escreveu**.
+
+::: {.legenda-figura}
+Situação fictícia, criada para a disciplina.
+:::
+
+# Um número que pesa na liberdade {background-color="#08292a"}
+
+## O programa que prevê o crime
+
+Nos Estados Unidos, o **COMPAS** dá a cada acusado uma nota de **1 a 10**: a chance de ele voltar a cometer crimes.
+
+- Juízes usam a nota, por exemplo, para decidir quem espera o julgamento em **liberdade**. O programa **não pergunta a raça**.
+- Em **2016**, jornalistas da ProPublica compararam as notas de cerca de **7 mil** pessoas de um condado da Flórida com os dois anos seguintes.
+
+**Antes de seguir:** o que você **mediria** para saber se a nota é justa com negros e brancos?
+
+::: {.legenda-figura}
+Fonte: ProPublica, *How We Analyzed the COMPAS Recidivism Algorithm*, 2016.
+:::
+
+## A acusação e a defesa
+
+| | Negros | Brancos |
+|:-------------------------------------------------------------|:-------:|:-------:|
+| **Não** voltaram ao crime, mas foram marcados como risco | **45%** | **23%** |
+| **Voltaram**, mas foram marcados como baixo risco | 28% | 48% |
+| Entre os marcados como risco, quantos voltaram | 63% | 59% |
+
+:::: {.columns}
+::: {.column width="50%"}
+**ProPublica:** olhe as **duas primeiras** linhas. O erro que prejudica cai mais sobre os negros.
+:::
+::: {.column width="50%"}
+**A empresa:** olhe a **última**. A nota quer dizer quase a mesma coisa para os dois grupos.
+:::
+::::
+
+**Para discutir:** as contas dos dois lados estão certas. **Quem tem razão?**
+
+::: {.legenda-figura}
+Fonte: ProPublica, 2016. “Risco” reúne as notas médias e altas. “Voltar ao crime” quer dizer ter nova acusação em dois anos. A empresa se chamava Northpointe.
+:::
+
+## Dois erros, duas dores
+
+| | O sistema disse “risco” | O sistema disse “sem risco” |
+|:-------------------|:--------------------------|:--------------------------|
+| **Voltou ao crime** | Acertou | **Falso negativo** |
+| **Não voltou** | **Falso positivo** | Acertou |
+
+- **Falso positivo:** uma pessoa pode ficar presa **sem motivo**.
+- **Falso negativo:** outra pessoa pode se tornar **vítima**.
+- Diminuir um costuma **aumentar** o outro. Quanto vale cada um não é uma conta: é uma **escolha**.
+
+**Para discutir:** num exame de câncer, qual dos dois é pior? E num filtro de *spam*?
+
+# Por onde o viés entra {background-color="#08292a"}
+
+## Três portas de entrada
+
+**Viés**, aqui, é um erro que **sempre puxa para o mesmo lado** e prejudica um grupo.
+
+| A porta | O que acontece | Exemplo |
+|:------------------|:-----------------------------------|:-------------------------------------|
+| **Quem falta** | O sistema aprendeu com poucos exemplos de um grupo | Rostos (próximo slide) |
+| **O que se mede** | O alvo escolhido não é o que importa | Custo em vez de doença (aula 4) |
+| **O que se repete** | A decisão cria os dados do próximo treino | Polícia (logo depois) |
+
+**Repare:** nenhuma delas exige alguém **mal-intencionado**. E tirar a coluna “raça” não fecha nenhuma das três.
+
+::: {.legenda-figura}
+Classificação minha, simplificada. Há listas mais longas.
+:::
+
+## Quem falta nos dados
+
+Em **2018**, pesquisadoras testaram três programas que dizem se um rosto é de homem ou de mulher.
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.numero-grande}
+0,8%
+:::
+de erro, no máximo, com **homens de pele clara**.
+:::
+::: {.column width="50%"}
+::: {.numero-grande}
+34,7%
+:::
+de erro, no pior caso, com **mulheres de pele escura**.
+:::
+::::
+
+- Dois bancos de rostos da área tinham **80%** e **86%** de pele clara.
+- O erro **médio** escondia o problema. Ele só apareceu **por grupo**.
+
+::: {.legenda-figura}
+Fonte: BUOLAMWINI, J.; GEBRU, T. Gender Shades. *PMLR*, v. 81, 2018. São resultados de 2018, e os programas mudaram desde então.
+:::
+
+## A previsão que se confirma sozinha
+
+O'Neil descreve um círculo: a polícia vai aonde o mapa manda, **encontra** crimes ali, e o mapa manda **mais** polícia. Um exemplo:
+
+| Bairro | Crimes reais | Rondas | Registrados | Rondas no mês seguinte |
+|:-------------|:------:|:------:|:----------:|:-------------------:|
+| Colina | 100 | 6 | 60 | **8** |
+| Várzea | 100 | 4 | 40 | **2** |
+
+**Em Oakland**, um estudo de 2016 simulou o uso do programa. Ele miraria pessoas negras **duas vezes mais**, com uso de drogas parecido entre os grupos.
+
+**Para discutir:** que dado mostraria que o mapa está errado?
+
+::: {.legenda-figura}
+Fontes: O'NEIL, cap. 5 (resumo meu); LUM, K.; ISAAC, W. To predict and serve? *Significance*, 2016, conforme *Science News*. Bairros e números da tabela são fictícios.
+:::
+
+# Laboratório {background-color="#08292a"}
+
+## O caso das bolsas
+
+Um sistema dá de 0 a 100 **pontos** a cada candidato, conforme a chance de **concluir** um projeto. Com **60 ou mais**, ele ganha a bolsa.
+
+:::: {.columns}
+::: {.column width="50%"}
+**Os alunos do noturno**
+
+“O sistema nos prejudica.”
+:::
+::: {.column width="50%"}
+**A empresa do sistema**
+
+“Ele trata os dois turnos do mesmo jeito.”
+:::
+::::
+
+**Você é o auditor.** No ano de teste, **todos** os 400 ganharam a bolsa. Por isso sabemos quem concluiria, até entre os recusados.
+
+::: {.callout-note appearance="simple"}
+**Na vida real, isso é raro.** Quem é recusado não pode mostrar que conseguiria.
+:::
+
+::: {.legenda-figura}
+Caso, pessoas e dados fictícios, criados para a disciplina.
+:::
+
+## Prepare o ambiente
+
+1. Abra a página da **aula 14** no site e clique em **Abrir no Colab**.
+2. Clique na primeira célula de código e aperte **Shift+Enter**.
+3. Se aparecer um aviso sobre a origem do notebook, escolha **Executar assim mesmo**.
+
+| Passo | O que fazer | Tempo |
+|:-----:|:-----------------------------------------------------|:------:|
+| 0 e 1 | Abrir a tabela e contar os aprovados | 8 min |
+| 2 e 3 | Medir os erros: o argumento de cada lado | 10 min |
+| 4 | Mudar a nota de corte de cada turno | 12 min |
+| 5 | Ver se dá para ter tudo | 5 min |
+
+**Em duplas**, num computador só. O código está pronto.
+
+## Antes do código: conte as bolinhas
+
+![](bolinhas.svg){fig-alt="Cada bolinha vale cinco pessoas. Diurno: 24 aprovadas, das quais 18 concluíram; 16 recusadas, das quais 6 concluíram. Noturno: 12 aprovadas, das quais 9 concluíram; 28 recusadas, das quais 7 concluíram." width="100%" .nostretch}
+
+**Em duplas (4 min), em cada turno:** que parte das bolinhas foi **aprovada**? Das **cheias**, que parte foi recusada? Das **aprovadas**, que parte é cheia?
+
+::: {.legenda-figura}
+Cada bolinha vale cinco pessoas. São os mesmos dados fictícios do laboratório.
+:::
+
+## Passos 1 a 3 · Três medidas, dois lados
+
+| A pergunta | Diurno | Noturno | Quem usa |
+|:------------------------------------------------|:------:|:-------:|:---------------|
+| Quantos foram **aprovados**? | 60% | **30%** | Os alunos |
+| Dos que **concluíram**, quantos seriam barrados? | 25% | **44%** | Os alunos |
+| Dos **aprovados**, quantos concluíram? | 75% | 75% | A empresa |
+
+- É a mesma discussão do COMPAS: cada lado escolheu **a medida que lhe convém**.
+- “O sistema é justo” é uma frase **incompleta**. Falta dizer: justo **segundo qual medida**?
+
+**Para discutir:** você é do noturno, concluiria o projeto e foi barrado. O empate da última linha **consola** você?
+
+## Passo 4 · Mexa na nota de corte {.codigo-compacto}
+
+```python
+medir(60, 60)   # corte do diurno, corte do noturno
+```
+
+**Sua vez (12 min).** Deixe o diurno em 60 e mude **só o noturno**.
+
+1. Que corte dá aos dois turnos a mesma parte de **aprovados**?
+2. Que corte **barra** a mesma parte dos que concluíram?
+3. O que acontece com a **terceira** medida em cada caso?
+
+**Anotem os três cortes.** Depois, a dupla escolhe **um** para recomendar à faculdade.
+
+::: {.callout-tip appearance="simple"}
+Comece de 5 em 5 pontos. A resposta das duas primeiras perguntas é um número redondo.
+:::
+
+## O que cada corte iguala
+
+| Corte do noturno | Aprovados | Barrados entre os que concluíram | Concluíram entre os aprovados |
+|:----------------|:----------:|:--------------------:|:--------------------:|
+| **60** | 60% e 30% | 25% e 44% | **75% e 75%** |
+| **50** | 60% e 45% | **25% e 25%** | 75% e 67% |
+| **40** | **60% e 60%** | 25% e 12% | 75% e 58% |
+
+- Cada corte iguala **uma** medida e desiguala as outras.
+- Baixar o corte também **custa**: passa de 180 para 210 ou 240 bolsas, e mais gente não conclui.
+
+**Mão levantada:** qual corte a sua dupla recomenda? **Por quê?**
+
+::: {.legenda-figura}
+Em cada par, o primeiro número é do diurno, com corte 60, e o segundo é do noturno. Dados fictícios.
+:::
+
+# Por que não dá para ter tudo {background-color="#08292a"}
+
+## Três ideias de justiça
+
+| A ideia | O que iguala | Combina com quem pensa que… |
+|:---------------------------|:---------------------------|:-----------------------------------|
+| **Aprovação igual** | A parte de aprovados | A diferença entre os grupos vem de uma **injustiça anterior** |
+| **Oportunidade igual** | O erro contra quem **conseguiria** | Quem tem capacidade merece a **mesma chance** |
+| **Nota com o mesmo sentido** | O acerto entre os aprovados | A nota deve valer o mesmo **para todos** |
+
+A conta mostra **o preço** de cada uma. Ela não diz **qual escolher**.
+
+**Para discutir:** que lente da aula 2 está mais perto de cada linha?
+
+::: {.legenda-figura}
+Em inglês: *statistical parity*, *equal opportunity* (HARDT, M.; PRICE, E.; SREBRO, N., 2016) e *predictive parity*. A terceira coluna é uma leitura minha.
+:::
+
+## Não é falta de esforço
+
+**Passo 5:** em mais de 2 mil pares de cortes, **nenhum** aproximou as três medidas aprovando ao menos um quarto de cada turno.
+
+**O motivo:** no diurno, **60%** concluíram. No noturno, **40%**.
+
+- Com taxas **diferentes** e um sistema que erra às vezes, as três medidas não ficam **iguais** ao mesmo tempo. Isso foi **demonstrado** em 2016 e 2017.
+- Dá para **chegar perto** barrando quase todo mundo. Tratar todos igualmente mal é justiça?
+
+Alguém precisa **escolher**, e dizer o que escolheu.
+
+::: {.legenda-figura}
+Fontes: KLEINBERG, J.; MULLAINATHAN, S.; RAGHAVAN, M. Inherent Trade-Offs in the Fair Determination of Risk Scores, 2016; CHOULDECHOVA, A. Fair prediction with disparate impact, 2017. As medidas deles são parecidas com as nossas.
+:::
+
+## A pergunta que a tabela não faz
+
+**Por que** menos alunos do noturno concluíram? As reuniões eram às **15h**, e muitos trabalham.
+
+| O que mudar | O que acontece |
+|:------------------------|:-----------------------------------------------------------|
+| **A nota de corte** | Mais gente entra, e parte não conclui |
+| **O horário da reunião** | Mais gente **consegue concluir**, e a diferença diminui |
+
+- O sistema culpou **as pessoas**. O problema era, em parte, do **projeto**.
+- A solução justa pode estar **fora** do algoritmo.
+
+**Para discutir:** no caso do COMPAS, o que seria o equivalente a “mudar o horário”?
+
+::: {.legenda-figura}
+O horário das reuniões é parte do caso fictício.
+:::
+
+## Atividade: a reunião da bolsa
+
+**Em grupos de quatro (12 min).** Cada pessoa assume um papel e defende **uma** solução:
+
+| Papel | O que a preocupa |
+|:-----------------------------|:---------------------------------------------------|
+| **Aluna do noturno** | Concluiria, e foi barrada com 55 pontos |
+| **Aluno do diurno** | Teme perder a bolsa se o corte dele subir |
+| **Diretora** | Só há dinheiro para **180** bolsas |
+| **Cientista de dados** | Precisa escrever a regra e **explicá-la** a todos |
+
+O grupo decide: que **medida** igualar, que **corte** usar e o que mudar **fora** do sistema. **Leiam a decisão** em até três frases. Quem **perde** com ela?
+
+::: {.legenda-figura}
+Papéis fictícios. Se quiserem testar um par de cortes, usem a função `medir` do laboratório.
+:::
+
+## O que uma boa decisão tem
+
+| Em vez de… | Prefira… |
+|:----------------------------------|:-------------------------------------------------------|
+| “O sistema é justo.” | “Igualamos a chance de quem **conseguiria** concluir.” |
+| “Os dados mandaram.” | “**Escolhemos** esta medida porque…” |
+| “Não há como agradar a todos.” | “Quem perde é…, e por isso oferecemos…” |
+| “Vamos acompanhar.” | “Em um ano, a direção **publica** as três medidas por turno.” |
+
+**Repare:** a última linha é um compromisso que alguém de fora pode **cobrar**. Lembre a aula 4.
+
+::: {.legenda-figura}
+Frases fictícias, escritas para a disciplina.
+:::
+
+# Aconteceu aqui: o que falta medir {background-color="#08292a"}
+
+## Um número que pede cuidado
+
+**Brasil, 2019.** Foram **151** presos com ajuda do reconhecimento facial.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+90,5%
+:::
+eram **negras**, entre as que tinham essa informação.
+:::
+::: {.column width="66%"}
+**Isso prova que a câmera erra mais com negros?** Sozinho, não. Falta saber:
+
+- quantas prisões foram **engano**;
+- quem **passa** pelas câmeras;
+- quem está na **lista** de procurados.
+:::
+::::
+
+**Mas também não mostra que está tudo bem.** O viés pode estar na câmera, na lista ou no lugar.
+
+::: {.legenda-figura}
+Fonte: Rede de Observatórios da Segurança, em *The Intercept Brasil*, 21/11/2019. Março a outubro, cinco estados.
+:::
+
+## Ninguém publica o erro
+
+Em **2025**, um estudo perguntou aos estados como usam o reconhecimento facial na segurança.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+0
+:::
+dos estados que responderam publica relatórios sobre **erros**.
+:::
+::: {.column width="66%"}
+- Havia **376** projetos, que podem alcançar **40%** da população.
+- O estudo reuniu **24** casos de falha, desde 2019.
+- Falta a taxa de erro **por grupo**.
+:::
+::::
+
+**Para discutir:** quem deveria ser **obrigado** a medir e a publicar?
+
+::: {.legenda-figura}
+Fontes: CESeC e DPU, *Mapeando a Vigilância Biométrica*, 2025; Agência Brasil, maio 2025.
+:::
+
+## Dá para melhorar
+
+Na **Unifesp**, modelos de saúde foram treinados para **acertar** e, ao mesmo tempo, tratar os grupos de modo parecido.
+
+- Em dados de **arritmia**, a diferença entre homens e mulheres caiu **78%**.
+- Em dados de **diabetes**, a diferença por etnia caiu mais da metade, **sem piora** visível no acerto.
+- **Limite:** os modelos eram simples, e os pacientes, poucos.
+
+**Isso contraria o que vimos?** Não. Dá para **reduzir** muito uma diferença. O que não dá é zerar **todas** ao mesmo tempo.
+
+::: {.legenda-figura}
+Fonte: Agência FAPESP, 26/01/2026, sobre artigo de Maira Fatoretto, Lilian Berton e outros em *Applied Soft Computing*. A diferença citada é na parte de casos positivos que o modelo aponta em cada grupo.
+:::
+
+## Prever o crime no Brasil?
+
+O projeto do marco legal da IA, na versão da Câmara, **proíbe** avaliar o risco de crime ou reincidência por **características pessoais**, para fins penais.
+
+:::: {.columns}
+::: {.column width="50%"}
+**“Deve ser proibido.”**
+
+Ninguém deve perder a liberdade pelo que gente **parecida** fez.
+:::
+::: {.column width="50%"}
+**“Pode, com regras.”**
+
+O juiz também erra. O programa, ao menos, dá para **auditar**.
+:::
+::::
+
+**Em duplas (5 min):** com quem vocês concordam? Mudaria se o erro caísse **igualmente** sobre todos?
+
+::: {.legenda-figura}
+Fonte: Congresso em Foco, dez. 2026, sobre o PL 2338/2023. É um projeto, e não uma lei: a votação ficou para fevereiro de 2027.
+:::
+
+## Quatro perguntas para qualquer sistema
+
+1. Quem **falta** nos dados?
+2. O que o sistema prevê é o que **importa**, ou um substituto?
+3. Que **erro** dói mais, e em que **grupo** ele cai?
+4. Que **medida** de justiça foi escolhida, e **por quem**?
+
+**Reúnam o grupo do seminário (5 min):** quais vocês já sabem responder sobre o sistema de vocês? Para quais **não há** informação pública?
+
+::: {.callout-tip appearance="simple"}
+**“Procuramos e não encontramos” é um resultado.** Digam onde procuraram.
+:::
+
+## O que fica de hoje
+
+- A média **esconde**: meça o erro **por grupo**.
+- O viés entra por quem **falta**, pelo que se **mede** e pelo que se **repete**.
+- Há várias medidas de justiça, e elas entram em **conflito** quando os grupos têm taxas diferentes.
+- A conta mostra o preço. **Escolher** é tarefa de pessoas, que precisam explicar a escolha.
+- Às vezes, a solução está **fora** do algoritmo.
+
+**Na próxima aula (Seg 29/11):** o algoritmo que escolhe quem é contratado, manda no trabalho e gasta energia e água.
+
+## Para casa
+
+No mínimo **1h40**, até 28/11, com o grupo do seminário:
+
+- **Montar os slides** da sua parte (1h10).
+- **Juntar os slides** do grupo e revisar a sequência (30 min).
+
+::: {.callout-tip appearance="simple"}
+Ao juntar as partes, leiam **só os títulos**, em ordem. Eles contam a história sozinhos? Se não contam, mudem os títulos antes de mexer no resto.
+:::
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>

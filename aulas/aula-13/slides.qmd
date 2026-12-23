@@ -1,0 +1,518 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 13 · Quem responde quando a IA erra?"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Quem responde quando a IA erra? {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 13
+:::
+
+## Roteiro da aula
+
+- O carro que não freou
+- O que quer dizer “responder”
+- Na LGPD: controlador, operador e a conta do dano
+- Aconteceu aqui: confundida duas vezes na mesma noite
+- O marco legal da IA, que ainda é um projeto
+- Quem responde no sistema do seu seminário
+
+## Para começar
+
+**Do exercício 3, com a mão levantada:** quem achou uma afirmação **incorreta**? E uma **não verificável**?
+
+**E o caso da aula 12?** Um carro sem motorista mata uma pessoa. Quem responde? **Anote uma:**
+
+1. A empresa que fez o carro
+2. A pessoa que estava dentro dele
+3. Quem programou
+4. O governo que autorizou o teste
+5. Ninguém: foi um acidente
+
+# O carro que não freou {background-color="#08292a"}
+
+## Tempe, 18 de março de 2018
+
+**Arizona, Estados Unidos.** Um carro de teste da Uber dirige sozinho à noite. No banco do motorista vai uma **operadora**, contratada para assumir se algo der errado.
+
+- **Elaine Herzberg**, de 49 anos, atravessa a avenida empurrando uma bicicleta, fora da faixa.
+- O carro vem a cerca de **70 km/h** e não freia a tempo. Ela morre.
+- A operadora olhava para o **celular** dela, segundo a investigação.
+
+Foi a primeira morte de uma pedestre num teste desse tipo.
+
+**Para discutir:** com o que você sabe até aqui, de quem é a culpa?
+
+::: {.legenda-figura}
+Fonte: NTSB, relatório HAR-19/03, 2019. A NTSB é a agência que investiga acidentes de transporte nos Estados Unidos.
+:::
+
+## O que o sistema viu
+
+![](linha-do-tempo.svg){fig-alt="Linha do tempo até a batida. A 5,6 segundos, o sistema vê um veículo. De 4,2 a 2,7 segundos, muda várias vezes entre veículo e outra coisa. A 2,6 segundos, uma bicicleta. A 1,2 segundo, bicicleta no caminho, e o carro não freia sozinho. A 0,02 segundo, a operadora vira o volante." width="100%" .nostretch}
+
+- O sistema a **detectou**, mas nunca a reconheceu como **pedestre**.
+- O projeto **não previa** pessoas atravessando fora da faixa.
+- A freada de emergência do carro estava **desligada**: a empresa contava com a operadora.
+
+::: {.legenda-figura}
+Tempo até a batida. Fonte: NTSB, HAR-19/03, 2019. Resumo meu.
+:::
+
+## Atividade: reparta a responsabilidade
+
+**Em grupos de três ou quatro (8 min).** Distribuam **100 pontos** de responsabilidade moral:
+
+| Quem | O que fez ou deixou de fazer | Pontos |
+|:------------------|:------------------------------------------------------|:-----:|
+| **A operadora** | Olhava para o celular | ? |
+| **A empresa** | Trocou dois operadores por um e desligou a freada do carro | ? |
+| **Quem programou** | Não previu a travessia fora da faixa | ? |
+| **O estado** | Fiscalizava pouco os testes | ? |
+| **A pedestre** | Atravessou fora da faixa | ? |
+
+**Depois:** que **fato novo** faria vocês mudarem os pontos?
+
+::: {.legenda-figura}
+Fatos: NTSB, HAR-19/03, 2019. A divisão em pontos é um exercício, e não uma regra da lei.
+:::
+
+## O que aconteceu com cada um
+
+| Quem | O desfecho |
+|:------------------|:-----------------------------------------------------------|
+| **A operadora** | Declarou-se culpada de **pôr outra pessoa em perigo**. Pena: três anos em liberdade supervisionada (2023) |
+| **A empresa** | A promotoria não viu base para acusá-la de **crime** (2019). Fez um **acordo** com a família |
+| **O estado** | Citado no relatório por fiscalizar pouco |
+
+Para a investigação, a causa provável foi a distração da operadora. A empresa **contribuiu**: avaliou mal os riscos e supervisionou mal quem estava no carro.
+
+**Para discutir:** compare com os seus pontos. Quem pagou **mais** do que devia? E menos?
+
+::: {.legenda-figura}
+Fontes: NTSB, 2019; KQED, 06/03/2019; NPR, 28/07/2023. O valor do acordo não foi divulgado.
+:::
+
+## A pessoa que amortece a batida
+
+A frente de um carro **amassa** para proteger quem está dentro. Com as máquinas, há algo parecido:
+
+> A culpa cai na pessoa que estava **mais perto**, mesmo que ela controlasse **pouco**. Quem fica protegido é o sistema.
+
+- A pesquisadora Madeleine Elish chama isso de **zona de amortecimento moral**.
+- É difícil vigiar por horas uma máquina que quase nunca erra.
+
+**Para discutir:** isso **desculpa** a operadora?
+
+::: {.legenda-figura}
+Fonte: ELISH, M. C. Moral Crumple Zones. *Engaging Science, Technology, and Society*, v. 5, 2019. O destaque é um resumo meu.
+:::
+
+## Outro carro, outra resposta
+
+**Flórida, 2019.** Com o piloto automático ligado, o motorista de um Tesla se abaixa para pegar o celular. O carro atravessa um cruzamento e mata **Naibel Benavides Leon**.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+67 | 33
+:::
+% da culpa: do **motorista** e da **Tesla** (júri, 2025).
+:::
+::: {.column width="66%"}
+- O júri viu **defeito** no projeto e falta de **aviso** sobre os limites.
+- A Tesla foi condenada a pagar **243 milhões de dólares** e **recorreu**.
+:::
+::::
+
+**Para discutir:** o **nome** “piloto automático” aumenta a parte da empresa?
+
+::: {.legenda-figura}
+Fontes: Reyes Law, sobre *Benavides v. Tesla*; Mass Arbitration, nov. 2026. O recurso ainda não tinha sido julgado em dez. 2026.
+:::
+
+## E o dilema do bonde?
+
+Pela internet, pesquisadores perguntaram quem o carro deve salvar quando **não dá** para salvar todos. Foram quase **40 milhões** de decisões.
+
+- **Em geral:** pessoas antes de animais, muitos antes de poucos, jovens antes de idosos. A força disso muda conforme a região.
+
+- **Em Tempe**, não havia dilema. O carro só precisava **reconhecer uma pessoa** e frear.
+
+**Para discutir:** a opinião da maioria deve virar **regra** do carro? E antes disso: **queremos** máquinas que tomem decisões morais?
+
+::: {.legenda-figura}
+Fontes: AWAD, E. et al. The Moral Machine experiment. *Nature*, v. 563, 2018; MIT News, 24/10/2018; a última pergunta é de WALLACH e ALLEN, *Moral Machines*, cap. 3.
+:::
+
+# O que quer dizer “responder”? {background-color="#08292a"}
+
+## Quatro jeitos de responder
+
+| Tipo | A pergunta | O que pode acontecer |
+|:-------------------|:-----------------------------------|:--------------------------------|
+| **Moral** | O que eu devia ter feito? | Desculpar-se e mudar |
+| **Civil** | Quem paga o prejuízo? | **Indenização** à vítima |
+| **Penal** | Alguém cometeu um crime? | Pena, como a prisão |
+| **Administrativa** | Alguém descumpriu uma regra? | Multa ou proibição |
+
+- Um mesmo caso pode ter **os quatro**. Em Tempe, a empresa não respondeu por **crime**, mas fez um acordo com a família.
+- **Uma máquina** não paga, não é presa e não se arrepende.
+
+::: {.legenda-figura}
+Quadro meu, simplificado.
+:::
+
+## Precisa ter culpa?
+
+| | **Com culpa** | **Sem precisar de culpa** |
+|:--------------|:-------------------------------|:---------------------------------|
+| **Como é** | A vítima mostra que alguém foi descuidado | Basta mostrar o **dano** e a ligação com a atividade |
+| **Quando** | É a regra geral | Consumo, serviço público, atividade de risco |
+| **Exemplo** | O vizinho que quebrou a sua janela | O celular que explodiu na sua mão |
+
+**Por que dispensar a culpa?** Quem **ganha** com a atividade e pode **evitar** o risco paga por ele. E a vítima quase nunca consegue provar o que houve lá dentro.
+
+**Para discutir:** a IA deveria ficar em qual coluna?
+
+::: {.legenda-figura}
+Fontes: Código Civil, arts. 186 e 927; Código de Defesa do Consumidor, arts. 12 e 14; Constituição, art. 37, § 6º. Quadro simplificado. Os juristas chamam as duas de responsabilidade subjetiva e objetiva.
+:::
+
+## “Foi o *chatbot*”
+
+**Canadá, 2022.** O *chatbot* da Air Canada disse a Jake Moffatt que ele podia pedir **depois** da viagem o desconto por luto. Era falso, e a empresa negou.
+
+**A defesa, segundo o tribunal:** o *chatbot* seria “uma entidade legal separada, **responsável pelos próprios atos**”.
+
+- **Em 2024**, o tribunal discordou: a empresa responde por **tudo** o que está no site dela.
+- Ela teve de pagar **812 dólares canadenses**, com as taxas.
+
+**Para discutir:** outra página trazia a regra certa. Isso muda algo?
+
+::: {.legenda-figura}
+Fontes: *Moffatt v. Air Canada*, 2024 BCCRT 149; CBS News, 19/02/2024. Tradução minha.
+:::
+
+## E quando ninguém podia prever?
+
+Um sistema que **aprende** pode fazer algo que nem o fabricante previa. Em 2004, o filósofo Andreas Matthias chamou isso de **lacuna de responsabilidade**.
+
+:::: {.columns}
+::: {.column width="50%"}
+**“A lacuna existe.”**
+
+Não é justo culpar alguém pelo que não podia prever nem controlar.
+:::
+::: {.column width="50%"}
+**“A lacuna é uma escolha.”**
+
+Quem põe na rua um sistema imprevisível **escolheu** correr esse risco.
+:::
+::::
+
+**Vote com a mão:** de que lado você está? Repare que, nos casos de hoje, alguém **podia** ter previsto: pessoas atravessam fora da faixa.
+
+::: {.legenda-figura}
+Fonte: MATTHIAS, A. The responsibility gap. *Ethics and Information Technology*, v. 6, 2004. A segunda posição é uma formulação minha de uma crítica comum.
+:::
+
+# Quando o dano vem dos dados {background-color="#08292a"}
+
+## Quem manda e quem executa
+
+| Na LGPD | Quem é | Exemplo |
+|:-----------------|:------------------------------------------|:-----------------------------|
+| **Controlador** | **Decide** para quê e como usar os dados | A escola que contrata o sistema |
+| **Operador** | **Trata** os dados em nome do controlador | A empresa que hospeda o sistema |
+
+- Vale **o que cada um faz**, e não o nome que está no contrato.
+- O **funcionário** que segue ordens não é o operador: ele age pela empresa.
+- Se o operador usa os dados para um fim **próprio**, vira controlador nesse uso.
+
+::: {.legenda-figura}
+Fontes: LGPD, art. 5º, VI e VII; ANPD, *Guia orientativo para definições dos agentes de tratamento*. Exemplos meus.
+:::
+
+## A conta do dano, em quatro regras
+
+| A regra | Onde está |
+|:-----------------------------------------------------------------|:-------------------|
+| Quem causa dano **ao descumprir a lei** de dados deve reparar | Art. 42 |
+| O **operador** responde junto se descumprir a lei ou as ordens do controlador | Art. 42, § 1º, I |
+| O juiz **pode** passar a obrigação de provar para a empresa | Art. 42, § 2º |
+| Quem pagou tudo pode **cobrar a parte** dos outros | Art. 42, § 4º |
+
+**“Responder junto”** quer dizer que a vítima pode cobrar **o valor inteiro** de qualquer um deles. Quem deve quanto, eles resolvem entre si.
+
+**Para discutir:** por que a lei não manda a vítima descobrir antes de quem foi a falha?
+
+::: {.legenda-figura}
+Fonte: LGPD, art. 42. Resumo meu. Nas relações de consumo, vale também o Código de Defesa do Consumidor (art. 45).
+:::
+
+## Quando a empresa não paga
+
+Ela precisa **provar** uma destas três coisas (art. 43):
+
+1. **Não foi ela** quem tratou os dados.
+2. Tratou, mas **não descumpriu** a lei.
+3. A culpa foi **só** da vítima ou de um terceiro.
+
+**“Fomos invadidos por um *hacker*”** resolve? Não sozinho. Se faltou a **segurança** que a lei exige, quem deixou de proteger os dados responde (art. 44).
+
+**E se houver vazamento com risco sério?** A empresa avisa **você** e a ANPD, em regra em **três dias úteis**.
+
+::: {.legenda-figura}
+Fontes: LGPD, arts. 43, 44, 46 e 48; ANPD, Resolução nº 15/2024, conforme Mattos Filho.
+:::
+
+## Preciso provar que sofri?
+
+Uma empresa de crédito oferece os seus dados a terceiros sem avisar. Em **2025**, o STJ deu **duas respostas**:
+
+:::: {.columns}
+::: {.column width="50%"}
+**Terceira Turma (setembro)**
+
+O dano é **presumido**: basta mostrar a divulgação indevida.
+:::
+::: {.column width="50%"}
+**Quarta Turma (novembro)**
+
+Para dados comuns, é preciso **provar** o repasse e o abalo.
+:::
+::::
+
+O tribunal vai fixar **uma regra só** (Tema 1.404). Até outubro de 2026, não tinha julgado.
+
+**Para discutir:** como alguém provaria que **sofreu** com um dado repassado?
+
+::: {.legenda-figura}
+Fontes: STJ, REsp 2.201.694, notícia de 05/09/2025; REsp 2.221.650, conforme Migalhas, 26/11/2025; Machado Meyer, atualizado em out. 2026.
+:::
+
+## Atividade: quem responde?
+
+**Em duplas (8 min).** Quem decidiu? Quem executou? Quem responde?
+
+1. A empresa Nuvem guarda as notas de uma escola com uma senha fraca, e elas vazam.
+2. A Nuvem usa as notas para vender cursos, sem a escola saber.
+3. Um aluno **conta a senha** a um colega, que espalha as notas dele.
+4. A escola manda publicar as notas **com nome** na internet. A Nuvem sabe que é ilegal e obedece.
+
+**Para pensar:** em qual caso a escola responderia **sem ter feito nada** de errado?
+
+::: {.legenda-figura}
+Situações e empresa fictícias, criadas para a disciplina.
+:::
+
+## O que cada caso pode mostrar
+
+| Caso | Leitura possível |
+|:-------------------|:------------------------------------------------------------|
+| 1. Senha fraca | A Nuvem é operadora e falhou na segurança: responde. A escola também pode responder, se não cobrou proteção |
+| 2. Venda de cursos | Nesse uso, a Nuvem **decidiu**: age como controladora |
+| 3. Senha contada | A escola pode provar que a culpa foi **só** da vítima e do colega |
+| 4. Notas expostas | As duas: a escola mandou, e a Nuvem descumpriu a lei. **Obedecer não basta** |
+
+**Sobre a última pergunta:** depende da lei usada. Se for relação de **consumo**, a vítima não precisa provar culpa.
+
+::: {.legenda-figura}
+Leituras minhas, para comparar com as das duplas. Um juiz olharia o contrato e as provas.
+:::
+
+# Aconteceu aqui: a pessoa errada {background-color="#08292a"}
+
+## Confundida duas vezes
+
+**Aracaju, novembro de 2023.** Uma mulher vai ao Pré-Caju, uma festa de rua. Câmeras com **reconhecimento facial** procuram foragidos.
+
+- **Primeira vez:** policiais veem o documento e a liberam.
+- **Horas depois:** o sistema a aponta **de novo**. Ela é algemada na frente de todos e levada. Só então descobrem o erro.
+
+A policial responsável **notou diferenças** entre a foto e o rosto. Seguiu porque o protocolo mandava levar **qualquer pessoa** apontada.
+
+**Para discutir:** quem errou: a máquina, a policial ou o protocolo?
+
+::: {.legenda-figura}
+Fontes: *CartaCapital*, 12/05/2026; *Fan F1*, 08/05/2026. Omiti o nome dela, que está nas reportagens.
+:::
+
+## O que a Justiça decidiu
+
+**Maio de 2026.** O juiz condenou os dois governos a pagar **120 mil reais**.
+
+| Quem | Por quê | Valor |
+|:--------------------|:----------------------------------------------|:-----------:|
+| **Estado de Sergipe** | A abordagem humilhante | R$ 80 mil |
+| **Município de Aracaju** | Operava o sistema **sem se preparar para o erro** | R$ 40 mil |
+
+- **A defesa do estado:** a ferramenta trabalha com **probabilidades**, sujeita a falsos alarmes.
+
+**Para discutir:** “a ferramenta erra às vezes” **diminui** ou **aumenta** a responsabilidade de quem a usa?
+
+::: {.legenda-figura}
+Fontes: *CartaCapital*, 12/05/2026; *Fan F1*, 08/05/2026. Cabia recurso. A LGPD, em regra, não se aplica à segurança pública (art. 4º, III).
+:::
+
+## Atividade: onde dava para parar?
+
+**Em grupos (8 min).** Entre a compra do sistema e a algema, houve decisões:
+
+| A decisão | Quem decidiu? | O que teria evitado o dano? |
+|:-----------------------------------------------|:-----------:|:---------------------:|
+| 1. Comprar o sistema | ? | ? |
+| 2. Definir a semelhança que dispara o alarme | ? | ? |
+| 3. Escrever o protocolo | ? | ? |
+| 4. Não registrar o primeiro erro | ? | ? |
+| 5. Algemar antes de conferir | ? | ? |
+
+**Escolham a mais importante** e proponham **uma regra** para ela.
+
+::: {.legenda-figura}
+A lista é minha, a partir das reportagens. Parte é suposição: elas não dizem se o primeiro erro foi registrado.
+:::
+
+# O marco legal da IA {background-color="#08292a"}
+
+## Um projeto que ainda não é lei
+
+| Quando | O que aconteceu com o PL 2338/2023 |
+|:------------------|:-------------------------------------------------------|
+| **Dez. 2024** | O Senado aprovou um texto |
+| **16/12/2026** | A Câmara aprovou a **urgência**, e o relator mudou o texto |
+| **21/12/2026** | A votação ficou para **fevereiro de 2027** |
+
+- Se a Câmara mudar o texto, ele **volta ao Senado**. Só depois vai ao presidente.
+- Enquanto isso, **já existem leis**: Código Civil, Código de Defesa do Consumidor, LGPD.
+
+::: {.callout-important appearance="simple"}
+**Confira antes de citar no seminário.** Este slide retrata dezembro de 2026. É um bom uso do que você aprendeu no exercício 3.
+:::
+
+::: {.legenda-figura}
+Fontes: TozziniFreire, dez. 2026; Administradores, 22/12/2026.
+:::
+
+## O que o projeto prevê
+
+| Tema | No texto em discussão na Câmara |
+|:-------------------|:------------------------------------------------------------|
+| **Risco** | Quanto maior o risco, mais deveres. Alguns usos são **proibidos** |
+| **Alto risco** | Inclui escolher candidatos a emprego, apoiar diagnósticos e dirigir carros em certas condições |
+| **Direitos** | Explicação, contestação e revisão **humana**, no alto risco |
+| **Dano** | Remete ao Código de Defesa do Consumidor e ao Código Civil |
+| **Multa** | Até 2% do faturamento do grupo |
+
+**Repare:** sobre quem paga, o projeto **não cria** uma regra nova. A primeira versão, de 2023, dispensava a prova de culpa nos sistemas de alto risco. Isso **saiu**.
+
+::: {.legenda-figura}
+Fontes: Congresso em Foco e *Exame*, dez. 2026; Cescon Barrieu, comparativo dos textos; IA Wiki, sobre a versão de 2023. Resumo meu, a partir dessas análises.
+:::
+
+## E o carro sem motorista no Brasil?
+
+- **Hoje:** todo carro precisa de um **motorista habilitado**.
+- **Em discussão:** o PL 1317/2023 cria regras para testes, com **seguro**. Se houver acidente, o texto de 2023 divide assim:
+
+| Situação | Quem responde |
+|:-----------------------------------------------|:-------------------------------|
+| Em geral | Fabricante, dono ou os dois |
+| Descuido ao programar ou manter | Só quem foi descuidado |
+
+**Para discutir:** você está num táxi sem motorista, dormindo. Ele bate. Você responde por **alguma coisa**?
+
+::: {.legenda-figura}
+Fontes: Agência Câmara, 09/10/2023; Canaltech, 25/10/2025. O projeto passou por uma comissão em 2025 e ainda tramita. O texto pode ter mudado.
+:::
+
+## Atividade: você escreve a lei
+
+A turma é o Congresso. Uma IA de alto risco causa um dano. **A vítima precisa provar a culpa da empresa?**
+
+**Metade da sala defende cada lado (10 min).** Deem **dois argumentos**, com casos de hoje.
+
+:::: {.columns}
+::: {.column width="50%"}
+**“Não precisa.”**
+
+Como a pedestre vai provar o que houve dentro do sistema?
+:::
+::: {.column width="50%"}
+**“Precisa.”**
+
+Uma empresa pequena e cuidadosa pagaria por um erro que ninguém podia prever?
+:::
+::::
+
+**Para fechar:** escrevam **um artigo** de lei, numa frase, que a maioria aceitaria.
+
+# Antes que alguém se machuque {background-color="#08292a"}
+
+## Quem responde? Decida antes
+
+| A pergunta | O sinal de alerta |
+|:------------------------------------------------|:---------------------------------------|
+| Quem **decide** usar o sistema? | “Foi uma decisão da equipe” |
+| Quem pode **desligar**? | Ninguém sabe onde fica o botão |
+| Onde ficam **registrados** os erros? | O primeiro erro não impede o segundo |
+| A quem a pessoa afetada **recorre**? | Um *chatbot* que não passa a ninguém |
+| Quem **paga**, se der errado? | “Está no contrato”, e ninguém leu |
+
+**E você, que programa?** Registre os limites que conhece e avise **por escrito**. Isso protege os outros e também você, para não virar a zona de amortecimento.
+
+::: {.legenda-figura}
+Lista minha, a partir dos casos de hoje.
+:::
+
+## Atividade: e no seminário de vocês?
+
+**Reúnam o grupo do seminário (10 min).** A quinta pergunta do trabalho é: **quem responde se o sistema errar?** Comecem a resposta agora:
+
+1. Descrevam **um erro** possível, com uma pessoa prejudicada.
+2. Quem é o **controlador**? Há um **operador**? O que falta descobrir?
+3. É responsabilidade moral, civil, penal ou administrativa?
+4. Quem corre o risco de ser a **zona de amortecimento**?
+
+**Saiam com** uma frase: “Se o sistema errar assim, deve responder…, **porque**…”
+
+## O que fica de hoje
+
+- A IA não responde. **Pessoas e organizações** respondem.
+- Cuidado com a culpa que cai só em quem estava **mais perto**.
+- Na LGPD, controlador e operador podem responder **juntos**.
+- “A ferramenta erra às vezes” é motivo para se **preparar**.
+- O marco legal da IA ainda é um **projeto**. As leis que já existem valem para a IA.
+
+**Na próxima aula (Seg 22/11):** e quando o erro cai **mais num grupo** do que em outro? Laboratório no Colab: tragam o computador, um por dupla.
+
+## Para casa
+
+No mínimo **1h40**, até 21/11, com o grupo do seminário:
+
+- **Dividir as partes** entre os integrantes (30 min).
+- **Escrever o roteiro** da sua parte (1h10).
+
+::: {.callout-tip appearance="simple"}
+Um roteiro não é o texto da fala. Para cada slide, escreva **a ideia** em uma frase, **a fonte** e **o tempo** que ela vai levar.
+:::
+
+## Dúvidas? {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
