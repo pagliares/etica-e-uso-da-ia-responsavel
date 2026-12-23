@@ -3,12 +3,202 @@ title: "4.1 Usar IA generativa com responsabilidade"
 subtitle: "Capítulo 4 · Dados pessoais e responsabilidades"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [12](../aulas/aula-12/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [12](../aulas/aula-12/index.qmd).
 
-## O que vem nesta seção
+Um trabalhador morreu numa queda, e a família pediu indenização à empresa. Para se defender, a empresa citou decisões anteriores do Tribunal Superior do Trabalho. Era um texto bem escrito, com nomes de ministros, datas e números.
 
-- Por que a IA inventa
-- Verificar antes de confiar
-- De quem é o texto
-- O que não colar num *prompt*
-- Declarar o uso
+Os ministros foram procurar as decisões. Algumas não existiam. Outras tinham os dados alterados. Uma delas levava a assinatura de um ministro já aposentado na data em que a teria escrito.
+
+O tribunal apontou possível uso de inteligência artificial. Em março de 2026, a imprensa noticiou a multa, para a empresa e para o advogado.
+
+Quem errou: a ferramenta que inventou ou a pessoa que assinou?
+
+## Por que ela inventa
+
+Um modelo de linguagem calcula que palavras combinam com as anteriores. Ele sempre tem uma continuação, saiba ou não a resposta:
+
+![Quando não há uma resposta conhecida, sobram muitas que soam bem.](figuras/4-1-proxima-palavra.svg){fig-alt="Duas frases para completar. Em A capital de Minas Gerais é, Belo Horizonte tem 96 por cento. Em O TCC de Ana Souza, de 2019, é, muitos títulos têm chances pequenas e parecidas." width="98%"}
+
+As porcentagens, os títulos e a pessoa são fictícios. O desenho também simplifica: o modelo trabalha com pedaços de palavras, e muitas ferramentas hoje consultam a internet.
+
+Do lado direito, qualquer título serve. E o tom da resposta é tão seguro quanto o do lado esquerdo. Uma resposta inventada com esse tom costuma ser chamada de **alucinação**.
+
+Por que o modelo não diz simplesmente “não sei”? A OpenAI, que faz o ChatGPT, compara o problema a uma prova em que chutar pode dar ponto e deixar em branco dá zero. Se os modelos são avaliados assim, aprendem a chutar. A empresa mostrou o resultado de dois deles num teste de perguntas factuais:
+
+| | Acertou | Errou | “Não sei” |
+|---|:-:|:-:|:-:|
+| Modelo mais antigo | 24% | 75% | 1% |
+| Modelo mais novo | 22% | 26% | 52% |
+
+: {tbl-colwidths="[40,20,20,20]"}
+
+O antigo acerta um pouco mais. Também erra quase três vezes mais. Qual dos dois você preferiria como médico?
+
+## Quatro jeitos de errar
+
+Em 2025, jornalistas de 18 países avaliaram mais de 3 mil respostas de quatro assistentes sobre notícias. Em **45%** delas havia pelo menos um problema grave. O mais comum estava na **fonte**: faltava, estava errada ou não dizia aquilo. É um retrato daquele ano, e as ferramentas mudam depressa. Os tipos de erro mudam menos:
+
+| O erro | Exemplo | Como pegar |
+|---|---|---|
+| **Inventou** | Um livro que não existe | Procure no catálogo ou na editora |
+| **Envelheceu** | Uma lei que já mudou | Veja a data e o texto em vigor |
+| **A fonte não diz isso** | O *link* existe, mas trata de outra coisa | Abra e leia o trecho |
+| **Deixou de fora** | Só conta um lado da disputa | Pergunte: quem discordaria? |
+
+: {tbl-colwidths="[27,37,36]"}
+
+O quarto é o mais difícil. Tudo o que está escrito é verdade, e mesmo assim engana.
+
+## Verificar antes de confiar
+
+Verificar é um trabalho com método, e não uma desconfiança geral. São cinco passos:
+
+1. **Separe** a resposta em afirmações. Uma frase pode ter três.
+2. **Escolha** as que importam: números, datas, nomes, leis, citações.
+3. **Vá à fonte**, fora da ferramenta: a lei, o livro, o artigo, o site oficial.
+4. **Leia o trecho.** Ele diz mesmo aquilo?
+5. **Decida:** correta, incorreta ou não verificável.
+
+Perguntar “tem certeza?” à própria IA não é verificar. Ela pode confirmar um erro ou desistir de um acerto.
+
+Vamos treinar com uma resposta fictícia, escrita no estilo de um *chatbot*:
+
+> “A LGPD foi aprovada em 2018. O artigo 20 garante que toda decisão automatizada seja revista por uma pessoa. Se você pedir a declaração completa dos seus dados, a empresa tem até 15 dias para responder. Segundo Souza e Lima (2022), 73% dos brasileiros já pediram essa revisão.”
+
+Antes de olhar a tabela, tente: qual das quatro afirmações você conferiria primeiro?
+
+| Afirmação | Onde conferir | Resultado |
+|---|---|---|
+| A lei é de 2018 | Lei nº 13.709/2018 | Correta |
+| Revisão por uma pessoa | LGPD, art. 20 | Incorreta |
+| Até 15 dias | LGPD, art. 19, II | Correta |
+| Souza e Lima, 73% | Busca pelos autores | Não verificável |
+
+: {tbl-colwidths="[33,37,30]"}
+
+A segunda engana porque **quase** é verdade. O artigo existe e trata do assunto, mas a garantia de uma pessoa foi vetada, como vimos na [seção 3.1](3-1-meus-direitos-diante-do-algoritmo.qmd). A quarta engana porque tem cara de ciência: autores, ano e número. Essa referência foi inventada para este livro.
+
+“Não verificável” também é um resultado. Se você não achou a informação em lugar nenhum, não a use.
+
+## De quem é o texto
+
+A lei brasileira de direitos autorais diz que autor é a **pessoa física** que cria a obra (Lei nº 9.610/1998, art. 11). Mas a pergunta que interessa a um estudante é mais simples: quem **responde** pelo que está escrito?
+
+As regras recentes são claras. Na educação, usar IA não transfere à tecnologia a responsabilidade pelo conteúdo. Ela continua sendo do estudante, do professor ou do pesquisador, que deve verificar e contar o que usou. Na pesquisa, o CNPq proíbe apresentar um texto de IA como se fosse de uma pessoa.
+
+Isso responde à pergunta do começo. Quem assina, responde. Ser autor é poder defender o que está escrito, inclusive quando alguém pergunta “de onde você tirou isto?”.
+
+## Ajuda ou muleta
+
+Há outro motivo para cuidado, e ele não depende de regra nenhuma. Pesquisadores acompanharam quase mil alunos do ensino médio que treinaram matemática com e sem IA. Quem treinou com um *chatbot* comum foi 48% melhor nos **exercícios**. Depois, todos fizeram uma prova sem ajuda. Aquele grupo foi **17% pior** do que os alunos que nunca tiveram acesso.
+
+Um segundo *chatbot*, preparado para ensinar em vez de responder, evitou quase toda a perda. É um estudo, numa matéria e com uma ferramenta. Mas a diferença entre os dois grupos é instrutiva: a mesma tecnologia pode poupar o esforço que ensina ou provocá-lo.
+
+Compare dois pedidos. “Resolva esta questão” entrega uma resposta. “Faça perguntas até eu descobrir onde errei” entrega um caminho. No primeiro, quem treina é a máquina.
+
+## O outro lado
+
+Lendo até aqui, alguém poderia concluir que o melhor é proibir. Seria um erro.
+
+A IA generativa ajuda quem escreve numa língua que não é a sua, quem tem dificuldade de leitura e quem não tem a quem perguntar às onze da noite. Pedir argumentos contrários à própria posição pode melhorar um trabalho. Negar isso é negar um benefício real, e a beneficência também é um princípio da [seção 1.4](1-4-principios-para-uma-ia-responsavel.qmd).
+
+A proibição também precisa de alguém que a vigie, e a ferramenta de vigiar erra. Em 2023, um estudo testou sete detectores de IA com 91 redações escritas por pessoas que não têm o inglês como língua materna. Em média, 61% foram apontadas como feitas por máquina. Com alunos americanos, os detectores quase não erravam. A amostra é pequena, e os detectores mudaram. Mesmo assim, a injustiça é séria: acusa-se justamente quem escreve de um jeito mais simples. No Brasil, desde novembro de 2026, é proibido punir um aluno **só** com base num detector.
+
+A saída não é a proibição nem o silêncio. É a transparência, e ela depende de você.
+
+## O que não colar num *prompt*
+
+O que você cola numa ferramenta sai da sua mão. Conforme a ferramenta e a configuração, a conversa pode ficar guardada e servir de treino.
+
+Em 2023, funcionários da Samsung puseram dados internos no ChatGPT, e a empresa proibiu essas ferramentas. Em 2025, cerca de 4.500 conversas com o ChatGPT apareceram no Google, algumas íntimas. As pessoas tinham marcado uma opção ao criar um *link*, sem perceber o alcance. A OpenAI retirou a opção. Nos dois casos, ninguém invadiu nada.
+
+Três perguntas ajudam antes de colar:
+
+- **De quem é isto?** Se fala de outra pessoa ou pertence à empresa, não cole, ou tire o que identifica.
+- **Ela sabe?** Se a pessoa não aceitaria ver aquilo ali, pergunte antes ou não cole.
+- **Preciso disto para ter a resposta?** Cole só o necessário.
+
+Veja um pedido fictício:
+
+> “Escreva um e-mail para a Júlia Prado, do 2º período de Ciência de Dados. Ela faltou a três reuniões porque trata uma depressão com o Dr. Nunes. Seja gentil, mas ela precisa entregar a parte dela até sexta.”
+
+A ferramenta precisa saber de quase nada disso. Compare:
+
+> “Escreva um e-mail curto e gentil para uma pessoa do meu grupo de trabalho. Ela faltou a algumas reuniões por um motivo pessoal, que eu respeito e não quero mencionar. Preciso que ela entregue a parte dela até sexta. Ofereça ajuda.”
+
+O e-mail fica tão bom quanto, e o nome entra depois, por você. Lembre a [seção 2.2](2-2-tirar-o-nome-basta.qmd): tirar só o nome não bastaria. “A única aluna de 52 anos do 2º período” continua sendo uma pessoa. A depressão é um dado sensível, e Júlia contou a você, e não à ferramenta.
+
+Sobra uma pergunta que nenhuma regra responde: este e-mail deveria mesmo ser escrito por uma IA?
+
+## Declarar o uso
+
+Declarar não é confessar. É dar ao leitor o que ele precisa para confiar. Uma boa declaração tem quatro partes:
+
+| A parte | Exemplo |
+|---|---|
+| **Que ferramenta** | “Usei o [nome e versão]…” |
+| **Para quê** | “…para sugerir argumentos contrários à minha posição.” |
+| **O que verifiquei** | “Conferi na LGPD os dois artigos citados. Um estava errado.” |
+| **O que mantive e mudei** | “Mantive um argumento e descartei dois.” |
+
+: {tbl-colwidths="[31,69]"}
+
+“Usei IA em algumas partes do trabalho” não informa quase nada. Que partes? Alguém conferiu?
+
+E um teste, que retoma a vergonha da [seção 1.2](1-2-o-que-e-etica.qmd): se você se envergonha de declarar um uso, isso já diz algo sobre ele.
+
+## Quando for no trabalho
+
+Em 2025, o governo da Austrália descobriu problemas num relatório de 237 páginas que tinha encomendado à consultoria Deloitte por 440 mil dólares australianos. Um pesquisador encontrou até 20 erros, entre eles estudos que não existem e uma frase atribuída a um juiz que nunca a escreveu. Só a versão corrigida contou que houve uso de IA generativa. A empresa aceitou devolver a última parcela. Não respondeu se os erros vieram da ferramenta.
+
+Um relatório assim passa por várias mãos. O erro da IA é bem escrito, e por isso passa fácil. A pergunta “quem revisa antes de sair?” precisa ter um nome como resposta.
+
+Uma regra de bolso serve para o trabalho e para a universidade: só entregue o que você conseguiria **explicar sem a ferramenta**. Vale também para código. Se a IA escreveu e você não entende, ainda não está pronto.
+
+## O que diz a lei
+
+- **Lei nº 9.610/1998**, art. 11: autor é pessoa física. De quem é uma obra feita quase só por IA ainda se discute.
+- **Resolução CNE/CP nº 1/2026**: usar IA não transfere a responsabilidade (art. 10, § 1º), e ninguém pode ser punido só pelo resultado de um detector (art. 41, X).
+- **Portaria CNPq nº 2.664/2026**, art. 9º: declarar a ferramenta e a finalidade, em qualquer fase da pesquisa.
+- **LGPD**: o nome, a saúde e a história de outra pessoa continuam protegidos quando você os digita num *prompt*.
+
+Na UNIFAL-MG, vale a Resolução CGD nº 02/2025. Uma comissão estuda uma nova política de IA. Confira o que está em vigor quando for usar.
+
+## Para discutir
+
+1. Um aluno pediu o texto pronto à IA, trocou algumas palavras e **declarou** tudo. A declaração resolve?
+2. Um detector acusou você, e o texto é seu. Que provas teria?
+3. No caso da Austrália, o governo disse que as recomendações não mudaram. Então qual foi o dano?
+4. Um amigo cola na IA uma mensagem que você mandou a ele, para saber o que responder. Você se importa?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, separe duas coisas: ser honesto sobre o que fez e ter feito o que o trabalho pedia.
+- Na pergunta 2, pense em rascunhos, versões e anotações. O que você guarda hoje?
+- Na pergunta 4, use a ideia de contexto da [seção 2.1](2-1-privacidade-e-vigilancia.qmd).
+:::
+
+## Resumo
+
+- A IA generativa completa textos e pode inventar com o mesmo tom seguro.
+- Verificar é ir à fonte e ler o trecho, fora da ferramenta.
+- Quem assina, responde. Se você não consegue explicar, ainda não é seu.
+- Dados de outras pessoas não são seus para colar.
+- Uma boa declaração diz a ferramenta, a finalidade, o que foi verificado e o que mudou.
+
+## Para saber mais
+
+A bibliografia da disciplina é anterior a boa parte deste assunto. As normas citadas em “O que diz a lei” são curtas e valem a leitura. O [exercício 3](../exercicios/exercicio-03.qmd) pede que você verifique uma resposta de verdade.
+
+## Fontes
+
+- CONVERGÊNCIA DIGITAL, 10 mar. 2026. [Texto](https://convergenciadigital.com.br/inovacao/tst-ve-ma-fe-e-multa-empresa-de-telecom-e-advogado-por-jurisprudencia-falsa-criada-por-inteligencia-artificial/). As decisões que não existiam.
+- OPENAI. *Why language models hallucinate*, 2025. [Texto](https://openai.com/index/why-language-models-hallucinate/). A comparação com a prova e a tabela. São dados da própria empresa.
+- EBU; BBC. *News integrity in AI assistants*, out. 2025. [Texto](https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste). As respostas sobre notícias. O quadro dos quatro erros é deste livro.
+- BASTANI, H. et al. Generative AI without guardrails can harm learning. *PNAS*, v. 122, 2025. [Resumo](https://papers.ssrn.com/abstract=4895486). O treino e a prova de matemática.
+- LIANG, W. et al. GPT detectors are biased against non-native English writers. *Patterns*, v. 4, 2023. [Texto](https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/). Os detectores.
+- TECHCRUNCH, 2 maio 2023; TECNOBLOG, 1º ago. 2025. A Samsung e as conversas no Google.
+- ASSOCIATED PRESS, 7 out. 2025. [Texto](https://www.bnnbloomberg.ca/business/artificial-intelligence/2025/10/07/deloitte-to-partially-refund-australian-government-for-report-with-apparent-ai-generated-errors/). O relatório da Austrália.
+- CNE. *Resolução CNE/CP nº 1/2026*. [Texto](https://abmes.org.br/arquivos/legislacoes/legislacoes-2026-11-12-369a065e.pdf).
+- CNPQ. *Portaria nº 2.664/2026*. [Texto](https://abmes.org.br/arquivos/legislacoes/Portaria-cnpq-2664-2026-03-06.pdf).
+- UNIFAL-MG. *Resolução CGD nº 02/2025*, Anexo I.

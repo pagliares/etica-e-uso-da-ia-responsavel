@@ -29,6 +29,8 @@ A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no 
 - **Livro, seção 2.4 (O'Neil introdução e cap. 1; Floridi cap. 7):** a seção parte de um resumo da edição em inglês e do artigo de Tsamados e outros (2021). Comparar com os capítulos.
 - **Livro, seção 3.1 (Mulholland e Frajhof):** a seção parte do texto da LGPD e só indica o capítulo. Rever antes do semestre a parte sobre a ANPD e o PL 2338/2023.
 - **Livro, seção 3.2 (O'Neil cap. 10; Floridi cap. 6):** a seção parte de um resumo do capítulo e do artigo de 2018. Comparar com os capítulos.
+- **Livro, seção 4.1 (normas):** rever antes do semestre a Resolução CNE/CP nº 1/2026, a Portaria CNPq nº 2.664/2026 e a política de IA da UNIFAL-MG.
+- **Livro, seção 4.2 (Mulholland, Gomes, Wallach e Allen):** a seção só indica os capítulos. Rever antes do semestre o PL 2338/2023, o recurso da Tesla, a decisão do STJ sobre dano presumido e o caso de Aracaju.
 - **Aula 5 (O'Neil cap. 4):** conferir no livro se o caso da rede Corinthian aparece como nos slides, que usam a ProPublica e a Procuradoria-Geral da Califórnia.
 - **Aula 5 (farmácias):** a condenação da RaiaDrogasil é de primeira instância, e o resultado do processo na ANPD só aparece na versão da empresa. Rever antes do semestre.
 - **Aula 6 (Kearns e Roth cap. 1):** comparar com o livro os casos do governador e da Netflix, o k-anonimato e a regra da moeda.

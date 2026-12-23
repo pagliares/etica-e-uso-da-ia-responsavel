@@ -204,3 +204,11 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **3.1:** continua o caso fictício de Carla, da seção 2.4 e da aula 8. O pedido dela é o mesmo do slide da aula 9.
 - **3.1:** não traz os casos de revisão para a prova, o de Davi e o do motorista de ônibus.
 - **3.2:** traz a mesma tabela fictícia de cinco vídeos da aula 11. Se uma mudar, mudar a outra. Não trata do seminário nem da autoavaliação.
+
+## 2026-12-23 · Rascunho do capítulo 4 do livro
+
+**Em avaliação.** As seções 4.1 e 4.2 usam os mesmos casos dos slides das aulas 12 e 13.
+
+- **4.1:** a resposta fictícia do *chatbot*, com a referência inventada a Souza e Lima (2022), e o *prompt* sobre Júlia são os da aula 12. Se mudarem, mudar os dois.
+- **4.1:** cita as normas da UNIFAL-MG só pelo nome, porque uma nova política está em estudo.
+- **4.2:** não cita o PL 1317/2023, sobre carros autônomos, nem o prazo de aviso de vazamentos, que estão nos slides.
