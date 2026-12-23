@@ -3,13 +3,186 @@ title: "2.3 Consentimento de verdade"
 subtitle: "Capítulo 2 · Privacidade, consentimento e transparência"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [7](../aulas/aula-07/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [7](../aulas/aula-07/index.qmd).
 
-## O que vem nesta seção
+Pesquisadores convidaram 543 universitários americanos a entrar numa rede social nova. Para criar a conta, era preciso aceitar os termos. A rede era falsa. O que eles queriam saber era quem lia.
 
-- O que a lei chama de consentimento, em quatro perguntas
-- Dados sensíveis
-- Crianças e adolescentes
-- Telas que empurram o “sim”
+Uma das cláusulas entregava à empresa o **primeiro filho** do usuário. Outra permitia repassar os dados a empregadores e a espiões do governo. Entre os participantes, 98% não notaram.
 
-**Na bibliografia:** LGPD, arts. 5º, 7º, 8º, 11 e 14; Pinheiro, caps. 4 e 6.
+Eles aceitaram? Tocaram no botão, e o registro existe. Mas ninguém diria que a empresa pode agora buscar a criança. O que faltou a esse “sim” para ser de verdade?
+
+## De quem é a culpa?
+
+É tentador responder que as pessoas são descuidadas. Veja os números do mesmo estudo. Quem abriu a política de privacidade ficou nela, em média, 73 segundos. Ler o texto inteiro levaria cerca de meia hora.
+
+Faça a conta para a sua vida. Vinte aplicativos, meia hora cada um, são dez horas de leitura. E os textos mudam. Ninguém lê porque quase ninguém conseguiria ler.
+
+Se todos sabem disso, inclusive quem escreveu o texto, vale perguntar para que serve o “li e aceito”: para informar quem usa ou para proteger a empresa?
+
+## O que o consentimento faz
+
+O consentimento tem uma força especial. Ele muda o **significado** do mesmo ato:
+
+| O ato | Com consentimento | Sem consentimento |
+|---|---|---|
+| Levar o carro do vizinho | Empréstimo | Furto |
+| Entrar na casa de alguém | Visita | Invasão |
+| Cortar o corpo de alguém | Cirurgia | Agressão |
+| Registrar onde você está | Serviço de mapa | ? |
+
+: {tbl-colwidths="[40,32,28]"}
+
+Por isso ele não pode ser só um botão. Se o “sim” não for de verdade, o ato volta a ser o da última coluna.
+
+## Quatro perguntas
+
+A LGPD define o consentimento assim:
+
+> “manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada”
+>
+> — Lei nº 13.709/2018, art. 5º, XII
+
+O **titular** é a pessoa de quem os dados falam. **Tratamento** é qualquer coisa que se faça com eles: coletar, guardar, usar, repassar, apagar. A frase traz quatro exigências, e cada uma vira uma pergunta:
+
+| O consentimento é… | A pergunta | Falha quando… |
+|---|---|---|
+| **Livre** | Eu podia dizer não? | Recusar custa caro demais |
+| **Informado** | Eu entendi o que vai acontecer? | O importante está na página 30 |
+| **Inequívoco** | Eu fiz algo que mostra o meu sim? | A caixa já vinha marcada |
+| **Para uma finalidade** | Sim para quê, exatamente? | “Para melhorar a sua experiência” |
+
+: {tbl-colwidths="[27,35,38]"}
+
+Teste as perguntas em três situações fictícias:
+
+- **Um aplicativo de lanterna só abre se puder ler os seus contatos.** O aviso pode ser claro, e o “sim”, inequívoco. Mas ele dificilmente é livre, porque o aplicativo exige um dado de que a função não precisa.
+- **O chefe pede que todos “autorizem, se quiserem” o acesso ao celular pessoal.** A palavra “quiserem” está lá. Quem diz não ao chefe, porém, se arrisca.
+- **A academia pede uma foto para a catraca, e quem não quer usa um cartão.** Este está mais perto de valer. Há uma alternativa real.
+
+Nos dois primeiros casos, o problema não está no texto. Está no **poder** de quem pede. Melhorar a redação não resolve.
+
+## Um caso difícil: a íris à venda
+
+Em novembro de 2024, o projeto World começou a fotografar a **íris** de pessoas em São Paulo. A ideia era provar que cada conta na internet pertence a um ser humano. Em troca, os participantes recebiam criptomoedas, no valor de R$ 300 a R$ 700. Mais de 400 mil pessoas participaram. Muitos postos ficavam na periferia.
+
+Todos foram porque quiseram. O consentimento foi livre?
+
+**A empresa diz que sim.** Ninguém era obrigado. Dava para usar o aplicativo sem ceder a íris. A moeda era um incentivo, como num programa de fidelidade. A imagem virava um código, e os dados não ficavam guardados.
+
+**A ANPD diz que não.** O pagamento interfere na vontade, ainda mais de quem precisa do dinheiro. Com biometria, a escolha é grave e não dá para desfazer. Uma senha vazada se troca. Uma íris, não. E muitos não sabiam para que a imagem servia.
+
+O caso continua aberto:
+
+- Em janeiro de 2025, a ANPD mandou parar de pagar pela íris. A empresa recorreu e perdeu.
+- Em agosto, a ANPD rejeitou uma nova versão, em que o prêmio vinha de indicar outras pessoas.
+- Em julho de 2026, o Ministério Público de São Paulo foi à Justiça. Pediu que os dados sejam apagados e uma indenização coletiva de R$ 240 milhões, no mínimo.
+
+Até dezembro de 2026, não encontrei uma decisão judicial sobre o pedido.
+
+## O outro lado
+
+Proibir o pagamento protege a pessoa pobre ou decide no lugar dela? A pergunta não é retórica. Quem perdeu o emprego pode achar que R$ 600 valem mais do que a foto de um olho e que ninguém tem o direito de escolher por ele. Tratar um adulto como incapaz também é uma falta de respeito.
+
+A resposta depende do que entendemos por liberdade. Se ela é apenas a ausência de força, todos foram livres. Se ela exige uma alternativa razoável, a mesma oferta pode ser livre para quem ganha bem e pouco livre para quem não tem o que jantar. A oferta não mudou. Mudou o custo de dizer não.
+
+## Quem diz sim por uma criança?
+
+A LGPD tem um artigo só para crianças e adolescentes (art. 14). O que orienta tudo é o **melhor interesse** deles. Quando a coleta se baseia no consentimento e a criança tem menos de 12 anos, quem diz sim é um dos pais ou o responsável. A explicação deve ser simples o bastante para que a própria criança entenda.
+
+Desde março de 2026, o ECA Digital vai além do “sim” dos pais. Nas redes sociais, a conta de quem tem até 16 anos fica ligada à de um responsável. Em conteúdo proibido para menores, clicar em “tenho 18 anos” deixou de bastar. E a configuração mais protetora já deve vir ligada.
+
+Essa última regra é a mais interessante. Em vez de pedir que a pessoa se proteja, ela obriga o serviço a já nascer protegido.
+
+## Telas que empurram o “sim”
+
+Compare os dois avisos:
+
+![Dois avisos fictícios fazem a mesma pergunta.](figuras/2-3-dois-avisos.svg){fig-alt="Dois avisos de cookies. No primeiro, o botão Aceitar tudo é grande e colorido, e a opção de recusar é um texto pequeno e apagado, chamado Gerenciar preferências. No segundo, os botões Aceitar e Recusar têm o mesmo tamanho, e o aviso diz para que servem os cookies." width="95%"}
+
+*Cookies* são pequenos arquivos que o site grava no seu navegador e que podem servir para reconhecer você. Os dois avisos pedem licença para isso. Só no segundo o “sim” quer dizer alguma coisa.
+
+O primeiro usa **padrões manipulativos** (em inglês, *dark patterns*): telas feitas para levar você a escolher o que a empresa quer. Os truques mais comuns são estes:
+
+| O truque | Como aparece |
+|---|---|
+| **Esconder** a saída | “Recusar” fica três telas adiante |
+| **Cansar** | A mesma pergunta volta toda semana |
+| **Decidir por você** | Tudo já vem ligado |
+| **Constranger** | “Não, prefiro pagar mais caro” |
+| **Confundir** | “Desmarque para não deixar de receber” |
+
+: {tbl-colwidths="[35,65]"}
+
+O desenho faz diferença? Um estudo de 2020 retirou o botão de recusar da primeira tela. O “aceito” subiu de 22 a 23 pontos percentuais. É um número para usar com cuidado, porque o teste teve só 40 participantes. O mesmo estudo analisou 680 sites britânicos e concluiu que só 11,8% cumpriam o mínimo que os autores tiraram da lei europeia.
+
+Alguém desenhou essas telas. Um dia, o pedido para esconder o botão pode chegar a você.
+
+## Aconteceu aqui: a saída escondida
+
+Em junho de 2024, a Meta passou a prever o uso de postagens do Facebook e do Instagram para treinar IA. Não pediu consentimento. Quem não quisesse teria de **se opor**. Segundo uma análise da época, isso exigia oito passos no Instagram brasileiro e três na Europa.
+
+Em 2 de julho, a ANPD suspendeu o uso. Apontou falta de informação clara e obstáculos excessivos para quem queria sair. A Meta respondeu que cumpria a lei e que a decisão era um retrocesso.
+
+Em 30 de agosto, o uso foi liberado com condições: avisar cada pessoa e esperar 30 dias, oferecer um formulário simples, inclusive a quem não tem conta, e não usar dados de contas de menores de 18 anos.
+
+Repare no que mudou e no que não mudou. A saída ficou visível. O silêncio continuou valendo como “pode usar”.
+
+## O que diz a lei
+
+O consentimento dado de um jeito ruim cai, e a lei detalha como:
+
+- **Autorização genérica é nula** (art. 8º, § 4º). Não vale um “sim” para tudo.
+- **Informação enganosa ou pouco clara anula o sim** (art. 9º, § 1º).
+- **Quem prova é a empresa** (art. 8º, § 2º).
+- **Dá para voltar atrás** a qualquer momento, por um caminho gratuito e facilitado (art. 8º, § 5º).
+
+Alguns dados pedem ainda mais cuidado, porque facilitam a discriminação: origem racial, religião, opinião política, saúde, vida sexual, genética e biometria, entre outros. São os **dados sensíveis** (art. 5º, II). Para eles, o consentimento precisa ser também específico e destacado (art. 11).
+
+E nem tudo depende do seu sim. O consentimento é **uma** das dez hipóteses em que a lei permite tratar dados comuns (art. 7º). A loja usa o seu endereço para entregar a compra, porque há um contrato. O hospital vê os dados de quem chega desmaiado, para proteger a vida. A Meta alegou outra dessas hipóteses, o **legítimo interesse**. Dispensar o seu sim não dispensa o resto da lei: a finalidade precisa ser clara, e os dados, só os necessários.
+
+## O consentimento basta?
+
+Imagine uma tela perfeita, que passe nas quatro perguntas. Ainda sobram três problemas.
+
+**O peso fica com você.** São centenas de escolhas, e a empresa só precisa que você se canse uma vez.
+
+**Os seus dados falam de outros.** Ao liberar os contatos do celular, você decide por pessoas que não foram perguntadas.
+
+**Há coisas que o “sim” não conserta.** Nem todo acordo é justo só porque alguém assinou. Kant, na [seção 1.2](1-2-o-que-e-etica.qmd), pedia que ninguém fosse tratado apenas como meio. O consentimento é uma forma de respeitar isso, mas não é a única.
+
+## Para discutir
+
+1. O que torna o “sim” mais ou menos livre: o valor pago pela íris, a situação de quem recebe ou o tipo de dado?
+2. Um condomínio só abre o portão por reconhecimento facial. O morador consentiu?
+3. Para saber a idade de alguns, um serviço precisa pedir dados de todos. Vale a pena?
+4. No caso da Meta, seria mais justo perguntar primeiro? O que se perderia?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, mude uma coisa de cada vez e veja quando a sua resposta muda.
+- Na pergunta 2, procure a alternativa. Quanto custa a quem não quiser?
+- Na pergunta 4, pense em quem escolhe o que acontece com quem não responde nada.
+:::
+
+## Resumo
+
+- Um consentimento de verdade é livre, informado e inequívoco, serve a uma finalidade determinada e pode ser retirado.
+- Muitas vezes o problema não está no texto, e sim no poder de quem pede.
+- O desenho da tela pode respeitar uma escolha ou fabricar uma.
+- Dados sensíveis e crianças pedem mais cuidado.
+- O consentimento importa, mas não resolve tudo sozinho.
+
+## Para saber mais
+
+Leia os arts. 7º, 8º, 11 e 14 da LGPD, que são curtos. Pinheiro, nos capítulos 4 e 6 ([Referências](../referencias.qmd)), comenta a lei. O [exercício 2](../exercicios/exercicio-02.qmd) pede que você analise a política de um aplicativo que usa.
+
+## Fontes
+
+- OBAR, J.; OELDORF-HIRSCH, A. The biggest lie on the internet. *Information, Communication & Society*, 2018. [Resumo](https://papers.ssrn.com/abstract=2757465). A rede falsa e os tempos de leitura. A conta dos 20 aplicativos é deste livro.
+- MPSP. *Promotoria do Consumidor aciona empresas por coleta de dados da íris em São Paulo*. 21 jul. 2026. [Texto](https://mpsp.mp.br/w/promotoria-do-consumidor-aciona-empresas-por-coleta-de-dados-da-iris-em-sao-paulo). Os números, os valores e os pedidos.
+- ANPD. Votos dos Circuitos Deliberativos nº 3 e nº 17, 2025. A posição da ANPD e a da empresa, a Tools for Humanity.
+- NOUWENS, M. et al. Dark patterns after the GDPR. *CHI*, 2020. [Texto](https://arxiv.org/abs/2001.02479v1). O botão de recusar e os sites britânicos.
+- AGÊNCIA GOV. *ANPD determina suspensão cautelar do tratamento de dados pessoais para treinamento da IA da Meta*. 2 jul. 2024. [Texto](https://agenciagov.ebc.com.br/noticias/202407/anpd-determina-suspensao-cautelar-do-tratamento-de-dados-pessoais-para-treinamento-da-ia-da-meta).
+- MOBILE TIME, 30 ago. 2024. [Texto](https://www.mobiletime.com.br/noticias/30/08/2024/meta-anpd-suspende/). As condições para a Meta. A contagem dos passos vem de uma coluna do Migalhas, de julho de 2024.
+- BRASIL. *Lei nº 13.709/2018* (LGPD), arts. 5º, 7º, 8º, 9º, 11 e 14. [Texto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm).
+- BRASIL. *Lei nº 15.211/2025* (ECA Digital), arts. 7º, 9º e 24. [Texto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/Lei/L15211.htm).

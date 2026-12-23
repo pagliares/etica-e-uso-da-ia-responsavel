@@ -36,10 +36,10 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 
 | Seção | Aulas | Situação |
 |---|:-:|:-:|
-| [2.1 Privacidade e vigilância](2-1-privacidade-e-vigilancia.qmd) | 5 | [Em breve]{.selo .selo-breve} |
-| [2.2 Tirar o nome basta?](2-2-tirar-o-nome-basta.qmd) | 6 | [Em breve]{.selo .selo-breve} |
-| [2.3 Consentimento de verdade](2-3-consentimento-de-verdade.qmd) | 7 | [Em breve]{.selo .selo-breve} |
-| [2.4 Transparência e caixas-pretas](2-4-transparencia-e-caixas-pretas.qmd) | 8 | [Em breve]{.selo .selo-breve} |
+| [2.1 Privacidade e vigilância](2-1-privacidade-e-vigilancia.qmd) | 5 | [Em construção]{.selo .selo-construcao} |
+| [2.2 Tirar o nome basta?](2-2-tirar-o-nome-basta.qmd) | 6 | [Em construção]{.selo .selo-construcao} |
+| [2.3 Consentimento de verdade](2-3-consentimento-de-verdade.qmd) | 7 | [Em construção]{.selo .selo-construcao} |
+| [2.4 Transparência e caixas-pretas](2-4-transparencia-e-caixas-pretas.qmd) | 8 | [Em construção]{.selo .selo-construcao} |
 
 : {tbl-colwidths="[62,16,22]"}
 
@@ -86,5 +86,6 @@ Encontrou um erro ou uma explicação confusa? Me avise na aula ou use o link **
 |:-:|---|
 | 23/12/2026 | Primeira versão do sumário |
 | 23/12/2026 | Rascunho do capítulo 1, Ética |
+| 23/12/2026 | Rascunho do capítulo 2, Privacidade, consentimento e transparência |
 
 : {tbl-colwidths="[22,78]"}

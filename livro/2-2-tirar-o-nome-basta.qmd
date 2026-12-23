@@ -3,13 +3,188 @@ title: "2.2 Tirar o nome basta?"
 subtitle: "Capítulo 2 · Privacidade, consentimento e transparência"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [6](../aulas/aula-06/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [6](../aulas/aula-06/index.qmd).
 
-## O que vem nesta seção
+Uma faculdade perguntou a 148 alunos o motivo da última consulta médica. Agora quer publicar a tabela, para que todos possam estudar a saúde dos estudantes. Antes, tirou os nomes:
 
-- Como se descobre de quem é uma linha sem nome
-- Deixar os dados menos exatos, e o que se perde com isso
-- Um caso brasileiro: os dados dos estudantes
-- Privacidade com ruído: a regra da moeda
+| Curso | Bairro | Nascimento | Motivo |
+|---|---|---|---|
+| Contábeis | Lagoa | 2008-10-07 | Gripe |
+| Contábeis | Alto da Serra | 2003-02-09 | Rotina |
+| Dados | Lagoa | 2007-03-14 | Insônia |
 
-**Na bibliografia:** Kearns e Roth, cap. 1.
+: {tbl-colwidths="[22,28,26,24]"}
+
+A faculdade, as pessoas e os dados são fictícios.
+
+Pode publicar? Guarde a sua resposta. Vamos tentar quebrar a proteção, e quem trabalha com dados precisa saber fazer isso antes que outra pessoa faça.
+
+## De quem é a linha?
+
+Na mesma cidade houve uma corrida de rua. O site da prova publicou a lista de inscritos, com nome, bairro e data de nascimento. Uma das linhas diz: Marina Sales, Lagoa, 2007-03-14.
+
+Procure essa data na tabela da faculdade. Só uma pessoa da Lagoa nasceu naquele dia. Agora você sabe que Marina procurou um médico por causa da insônia. Ela contou o aniversário e o bairro para a corrida. A insônia, não contou a ninguém.
+
+![As duas tabelas se ligam pelas colunas que têm em comum.](figuras/2-2-duas-tabelas.svg){fig-alt="A pesquisa de saúde tem curso, motivo da consulta, bairro e data de nascimento. A lista da corrida tem nome, bairro e data de nascimento. As duas se ligam pelo bairro e pela data." width="92%"}
+
+Cruzar as duas tabelas exige uma linha de código. Dos 40 inscritos na corrida, 28 aparecem na pesquisa de saúde.
+
+Um deles é Caio, e o caso dele é diferente. Há **duas** linhas com o bairro e a data de Caio: uma diz gripe, a outra diz ansiedade. A tabela não conta qual é a dele. Por isso o cruzamento dá uma **pista forte**, e não uma prova. Mas o engano também causa dano, porque alguém pode atribuir a Caio a ansiedade de outra pessoa.
+
+Quem errou? Cada tabela, sozinha, parecia inofensiva. O problema nasceu do encontro. Quem publica controla a própria tabela, mas não as outras que já existem, nem as que ainda vão existir.
+
+## Três tipos de coluna
+
+Tirar o nome cuida só do primeiro tipo:
+
+| Tipo | O que faz | Exemplos |
+|---|---|---|
+| **Identificador** | Aponta direto para a pessoa | Nome, CPF, matrícula |
+| **Quase-identificador** | Aponta quando se junta a outros | Bairro, nascimento, curso |
+| **Dado sensível** | Conta algo que pode causar dano | Doença, religião, voto |
+
+: {tbl-colwidths="[29,37,34]"}
+
+O segundo tipo é o que engana. Veja quantas das 148 pessoas ficam **únicas**, isto é, sozinhas na sua combinação:
+
+| O que alguém sabe | Pessoas únicas |
+|---|:-:|
+| Curso | 0 |
+| Curso e bairro | 1 |
+| Curso, bairro e ano de nascimento | 56 |
+| Bairro e data completa de nascimento | 146 |
+
+: {tbl-colwidths="[68,32]"}
+
+Com o bairro e a data completa, quase todos são únicos. Pense em quantas pessoas conhecem o seu bairro e o seu aniversário.
+
+## O governador e a estudante
+
+O caso que ensinou isso ao mundo é americano. Nos anos 1990, dados de saúde de servidores públicos de Massachusetts foram liberados para pesquisa sem nome nem endereço. Ficaram o sexo, a data de nascimento e o CEP.
+
+A estudante Latanya Sweeney comprou, por cerca de 20 dólares, a lista de eleitores de uma cidade. A lista tinha os mesmos três dados e o nome. Ela procurou o governador do estado, William Weld, e chegou ao registro médico dele.
+
+Depois, Sweeney estimou que esses três dados apontariam uma única pessoa para 87% dos americanos. Outro pesquisador refez a conta com um censo mais novo e chegou a 63%. O número exato se discute. A lição, menos.
+
+E não é preciso data nem bairro. Em 2006, a Netflix publicou notas de filmes dadas por 500 mil assinantes, sem nomes. Dois pesquisadores mostraram que oito notas, com as datas aproximadas, bastavam para tornar únicos 99% dos registros, mesmo que duas das notas estivessem erradas. Com avaliações públicas de outro site, encontraram duas pessoas, com forte evidência. O **gosto** também identifica você.
+
+## Deixar menos exato
+
+Voltemos à faculdade. Uma saída é publicar menos detalhe. A Lagoa vira “zona Sul”. O dia 14 de março de 2007 vira “de 2006 a 2008”.
+
+Agora ninguém é único. Cada pessoa fica escondida num grupo de pelo menos cinco iguais a ela nessas colunas. Essa proteção se chama ***k*-anonimato**, e aqui o *k* vale 5.
+
+Resolveu? Veja este grupo da nova tabela, também fictício:
+
+| Curso | Zona | Nascimento | Motivo |
+|---|---|---|---|
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+| Atuária | Sul | 2003 a 2005 | Ansiedade |
+
+: {tbl-colwidths="[22,18,30,30]"}
+
+Se você sabe que um colega está nesse grupo, não sabe qual linha é a dele. E não precisa saber. Todas dizem a mesma coisa. Estar escondido na multidão não protege quando a multidão inteira tem a mesma resposta.
+
+A proteção também teve um preço. A nova tabela já não diz em que **bairro** a ansiedade é mais comum. Se a faculdade queria escolher onde abrir um posto de atendimento, perdeu essa informação.
+
+## Aconteceu aqui: os dados dos estudantes
+
+O Inep, responsável pelo Enem e pelos censos da educação, publicava dados de cada estudante sem o nome. Um estudo feito com a UFMG testou a proteção.
+
+No Censo da Educação Superior de 2018, a data de nascimento completa e o curso bastavam para identificar com certeza até **80%** dos estudantes, cerca de 8,6 milhões de pessoas. Só com o dia e o ano do nascimento e o curso, já eram até 39%. É a mesma conta de pessoas únicas que fizemos com a tabela da faculdade.
+
+Em fevereiro de 2022, o Inep trocou os dados detalhados por versões reduzidas. Alegou que a LGPD não permitia mantê-los no ar.
+
+## O outro lado
+
+Parece o final certo. Mas 33 entidades da sociedade civil protestaram. Para elas, foi um retrocesso na transparência, com prejuízo para a pesquisa em educação. Os dados detalhados servem para descobrir que escolas ficam para trás e para cobrar o governo.
+
+A Controladoria-Geral da União também examinou o caso. Concluiu que dizer que a base não é anônima **não basta** para deixar de publicá-la. A publicidade é a regra, e o órgão precisa avaliar o risco, justificar a decisão e procurar formas de reduzi-lo.
+
+Há também quem ache exagerado o medo da reidentificação. O pesquisador Daniel Barth-Jones refez o caso do governador e mostrou que a lista de eleitores cobria só cerca de metade dos moradores da cidade. Outro homem, fora da lista, poderia ter a mesma data. A certeza, segundo ele, veio de Weld ser famoso: a internação tinha saído nos jornais. Desde então, a lei americana passou a exigir dados de saúde menos exatos.
+
+Os dois lados concordam num ponto: publicar tudo e não publicar nada são as respostas fáceis. Entre elas há outras, como liberar os detalhes só a pesquisadores, num ambiente controlado.
+
+## O que diz a lei
+
+A LGPD separa três situações:
+
+| Na LGPD | O que é | A lei se aplica? |
+|---|---|:-:|
+| **Dado pessoal** (art. 5º, I) | De pessoa identificada **ou identificável** | Sim |
+| **Pseudonimizado** (art. 13, § 4º) | Só volta à pessoa com uma informação guardada à parte | Sim |
+| **Anonimizado** (arts. 5º, III, e 12) | O titular não pode ser identificado | Em regra, não |
+
+: {tbl-colwidths="[34,43,23]"}
+
+A palavra importante é “identificável”. Se dá para desfazer a proteção com **esforços razoáveis**, o dado não é anônimo. A lei manda olhar o custo, o tempo e a tecnologia disponível. No nosso caso, custou uma linha de código. A tabela da faculdade, sem nenhum nome, era de dados pessoais.
+
+Trocar o nome por um código, como “Aluno 017”, é pseudonimizar. Alguém guarda a lista que desfaz a troca.
+
+## Privacidade com ruído
+
+Existe outra ideia, muito diferente. Suponha que eu queira saber que parte da turma já fingiu ter lido um texto pedido em aula. Se eu perguntar, muita gente não dirá a verdade. Se eu prometer anonimato, você acabou de ver quanto isso vale.
+
+Em 1965, o estatístico Stanley Warner propôs uma saída para perguntas delicadas: deixar o acaso responder por algumas pessoas. Uma versão usa duas moedas.
+
+![Quem responde “sim” pode sempre dizer que foi a moeda.](figuras/2-2-regra-moeda.svg){fig-alt="Primeira moeda: se der cara, responda a verdade. Se der coroa, jogue de novo: cara, diga sim; coroa, diga não." width="85%"}
+
+Ninguém sabe se um “sim” é verdade, nem eu. Mesmo assim, dá para recuperar o total. Imagine 100 pessoas, das quais 30 já fingiram:
+
+- Cerca de 50 tiram cara e dizem a verdade. Dessas, 15 respondem “sim”.
+- Cerca de 50 tiram coroa e obedecem à segunda moeda. Dessas, 25 respondem “sim”.
+
+Eu só vejo os 40 “sins”. Tiro os 25 que vieram da moeda e sobram 15. Como só metade respondeu a verdade, dobro: **30**.
+
+A conta funciona em média. Com muita gente, os erros se compensam. Com pouca gente, o número balança: em simulações com 40 pessoas, as estimativas foram de 25% a 45%. Com 40 mil, ficaram entre 29% e 30%.
+
+A moeda é um exemplo simples da **privacidade diferencial**. A promessa dela é que o resultado seja quase o mesmo com ou sem os seus dados. Vale mesmo que exista outra tabela por aí, e é isso que faltava ao *k*-anonimato. Ela já foi usada no navegador Chrome, no iPhone e no censo dos Estados Unidos de 2020.
+
+Ela também tem limites. Mais ruído protege mais e informa menos, e alguém precisa escolher quanto. Além disso, ela não impede conclusões sobre o seu grupo e não decide se a pergunta deveria ser feita.
+
+## A pergunta que vem antes
+
+Quanto detalhe tirar e quanto ruído pôr parecem perguntas técnicas. Não são só isso. Elas decidem quem corre risco e quem fica sem informação. Quem é diferente da maioria costuma correr mais risco, porque é mais fácil de achar.
+
+E há uma pergunta anterior a todas: a faculdade precisava mesmo da data de nascimento completa? O dado que não foi coletado não vaza.
+
+## Para discutir
+
+1. A corrida fez algo errado ao publicar a lista de inscritos? E a faculdade?
+2. Você decide o destino dos dados dos estudantes brasileiros. Publica tudo sem os nomes, publica só totais, libera a pesquisadores numa sala segura ou não publica? Quem ganha e quem perde?
+3. “Compartilhamos com parceiros apenas dados anônimos.” O que esta frase precisaria dizer para que alguém pudesse cobrá-la?
+4. Testar a proteção com dados fictícios é um serviço. Fazer o mesmo com colegas é uma violação. A técnica é igual. O que muda?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, lembre que nenhuma das duas conhecia a tabela da outra. Isso basta para não ter responsabilidade?
+- Na pergunta 2, use dois princípios da [seção 1.4](1-4-principios-para-uma-ia-responsavel.qmd): um que a sua saída atende e um que ela sacrifica.
+- Na pergunta 3, pense em que colunas saem, quem testou e o que acontece se alguém for encontrado.
+:::
+
+## Resumo
+
+- Tirar o nome não basta. Bairro, data e curso, juntos, apontam para uma pessoa.
+- O risco depende também das outras tabelas que existem.
+- Dados menos exatos protegem mais e informam menos. O ruído tem o mesmo preço.
+- Para a LGPD, dado que se liga a uma pessoa com esforço razoável é dado pessoal.
+- A melhor proteção é não coletar o que não é necessário.
+
+## Para saber mais
+
+O capítulo 1 de Kearns e Roth ([Referências](../referencias.qmd)) trata da anonimização e da privacidade diferencial. No [laboratório da aula 6](../aulas/aula-06/index.qmd), você refaz as contas desta seção com as duas tabelas completas.
+
+## Fontes
+
+- As tabelas da faculdade e da corrida são fictícias e fazem parte do laboratório da aula 6. As simulações da moeda usam o código do laboratório.
+- BARTH-JONES, D. *The “re-identification” of Governor William Weld's medical information*, 2012. [Texto](https://fpf.org/wp-content/uploads/2025/05/DBJ_Weld_Re-Identification.pdf). O caso do governador, a lista de eleitores e a crítica.
+- SWEENEY, L., 2000 (87%, censo de 1990); GOLLE, P., 2006 (63%, censo de 2000). As estimativas para os Estados Unidos.
+- NARAYANAN, A.; SHMATIKOV, V. *How to break anonymity of the Netflix Prize dataset*, 2006. [Texto](https://arxiv.org/abs/cs/0610105).
+- INEP. *Nota Técnica nº 5/2021/DEED*. [Texto](https://download.inep.gov.br/microdados/nota_tecnica_5-2021_deed.pdf). As porcentagens do censo de 2018.
+- CGU. *Nota técnica sobre os microdados do Inep*, 2022. [Texto](https://www.gov.br/cgu/pt-br/assuntos/noticias/2022/05/cgu-monitora-publicacao-de-microdados-de-alunos-pelo-inep/SEI_CGU2376783NotaTcnica.pdf). A mudança, a crítica das entidades e a posição da CGU.
+- WARNER, S. L. Randomized response. *Journal of the American Statistical Association*, 1965. A versão com duas moedas é posterior.
+- *Differential privacy overview and fundamental techniques*, arXiv 2411.04710, 2024. Os usos da privacidade diferencial.
+- BRASIL. *Lei nº 13.709/2018* (LGPD), arts. 5º, 12 e 13. [Texto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm).
