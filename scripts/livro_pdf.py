@@ -77,12 +77,22 @@ def ler_secao(arquivo):
     return "\n".join(linhas) + "\n"
 
 
+def ler_declaracao():
+    """Lê a declaração de uso de IA na apresentação do livro: (título, texto)."""
+    texto = (RAIZ / "livro" / "index.qmd").read_text(encoding="utf-8")
+    m = re.search(r"^## (Uso de IA neste livro)\n(.*?)(?=^## )", texto, flags=re.S | re.M)
+    if not m:
+        sys.exit('livro/index.qmd: falta a seção "Uso de IA neste livro"')
+    return m[1], m[2].strip()
+
+
 def montar():
     versao = datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y")
     # O texto em JSON também é um texto válido entre aspas no Typst e no YAML.
     s = lambda valor: json.dumps(valor, ensure_ascii=False)
     # Na capa, "da IA" fica junto, para não sobrar "IA" sozinho numa linha.
     titulo_capa = TITULO.replace(" da IA", " da\u00a0IA")
+    titulo_ia, declaracao = ler_declaracao()
     partes = [f"""---
 lang: pt-BR
 endereco-site: {s(SITE)}
@@ -101,7 +111,16 @@ format:
 ```{{=typst}}
 #set document(title: {s(TITULO)}, author: {s(AUTOR.removeprefix("Prof. "))})
 #capa({s(titulo_capa)}, {s(AUTOR)}, ({", ".join(map(s, LINHAS_CAPA))},), {s("Versão de " + versao)})
-#sumario({s(NOTA)})
+#sumario()
+#v(1fr)
+#heading(level: 3, outlined: false, {s(titulo_ia)})
+```
+
+{declaracao}
+
+```{{=typst}}
+#v(1fr)
+#text(size: 0.9em, {s(NOTA)})
 ```
 """]
     for titulo, secoes in ler_sumario():
