@@ -27,6 +27,8 @@ A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no 
 - **Livro, seção 2.2 (Kearns e Roth cap. 1):** comparar com o capítulo os casos do governador e da Netflix e a regra da moeda.
 - **Livro, seção 2.3 (Pinheiro caps. 4 e 6):** a seção parte do texto da LGPD, e não do livro. Rever antes do semestre o caso da íris.
 - **Livro, seção 2.4 (O'Neil introdução e cap. 1; Floridi cap. 7):** a seção parte de um resumo da edição em inglês e do artigo de Tsamados e outros (2021). Comparar com os capítulos.
+- **Livro, seção 3.1 (Mulholland e Frajhof):** a seção parte do texto da LGPD e só indica o capítulo. Rever antes do semestre a parte sobre a ANPD e o PL 2338/2023.
+- **Livro, seção 3.2 (O'Neil cap. 10; Floridi cap. 6):** a seção parte de um resumo do capítulo e do artigo de 2018. Comparar com os capítulos.
 - **Aula 5 (O'Neil cap. 4):** conferir no livro se o caso da rede Corinthian aparece como nos slides, que usam a ProPublica e a Procuradoria-Geral da Califórnia.
 - **Aula 5 (farmácias):** a condenação da RaiaDrogasil é de primeira instância, e o resultado do processo na ANPD só aparece na versão da empresa. Rever antes do semestre.
 - **Aula 6 (Kearns e Roth cap. 1):** comparar com o livro os casos do governador e da Netflix, o k-anonimato e a regra da moeda.

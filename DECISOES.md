@@ -196,3 +196,11 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **2.3:** ensina as quatro perguntas do consentimento sem analisar uma política de privacidade, para não antecipar a resposta do exercício 2.
 - **2.4:** traz a mesma loja fictícia da aula 8. Informa que a Mathematica, que contesta O'Neil, criou o modelo de Washington. O slide correspondente da aula 8 a apresenta só como instituto de pesquisa.
 - Cinco figuras dos slides foram copiadas para `livro/figuras/`, com fundo claro.
+
+## 2026-12-23 · Rascunho do capítulo 3 do livro
+
+**Em avaliação.** As seções 3.1 e 3.2 usam os mesmos casos dos slides das aulas 9 e 11.
+
+- **3.1:** continua o caso fictício de Carla, da seção 2.4 e da aula 8. O pedido dela é o mesmo do slide da aula 9.
+- **3.1:** não traz os casos de revisão para a prova, o de Davi e o do motorista de ônibus.
+- **3.2:** traz a mesma tabela fictícia de cinco vídeos da aula 11. Se uma mudar, mudar a outra. Não trata do seminário nem da autoavaliação.

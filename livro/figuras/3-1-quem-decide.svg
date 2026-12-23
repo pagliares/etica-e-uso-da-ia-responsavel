@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -12 1052 354" width="1052" height="354" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Três jeitos de decidir com um algoritmo</title>
+<rect x="-16" y="-12" width="1052" height="354" rx="14" fill="#f6fbfa"/>
+<rect x="10" y="12" width="320" height="306" rx="12" fill="#e3f1ee" stroke="#0f766e" stroke-width="2.5"/>
+<rect x="350" y="12" width="320" height="306" rx="12" fill="#fff6e3" stroke="#e0a030" stroke-width="2.5"/>
+<rect x="690" y="12" width="320" height="306" rx="12" fill="#fff" stroke="#7a8b8a" stroke-width="2.5"/>
+<g text-anchor="middle" fill="#08292a">
+<text x="170" y="54" font-size="25" font-weight="700">Só a máquina</text>
+<text x="510" y="54" font-size="25" font-weight="700">A pessoa carimba</text>
+<text x="850" y="54" font-size="25" font-weight="700">A pessoa decide</text>
+<g font-size="22">
+<text x="170" y="172">A recusa sai na hora.</text><text x="170" y="202">Ninguém olhou o caso.</text>
+<text x="510" y="172">Alguém aperta “confirmar”</text><text x="510" y="202">sem examinar o caso.</text>
+<text x="850" y="172">Alguém examina o caso</text><text x="850" y="202">e pode discordar da nota.</text>
+</g>
+<g font-size="22" font-weight="700">
+<text x="170" y="260" fill="#0f766e">O art. 20 vale</text>
+<text x="510" y="260" fill="#8a5a00">Aqui está a disputa</text>
+<text x="850" y="260" fill="#4a5566">O art. 20 não se aplica</text>
+</g>
+<g font-size="19">
+<text x="170" y="291">decisão “unicamente” automatizada</text>
+<text x="510" y="291">isso é decisão humana?</text>
+<text x="850" y="291">os outros direitos continuam</text>
+</g></g>
+<g fill="#08292a">
+<rect x="142" y="82" width="56" height="46" rx="7"/><rect x="452" y="82" width="56" height="46" rx="7"/><rect x="792" y="82" width="56" height="46" rx="7"/>
+<circle cx="546" cy="92" r="12"/><path d="M524,129 a22,22 0 0 1 44,0 z"/>
+<circle cx="886" cy="92" r="12"/><path d="M864,129 a22,22 0 0 1 44,0 z"/>
+</g>
+<g fill="#e0a030" font-size="19" font-weight="700" text-anchor="middle"><text x="170" y="112">IA</text><text x="480" y="112">IA</text><text x="820" y="112">IA</text></g>
+</svg>

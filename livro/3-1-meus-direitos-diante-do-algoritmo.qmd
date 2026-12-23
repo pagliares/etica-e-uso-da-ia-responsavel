@@ -3,14 +3,168 @@ title: "3.1 Meus direitos diante do algoritmo"
 subtitle: "Capítulo 3 · Direitos, deveres e liberdades"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [9](../aulas/aula-09/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [9](../aulas/aula-09/index.qmd).
 
-## O que vem nesta seção
+> “Prezada Carla, seu pedido foi negado por política interna de crédito.”
 
-- O que a LGPD permite pedir
-- Quando quem decide é o algoritmo: o artigo 20
-- A pessoa que só carimba a decisão da máquina
-- Um caso brasileiro: o motorista desligado do aplicativo
-- Como escrever um bom pedido
+Você conheceu Carla na [seção 2.4](2-4-transparencia-e-caixas-pretas.qmd). Ela nunca atrasou uma conta. A loja fictícia negou o crediário porque ela era cliente nova, e a resposta chegou em segundos.
 
-**Na bibliografia:** LGPD, arts. 18 e 20; capítulo de Mulholland e Frajhof em Frazão e Mulholland.
+Nós sabemos o motivo, porque vimos a tabela de pontos. Carla não sabe. Ela recebeu uma frase que não explica nada e não diz com quem falar.
+
+O que ela pode exigir? E de quem?
+
+## A quem pedir
+
+A LGPD dá nome aos dois lados. Carla é a **titular**: a pessoa de quem os dados falam. A loja é a **controladora**: quem decide para quê e como usar os dados.
+
+O pedido vai para a controladora. “Foi o sistema” não é resposta, porque o sistema não é ninguém na lei. Também não adianta a loja dizer que comprou o programa de outra empresa. Quem decidiu usá-lo para negar crédito foi ela.
+
+E se Carla bater na porta errada? A empresa que não cuida daqueles dados deve dizer isso e, se souber, indicar quem cuida.
+
+## Os direitos em cinco perguntas
+
+A lista de direitos está no art. 18 da LGPD. Ela fica mais fácil de lembrar como uma conversa:
+
+| A pergunta de Carla | O direito |
+|---|---|
+| **Vocês têm dados meus? Quais?** | Confirmação e acesso (I e II) |
+| **E se estiverem errados?** | Correção (III) |
+| **Vocês precisam mesmo disto?** | Bloqueio ou eliminação do excesso (IV) |
+| **Para quem passaram?** | Saber com quem houve compartilhamento (VII) |
+| **Posso voltar atrás no meu sim?** | Revogar o consentimento (IX) e pedir a eliminação (VI) |
+
+: {tbl-colwidths="[46,54]"}
+
+O acesso costuma vir primeiro. Só dá para corrigir o que se consegue ver.
+
+O pedido é gratuito. Uma resposta simplificada sobre os dados deve ser imediata. A completa, com a origem, os critérios e a finalidade, pode levar até **15 dias**. E a lei protege quem pergunta: os dados usados no pedido não podem ser usados contra a pessoa.
+
+Se a empresa não responder, Carla pode procurar a ANPD, o Procon ou a Justiça. A ANPD exige que ela tenha procurado a empresa antes. Por isso vale guardar o protocolo.
+
+## Todo direito tem limite
+
+Alguns pedidos podem ser negados, e com razão:
+
+- **“Apaguem a minha dívida do cadastro.”** Corrigir é trocar o errado pelo certo. Se a dívida existe, o registro está certo.
+- **“Apaguem as minhas notas fiscais.”** Outra lei obriga a empresa a guardá-las.
+- **“Quero os dados do meu vizinho.”** O direito é do titular.
+- **“Apaguem tudo, retirei o meu sim.”** Parte dos dados pode ter outra base na lei, como vimos na [seção 2.3](2-3-consentimento-de-verdade.qmd).
+
+A empresa pode dizer não. Mas precisa dizer **por quê**.
+
+## Quando quem decide é o algoritmo
+
+Nenhum dos direitos acima resolve o problema de Carla. Os dados dela estão corretos. O que ela contesta é a **decisão**. Para isso existe o art. 20:
+
+> “O titular dos dados tem direito a solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses […]”
+
+O artigo junta dois pedidos diferentes. **“Expliquem”**: a empresa deve dar informações claras e adequadas sobre os critérios que usou (§ 1º). **“Olhem de novo”**: a decisão deve ser revista.
+
+Rever não é prometer outra resposta. É examinar de novo, com atenção ao que ficou de fora. Carla paga aluguel em dia há quatro anos, e a tabela de pontos não perguntou isso.
+
+E o segredo comercial? A empresa pode guardá-lo. Se ela se negar a explicar por causa dele, a ANPD pode auditar o sistema, em busca de discriminação (§ 2º). É um dos remédios que vimos para a caixa que é preta por segredo.
+
+## O tamanho da palavra “unicamente”
+
+O art. 20 fala de decisões tomadas **unicamente** por máquina. Essa palavra decide muita coisa:
+
+![Três jeitos de decidir, e onde está a disputa sobre o art. 20.](figuras/3-1-quem-decide.svg){fig-alt="Três jeitos de decidir. Só a máquina: a recusa sai na hora, e o artigo 20 vale. A pessoa carimba: alguém confirma sem examinar, e aqui está a disputa. A pessoa decide: alguém examina o caso e pode discordar, e o artigo 20 não se aplica." width="95%"}
+
+O caso do meio é o mais interessante. Uma empresa que quisesse escapar do art. 20 poderia pôr um funcionário no fim da fila para apertar “confirmar”. Há uma pessoa ali. Ela decidiu?
+
+Em Amsterdã, a Justiça enfrentou essa pergunta em 2023. A Uber tinha desligado motoristas acusados de fraude e dizia que funcionários revisavam os casos. O tribunal não se convenceu. A empresa não conseguiu mostrar que a participação humana ia além de um **ato simbólico**, nem que preparo tinham os funcionários. A Uber discordou e lembrou que, em outro caso, o tribunal reconheceu uma revisão humana de verdade.
+
+## A pessoa que confia demais
+
+Mesmo quem quer revisar bem pode falhar. Pesquisadoras puseram estudantes para operar um simulador de voo. Parte deles tinha um assistente automático. Eles sabiam que o assistente podia errar e que os instrumentos do painel não erravam. Bastava olhar.
+
+Seis vezes, o assistente deu uma orientação errada. Em média, os estudantes seguiram **3,9 das 6**. Quase um em cada quatro seguiu todas.
+
+Isso se chama **viés de automação**: a tendência de confiar demais na máquina, mesmo com a prova do erro à vista. Não é preguiça nem burrice. É o que acontece quando a tela já traz a resposta pronta, há pressa e discordar dá trabalho.
+
+Pôr uma pessoa no fim do processo, portanto, não basta. Uma revisão de verdade **examina** o caso, **ouve** quem foi afetado e **pode discordar** sem ser punida por isso.
+
+## O outro lado
+
+Toda revisão deveria ser feita por uma pessoa?
+
+Em 2019, o Congresso aprovou essa exigência, e o presidente a vetou. O argumento foi que ela inviabilizaria o negócio de muitas empresas, sobretudo as novas, e afetaria a oferta de crédito. No Senado, faltou **um voto** para derrubar o veto. O resultado é que a lei brasileira garante a revisão, mas **não garante uma pessoa** nela.
+
+O argumento não é absurdo. Um banco pode tomar milhões de decisões por dia. Pessoas também erram, se cansam e discriminam. Um segundo sistema, com outros dados, às vezes acharia o erro que um funcionário apressado não veria.
+
+Mas há coisas que nenhum formulário previu. Quem mudou de cidade para cuidar da mãe doente tem uma explicação que não cabe em coluna nenhuma. Uma pessoa pode ouvir isso. E pode responder pelo que decidiu.
+
+O assunto não está encerrado. A ANPD pôs a revisão de decisões automatizadas entre os temas a regular em 2027 e 2028. O projeto do marco legal da IA (PL 2338/2023), aprovado no Senado, prevê revisão humana em certos casos, e a Câmara adiou a votação para fevereiro de 2027. Projeto não é lei. Esta é a situação em dezembro de 2026.
+
+## Aconteceu aqui: desligado do aplicativo
+
+Um motorista foi excluído do aplicativo 99. Segundo a empresa, ele encerrava corridas longe do destino pedido. Ele foi à Justiça: disse que foi excluído sem poder se defender e que outra pessoa tinha usado os seus dados.
+
+Em junho de 2024, o Superior Tribunal de Justiça (STJ) decidiu três coisas importantes:
+
+- As informações que formam o perfil profissional do motorista são **dados pessoais**, e a LGPD as protege.
+- Ele deve **saber o motivo** da suspensão e pode **pedir a revisão**, com direito de defesa.
+- Em caso grave, a plataforma pode suspender **na hora** e ouvir depois.
+
+O motorista perdeu. Para o tribunal, ele soube do motivo e pôde se defender antes do bloqueio definitivo. Mesmo assim, a decisão interessa a todos os outros que trabalham por aplicativo: agora está escrito que existe a quem pedir e o que pedir.
+
+## Como escrever um bom pedido
+
+Um direito que ninguém sabe usar vale pouco. Um bom pedido tem cinco partes:
+
+| A parte | O que escrever |
+|---|---|
+| 1. **Quem sou** | Nome e um dado que permita achar o cadastro |
+| 2. **O que aconteceu** | A decisão, a data e o efeito em mim |
+| 3. **O que quero saber** | Que dados e critérios foram usados |
+| 4. **O que quero que façam** | Corrigir, rever, levar em conta um fato novo |
+| 5. **Como me responder** | O contato, o prazo e o número do protocolo |
+
+: {tbl-colwidths="[36,64]"}
+
+O de Carla poderia ficar assim:
+
+> Sou Carla, cliente cadastrada com este e-mail. Em 27 de setembro, meu crediário foi negado em poucos segundos, sem explicação.
+>
+> Peço que informem que dados e critérios foram usados e que a decisão seja revista (LGPD, art. 20). Na revisão, considerem que pago aluguel em dia há quatro anos. Os comprovantes estão em anexo.
+>
+> Se possível, quero que uma pessoa examine o caso. Respondam por este e-mail, com o número do protocolo.
+
+Repare no “se possível”. Carla pede uma pessoa, mas não diz que a lei obriga, porque a lei de hoje não obriga. Um pedido honesto é também um pedido mais forte. O texto é um exemplo fictício, e não um modelo jurídico.
+
+Agora leia como se você fosse a loja. Dá para responder só “política interna” de novo?
+
+## Para discutir
+
+1. Uma empresa quer escapar do art. 20 e contrata alguém para confirmar todas as recusas do sistema. Que perguntas você faria para descobrir se essa pessoa decide de verdade?
+2. Em que decisões você exigiria uma pessoa **sempre**? E em quais aceitaria outro sistema?
+3. O motorista do 99 perdeu o caso. Quem ganhou com a decisão?
+4. Um plano de saúde registrou uma doença que a cliente nunca teve. Que direito ela usa primeiro? O que pode acontecer se ela não descobrir?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, pense no tempo gasto em cada caso, na informação disponível e em quantas vezes a pessoa discordou.
+- Na pergunta 2, compare o dano de um erro e a chance de desfazê-lo.
+- Na pergunta 4, lembre para onde um dado de saúde pode ir, na [seção 2.1](2-1-privacidade-e-vigilancia.qmd).
+:::
+
+## Resumo
+
+- Você pode ver, corrigir, limitar e apagar dados seus, dentro de limites. O pedido é gratuito e vai para quem controla os dados.
+- Diante de uma decisão só da máquina, pode pedir explicação e revisão.
+- A lei de hoje não garante que uma pessoa faça a revisão.
+- Uma pessoa que só carimba não protege ninguém.
+- Um bom pedido diz o que aconteceu, o que você quer saber e o que quer que façam.
+
+## Para saber mais
+
+Leia os arts. 18 a 20 da LGPD. O capítulo de Mulholland e Frajhof, no livro de Frazão e Mulholland ([Referências](../referencias.qmd)), trata do direito à explicação de decisões automatizadas.
+
+## Fontes
+
+- BRASIL. *Lei nº 13.709/2018* (LGPD), arts. 5º, 16, 18 a 22. [Texto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm). Os direitos, os prazos e a revisão. As perguntas de Carla e o roteiro do pedido são deste livro.
+- STJ. REsp 2.135.783/DF, Terceira Turma, 18 jun. 2024. [Comentário no Dizer o Direito](https://www.dizerodireito.com.br/2024/08/a-empresa-de-transporte-por-aplicativo.html). O motorista do aplicativo.
+- TECHCRUNCH, 5 abr. 2023. [Texto](https://techcrunch.com/2023/04/05/uber-ola-gdpr-worker-data-access-rights-appeal/). A decisão de Amsterdã e a resposta da Uber.
+- SKITKA, L.; MOSIER, K. Relatório final à NASA (NCC 2-986), estudo 1. [Texto](https://ntrs.nasa.gov/api/citations/19980048379/downloads/19980048379.pdf). O simulador de voo.
+- AGÊNCIA SENADO. *Congresso conclui análise de vetos sobre proteção de dados*. 2 out. 2019. [Texto](https://www12.senado.leg.br/noticias/materias/2019/10/02/congresso-conclui-analise-de-vetos-sobre-protecao-de-dados). O veto e o motivo. A contagem dos votos vem da página do Veto nº 24/2019, no site do Congresso Nacional.
+- ANPD. Resolução nº 37, de 21 dez. 2026, conforme Atlas Público e Tele.Síntese; CORREIO BRAZILIENSE, 22 dez. 2026. O que pode mudar.
