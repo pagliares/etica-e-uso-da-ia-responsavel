@@ -23,6 +23,10 @@ A ligação entre capítulo e aula vem dos títulos dos capítulos. Confirme no 
 - **Livro, seção 1.2 (Cortella e Barros Filho):** o trecho sobre a vergonha vem de uma resenha. Conferir no livro.
 - **Livro, seção 1.3 (Magrani, Silva e Viola):** a seção só indica o capítulo como leitura. A descrição dele parte do título.
 - **Livro, seções 1.3 e 1.4 (Floridi, caps. 1, 2, 4 e 5):** partem dos artigos do autor. Comparar com os capítulos.
+- **Livro, seção 2.1 (O'Neil cap. 4):** a seção usa outras fontes no caso Corinthian. Comparar com o capítulo. Rever antes do semestre o processo da RaiaDrogasil.
+- **Livro, seção 2.2 (Kearns e Roth cap. 1):** comparar com o capítulo os casos do governador e da Netflix e a regra da moeda.
+- **Livro, seção 2.3 (Pinheiro caps. 4 e 6):** a seção parte do texto da LGPD, e não do livro. Rever antes do semestre o caso da íris.
+- **Livro, seção 2.4 (O'Neil introdução e cap. 1; Floridi cap. 7):** a seção parte de um resumo da edição em inglês e do artigo de Tsamados e outros (2021). Comparar com os capítulos.
 - **Aula 5 (O'Neil cap. 4):** conferir no livro se o caso da rede Corinthian aparece como nos slides, que usam a ProPublica e a Procuradoria-Geral da Califórnia.
 - **Aula 5 (farmácias):** a condenação da RaiaDrogasil é de primeira instância, e o resultado do processo na ANPD só aparece na versão da empresa. Rever antes do semestre.
 - **Aula 6 (Kearns e Roth cap. 1):** comparar com o livro os casos do governador e da Netflix, o k-anonimato e a regra da moeda.

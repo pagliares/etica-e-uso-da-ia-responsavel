@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -12 1052 374" width="1052" height="374" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Dois avisos de cookies</title>
+<rect x="-16" y="-12" width="1052" height="374" rx="14" fill="#f6fbfa"/>
+<text x="250" y="28" text-anchor="middle" font-size="23" font-weight="700" fill="#08292a">Aviso A</text>
+<rect x="10" y="44" width="480" height="296" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2.5"/>
+<text x="40" y="92" font-size="24" font-weight="700" fill="#08292a">Sua privacidade importa!</text>
+<text x="40" y="130" font-size="21" fill="#08292a">Usamos cookies para melhorar</text>
+<text x="40" y="158" font-size="21" fill="#08292a">a sua experiência.</text>
+<rect x="40" y="190" width="420" height="72" rx="10" fill="#0f766e"/>
+<text x="250" y="235" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">ACEITAR TUDO</text>
+<text x="250" y="306" text-anchor="middle" font-size="16" fill="#a3aeb0">gerenciar preferências</text>
+<text x="770" y="28" text-anchor="middle" font-size="23" font-weight="700" fill="#08292a">Aviso B</text>
+<rect x="530" y="44" width="480" height="296" rx="14" fill="#fff" stroke="#0f766e" stroke-width="2.5"/>
+<text x="560" y="92" font-size="24" font-weight="700" fill="#08292a">Podemos usar cookies de anúncio?</text>
+<text x="560" y="130" font-size="21" fill="#08292a">Eles contam a 12 empresas o que você</text>
+<text x="560" y="158" font-size="21" fill="#08292a">lê aqui. O site funciona sem eles.</text>
+<rect x="560" y="190" width="200" height="72" rx="10" fill="#e3f1ee" stroke="#0f766e" stroke-width="2.5"/>
+<text x="660" y="234" text-anchor="middle" font-size="25" font-weight="700" fill="#08292a">Recusar</text>
+<rect x="780" y="190" width="200" height="72" rx="10" fill="#e3f1ee" stroke="#0f766e" stroke-width="2.5"/>
+<text x="880" y="234" text-anchor="middle" font-size="25" font-weight="700" fill="#08292a">Aceitar</text>
+<text x="770" y="306" text-anchor="middle" font-size="19" fill="#08292a">Você pode mudar de ideia no rodapé do site.</text>
+</svg>

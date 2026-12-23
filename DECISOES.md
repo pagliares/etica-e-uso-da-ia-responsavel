@@ -186,3 +186,13 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 - **1.3:** traz a mesma tabela fictícia de seis pedidos da aula 3. Se uma mudar, mudar a outra.
 - **1.4:** acrescenta uma comparação entre os cinco princípios e o art. 6º da LGPD, que não está nos slides. O caso do exercício 1 não é citado, para não antecipar a resposta.
 - Três figuras dos slides foram copiadas para `livro/figuras/`, com fundo claro.
+
+## 2026-12-23 · Rascunho do capítulo 2 do livro
+
+**Em avaliação.** As seções 2.1 a 2.4 usam os mesmos casos dos slides das aulas 5 a 8.
+
+- **2.1:** dá duas medidas da queda na Wikipédia, cerca de 30% e quase 20%. O slide da aula 5 traz só a primeira.
+- **2.2:** usa as tabelas fictícias do laboratório da aula 6. Se elas mudarem, mudar a seção. Acrescenta a crítica de Barth-Jones ao caso do governador, que não está nos slides.
+- **2.3:** ensina as quatro perguntas do consentimento sem analisar uma política de privacidade, para não antecipar a resposta do exercício 2.
+- **2.4:** traz a mesma loja fictícia da aula 8. Informa que a Mathematica, que contesta O'Neil, criou o modelo de Washington. O slide correspondente da aula 8 a apresenta só como instituto de pesquisa.
+- Cinco figuras dos slides foram copiadas para `livro/figuras/`, com fundo claro.

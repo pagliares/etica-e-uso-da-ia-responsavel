@@ -3,13 +3,152 @@ title: "2.1 Privacidade e vigilância"
 subtitle: "Capítulo 2 · Privacidade, consentimento e transparência"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [5](../aulas/aula-05/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [5](../aulas/aula-05/index.qmd).
 
-## O que vem nesta seção
+São Paulo, 2018. Você espera o metrô na Linha 4-Amarela. Na porta da plataforma há uma tela com um anúncio, e você olha para ela por alguns segundos. A tela também olha para você. Uma câmera detecta o seu rosto e estima o seu gênero, a sua faixa etária e a sua emoção.
 
-- Três ideias de privacidade: ser deixado em paz, ter controle, respeitar o contexto
-- O efeito de se saber vigiado
-- Perfis e publicidade dirigida
-- Casos brasileiros: as câmeras do metrô e o CPF na farmácia
+Ninguém avisou. A empresa diz que não sabe quem você é e que só quer estatísticas: quantas pessoas olharam, por quanto tempo, com que expressão.
 
-**Na bibliografia:** O'Neil, cap. 4.
+Você perdeu alguma coisa? Se perdeu, o quê?
+
+## Três respostas para uma palavra
+
+Todos dizem que a privacidade importa, mas nem todos falam da mesma coisa. Três ideias ajudam a separar as conversas.
+
+**Ser deixado em paz.** Em 1890, os juristas americanos Samuel Warren e Louis Brandeis defenderam esse direito. O que os preocupava era uma tecnologia nova, a fotografia, usada por jornais que expunham a vida das pessoas. A ideia é que há uma parte da vida em que ninguém entra sem convite.
+
+**Ter controle.** Aqui, privacidade é poder decidir o que os outros sabem de você. A LGPD usa um nome comprido para isso: “autodeterminação informativa” (art. 2º, II).
+
+**Respeitar o contexto.** Para a filósofa Helen Nissenbaum, cada informação circula com as regras do lugar onde foi contada. O problema aparece quando ela vai para um lugar com outras regras.
+
+| | Ser deixado em paz | Ter controle | Respeitar o contexto |
+|---|---|---|---|
+| **A pergunta** | Alguém invadiu? | Eu pude escolher? | Isto deveria ter saído dali? |
+| **Um exemplo** | Ler o diário de alguém | O aplicativo que não deixa recusar | O exame médico que chega ao chefe |
+| **Pode deixar passar** | O que entregamos sem perceber | A escolha feita sem entender | Costumes que já são injustos |
+
+: {tbl-colwidths="[19,26,27,28]"}
+
+A terceira ideia explica por que a mesma informação pode ser inofensiva num lugar e grave em outro. Contar ao psicólogo que você está com depressão é parte do tratamento. Se a frase chega à empresa onde você fez uma entrevista, ela pode custar a vaga. Nenhuma palavra mudou. Mudou o destino.
+
+Voltemos ao metrô. Ninguém entrou na sua casa, e por isso a primeira ideia explica pouco. A segunda explica mais: você não pôde escolher. A terceira também: quem mostra o rosto na plataforma quer pegar um trem, e não participar de uma pesquisa de mercado.
+
+## Você é a sua informação
+
+Falamos dos nossos dados como se fossem coisas: “meus dados”, “quanto valem”, “quem comprou”. Luciano Floridi propõe outra imagem. Para ele, a informação sobre você não é uma coisa que você **tem**. Ela faz parte de quem você **é**.
+
+A diferença é prática. Um carro roubado pode ser devolvido. Um segredo espalhado, não. Violar a privacidade parece, então, menos um furto e mais uma agressão à pessoa. E a pergunta deixa de ser “quanto valem os meus dados?” e passa a ser “o que estão fazendo **comigo**?”.
+
+## “Quem não deve não teme”
+
+Você já deve ter ouvido essa frase. Ela tem um fundo razoável: há crimes que só se descobrem com investigação, e a investigação precisa de registros. Mas ela falha em pelo menos três pontos.
+
+1. **Privacidade não é esconder crime.** Todos fecham a porta do banheiro, e ninguém desconfia por isso.
+2. **A regra pode mudar.** O que hoje é inocente pode ser usado contra você amanhã, por outro chefe ou por outro governo. O registro fica.
+3. **O registro pode estar errado.** Quem não deve também teme ser confundido com outra pessoa.
+
+## O olhar que não se vê
+
+Jeremy Bentham, o utilitarista da [seção 1.2](1-2-o-que-e-etica.qmd), imaginou no século XVIII uma prisão circular, o **panóptico**. De uma torre no centro, o vigia pode ver todas as celas. Os presos não sabem quando são observados. Na dúvida, comportam-se como se o vigia estivesse sempre lá.
+
+O filósofo Michel Foucault viu nesse projeto um retrato do poder moderno. Quem se sente observado passa a **vigiar a si mesmo**. O vigia pode até ir embora.
+
+Isso acontece fora da prisão? Em junho de 2013, o mundo soube que o governo dos Estados Unidos vigiava a internet em massa. O pesquisador Jonathon Penney comparou as visitas a 48 artigos da Wikipédia em inglês ligados ao terrorismo, antes e depois da notícia. Numa análise que leva em conta a tendência anterior, a queda foi de cerca de **30%**. Na comparação simples entre as médias, foi de quase 20%.
+
+Ler uma enciclopédia não é crime, mas muita gente parece ter desistido. Penney chama isso de **efeito inibidor** (em inglês, *chilling effect*). É preciso cuidado com a conclusão: a queda veio **depois** da notícia, e outros fatos da época podem ter pesado. Não havia um grupo de comparação perfeito, porque a vigilância atingia todos.
+
+Se o efeito existe, o prejuízo não é só de cada um. Perdemos a liberdade de experimentar uma ideia sem compromisso e o direito de mudar sem que a versão de ontem nos persiga. Uma sociedade em que ninguém arrisca uma pergunta estranha também pensa menos.
+
+## De rastro a anúncio
+
+A vigilância mais comum hoje não tem torre, e quem a paga quase sempre quer vender alguma coisa.
+
+![O caminho entre o que você faz e o anúncio que aparece, simplificado.](figuras/2-1-rastro-anuncio.svg){fig-alt="Os rastros do que você faz viram um perfil; o perfil coloca você num público; o público recebe um anúncio; e a sua reação ao anúncio vira um novo rastro." width="95%"}
+
+Em geral, quem anuncia não compra o seu nome. Compra o acesso a um grupo, como “jovens que pesquisaram academia”. O serviço é gratuito porque o que está à venda é a sua atenção.
+
+O perfil mistura três tipos de dado:
+
+| Tipo | De onde vem | Exemplo |
+|---|---|---|
+| **Que você deu** | Você preencheu | Data de nascimento no cadastro |
+| **Que observaram** | O sistema registrou | Você parou 12 segundos num vídeo |
+| **Que deduziram** | Um modelo calculou | “Provavelmente vai se casar” |
+
+: {tbl-colwidths="[28,30,42]"}
+
+O terceiro tipo é o mais difícil de ver, porque você não contou nada a ninguém. A dedução pode estar certa e ser íntima. Pode também estar errada e valer do mesmo jeito.
+
+Um estudo de 2013 mostra até onde ela vai. Com 58.466 voluntários dos Estados Unidos, os pesquisadores tentaram prever características das pessoas só pelas curtidas no Facebook. Diante de dois homens, um gay e um heterossexual, o modelo acertava quem era quem em 88% das vezes. Menos de 5% dos gays curtiam páginas explicitamente gays. O modelo juntava pistas que, sozinhas, não diziam nada.
+
+Para quem estuda Ciência de Dados, a lição é incômoda. Um dado comum pode revelar um dado delicado, e ninguém precisa ter perguntado.
+
+## Aconteceu aqui: o CPF na farmácia
+
+“CPF para o desconto?” Em 2023, uma reportagem do UOL contou que o grupo RaiaDrogasil vendia publicidade dirigida a partir do histórico de compras de 48 milhões de clientes. O anunciante podia usar até 20 filtros, como idade, sexo e produtos comprados.
+
+Remédio pode revelar doença. É o caso em que a dedução nem precisa de modelo.
+
+Em fevereiro de 2025, a ANPD, órgão que fiscaliza a LGPD, abriu um processo sobre o assunto. Em junho de 2026, um juiz do Maranhão condenou a empresa a pagar R$ 10 milhões e a proibiu de exigir o CPF para dar desconto. Para ele, quem recusa e paga mais caro sofre uma **coação econômica**. A decisão é de primeira instância.
+
+A empresa afirma que cumpre a lei, que o CPF é opcional e que os dados usados na publicidade são anônimos. Disse também à Justiça que a ANPD encerrou a fiscalização sem apontar irregularidades restantes. Se a palavra “anônimos” basta, é o assunto da [seção 2.2](2-2-tirar-o-nome-basta.qmd). Se o cliente que quer o desconto escolhe livremente, é o da [seção 2.3](2-3-consentimento-de-verdade.qmd).
+
+Esta é a situação do caso até dezembro de 2026.
+
+## O outro lado
+
+A publicidade dirigida tem defensores, e os argumentos são sérios. Ela paga serviços que todos usam de graça, inclusive quem não poderia pagar. Permite que um pequeno negócio encontre clientes gastando pouco. E poupa você de anúncios sem sentido.
+
+O problema aparece quando o alvo deixa de ser o **interesse** e passa a ser a **fraqueza**. Documentos internos da Corinthian, uma rede americana de faculdades, descreviam o aluno a buscar como alguém com baixa autoestima. Segundo a acusação, ela mirava pessoas pobres com promessas de emprego enganosas. Em 2016, a Justiça da Califórnia a condenou a pagar mais de US$ 1,1 bilhão. A empresa já tinha fechado.
+
+O perfil que encontra quem quer estudar também encontra quem está desesperado. A técnica é a mesma.
+
+Há um meio-termo: o anúncio **pelo contexto** olha a página, e não a pessoa. O tênis aparece no site de corrida, igual para todos. Ninguém precisa ser seguido.
+
+## O que diz a lei
+
+- A **Constituição** protege, desde 1988, a intimidade, a vida privada, a honra e a imagem (art. 5º, X). Em 2022, ganhou um inciso próprio para os dados pessoais (LXXIX). São direitos vizinhos: o seu CPF não é íntimo, e ainda assim merece proteção.
+- No caso do **metrô**, o Tribunal de Justiça de São Paulo manteve, em 2023, a proibição de captar as imagens sem autorização. Aumentou a indenização coletiva de R$ 100 mil para R$ 500 mil. A empresa sustentava que só produzia estatísticas. A Justiça entendeu que ela não provou isso e que usou os passageiros para lucrar.
+- O **ECA Digital** (Lei nº 15.211/2025), em vigor desde março de 2026, proíbe usar perfis e análise emocional para dirigir publicidade comercial a crianças e adolescentes (arts. 22 e 26).
+
+Repare na última regra. Para quem tem 17 anos, o Brasil decidiu que não pode. Para quem tem 18, a pergunta continua aberta.
+
+## Para discutir
+
+1. As mesmas câmeras do metrô poderiam contar pessoas para pôr mais trens, ou procurar uma criança perdida. A sua resposta muda com a finalidade? Que regra você escreveria?
+2. Qual das três ideias de privacidade explica melhor o incômodo com o CPF na farmácia?
+3. Você já deixou de pesquisar, curtir ou escrever algo pensando em quem poderia ver? Isso foi prudência ou perda?
+4. Um banco descobre, pelas compras, que uma cliente está grávida, e ela não contou a ninguém. O banco pode mostrar um anúncio de fraldas? E se a dedução estiver errada?
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 1, pense também em quem seria confundido com outra pessoa e no que aconteceria com ela.
+- Na pergunta 2, aplique as três perguntas da primeira tabela, uma de cada vez. Elas podem dar respostas diferentes.
+- Na pergunta 4, imagine quem mais pode ver a tela do celular dela.
+:::
+
+## Resumo
+
+- Privacidade tem três sentidos: ser deixado em paz, ter controle e ver a informação ficar no contexto certo.
+- Quem se sente vigiado muda o que faz, mesmo sem ter feito nada de errado.
+- Um perfil junta o que você deu, o que observaram e o que deduziram.
+- Não basta perguntar que dado foi coletado. É preciso perguntar para quê e contra quem ele pode ser usado.
+
+## Para saber mais
+
+O capítulo 4 de O'Neil ([Referências](../referencias.qmd)) trata da publicidade on-line que procura pessoas vulneráveis.
+
+## Fontes
+
+- STANFORD ENCYCLOPEDIA OF PHILOSOPHY. *Privacy*. Warren e Brandeis (1890), em tradução livre.
+- NISSENBAUM, H. Privacy as contextual integrity. *Washington Law Review*, v. 79, 2004. A ideia de contexto. O quadro e os exemplos são deste livro.
+- FLORIDI, L. The ontological interpretation of informational privacy. *Ethics and Information Technology*, v. 7, 2005. A informação como parte da pessoa.
+- BENTHAM, J. *O panóptico*, 1791; FOUCAULT, M. *Vigiar e punir*, 1975.
+- PENNEY, J. Chilling effects: online surveillance and Wikipedia use. *Berkeley Technology Law Journal*, v. 31, 2016. [Texto](https://btlj.org/data/articles2016/vol31/31_1/0117_0182_Penney_ChillingEffects_WEB.pdf). Os 48 artigos, as duas medidas da queda e os limites do estudo.
+- KOSINSKI, M.; STILLWELL, D.; GRAEPEL, T. Private traits and attributes are predictable from digital records of human behavior. *PNAS*, v. 110, 2013. As curtidas.
+- TJSP. *TJSP mantém proibição de coleta de dados pela Via Quatro*. 10 maio 2023. [Texto](https://www.tjsp.jus.br/Noticias/Noticia?codigoNoticia=91605). A decisão do metrô. Os argumentos da empresa vêm da sentença da ação do Idec, processo nº 1090663-42.2018.8.26.0100.
+- MIGALHAS. *Raia Drogasil não pode exigir dado de cliente para oferta de descontos*. 3 jun. 2026. [Texto](https://www.migalhas.com.br/quentes/457426/raia-drogasil-nao-pode-exigir-dado-de-cliente-para-oferta-de-descontos). A condenação e o que a empresa informou à Justiça.
+- BAGUETE, 4 set. 2023, sobre a reportagem do UOL; ANPD, Nota Técnica nº 6/2025. A base de clientes, os filtros e o processo.
+- PROPUBLICA, 2016; PROCURADORIA-GERAL DA CALIFÓRNIA, 23 mar. 2016. O caso Corinthian.
+- BRASIL. *Constituição Federal*, art. 5º, X e LXXIX; *Lei nº 13.709/2018* (LGPD), art. 2º. [Texto da LGPD](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm).
+- BRASIL. *Lei nº 15.211, de 17 de setembro de 2025* (ECA Digital), arts. 22 e 26. [Texto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/Lei/L15211.htm).

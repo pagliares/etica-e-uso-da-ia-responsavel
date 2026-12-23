@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -12 1052 354" width="1052" height="354" role="img" font-family="Helvetica, Arial, sans-serif">
+<title>Três motivos para a caixa ser preta</title>
+<defs><marker id="s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker></defs>
+<rect x="-16" y="-12" width="1052" height="354" rx="14" fill="#f6fbfa"/>
+<rect x="60" y="12" width="230" height="96" rx="12" fill="#e3f1ee" stroke="#0f766e" stroke-width="2.5"/>
+<text x="175" y="68" text-anchor="middle" font-size="24" fill="#08292a" font-weight="700">Seus dados</text>
+<rect x="395" y="12" width="230" height="96" rx="12" fill="#08292a" stroke="#08292a" stroke-width="2.5"/>
+<text x="510" y="74" text-anchor="middle" font-size="44" fill="#e0a030" font-weight="700">?</text>
+<rect x="730" y="12" width="230" height="96" rx="12" fill="#e3f1ee" stroke="#0f766e" stroke-width="2.5"/>
+<text x="845" y="68" text-anchor="middle" font-size="24" fill="#08292a" font-weight="700">Decisão</text>
+<path d="M296,60 H386" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#s)"/>
+<path d="M631,60 H721" fill="none" stroke="#0f766e" stroke-width="4" marker-end="url(#s)"/>
+<path d="M510,112 V140 H170 V170" fill="none" stroke="#e0a030" stroke-width="3"/>
+<rect x="10" y="172" width="320" height="146" rx="12" fill="#fff" stroke="#e0a030" stroke-width="2.5"/>
+<text x="170" y="214" text-anchor="middle" font-size="24" fill="#08292a" font-weight="700">É segredo</text>
+<text x="170" y="254" text-anchor="middle" font-size="22" fill="#08292a">a empresa ou o governo</text>
+<text x="170" y="285" text-anchor="middle" font-size="22" fill="#08292a">não quer mostrar</text>
+<path d="M510,112 V140 H510 V170" fill="none" stroke="#e0a030" stroke-width="3"/>
+<rect x="350" y="172" width="320" height="146" rx="12" fill="#fff" stroke="#e0a030" stroke-width="2.5"/>
+<text x="510" y="214" text-anchor="middle" font-size="24" fill="#08292a" font-weight="700">Falta formação</text>
+<text x="510" y="254" text-anchor="middle" font-size="22" fill="#08292a">está à vista, mas só quem</text>
+<text x="510" y="285" text-anchor="middle" font-size="22" fill="#08292a">é da área entende</text>
+<path d="M510,112 V140 H850 V170" fill="none" stroke="#e0a030" stroke-width="3"/>
+<rect x="690" y="172" width="320" height="146" rx="12" fill="#fff" stroke="#e0a030" stroke-width="2.5"/>
+<text x="850" y="214" text-anchor="middle" font-size="24" fill="#08292a" font-weight="700">É complexa demais</text>
+<text x="850" y="254" text-anchor="middle" font-size="22" fill="#08292a">nem quem criou consegue</text>
+<text x="850" y="285" text-anchor="middle" font-size="22" fill="#08292a">seguir todas as contas</text>
+</svg>

@@ -3,14 +3,198 @@ title: "2.4 Transparência e caixas-pretas"
 subtitle: "Capítulo 2 · Privacidade, consentimento e transparência"
 ---
 
-[Em breve]{.selo .selo-breve} Esta seção acompanha a aula [8](../aulas/aula-08/index.qmd).
+[Em construção]{.selo .selo-construcao} Esta seção acompanha a aula [8](../aulas/aula-08/index.qmd).
 
-## O que vem nesta seção
+Washington, 2011. Sarah Wysocki dá aulas para o 5º ano. Quem observou o trabalho dela em sala deu uma boa nota: 3,2 de 4. No fim do ano, ela é demitida.
 
-- O que é um modelo
-- Opacidade, escala e dano
-- Por que a caixa é preta
-- O que é explicar uma decisão
-- Um caso brasileiro: a nota de crédito
+Metade da avaliação vinha de um modelo. Ele previa a nota que a turma deveria tirar, e a diferença entre o previsto e o obtido era o “valor” da professora. Em leitura, a previsão era 59. A média foi 54,2.
 
-**Na bibliografia:** O'Neil, cap. 1; Floridi, cap. 7.
+Por que uma turma vai pior do que o previsto? A professora pode ter ensinado mal. Ou a **previsão** pode estar errada. Como ela descobriria?
+
+## O que é um modelo
+
+A matemática Cathy O'Neil conta que tem um modelo na cabeça: o que ela usa para decidir o jantar da família. Entram o que há na geladeira, o tempo e o gosto de cada um. Sai o prato do dia. E há uma ideia de **sucesso**: a família comer bem.
+
+Quem decidiu o que é sucesso foi ela. Para as crianças, talvez fosse sobremesa.
+
+Um modelo é isso: uma versão simplificada de algo do mundo, usada para prever ou decidir. Por isso O'Neil diz que modelos são **opiniões embutidas em matemática**. Alguém escolheu o que entra, o que fica de fora e o que conta como acerto. No algoritmo das notas da [seção 1.1](1-1-um-dilema-para-comecar.qmd), entrou o histórico da escola, e ficou de fora o esforço do aluno naquele ano.
+
+Deixar coisas de fora não é defeito. Um mapa do tamanho da cidade não serviria para nada. O problema é **não saber** o que ficou de fora.
+
+## Quando um modelo é perigoso
+
+O'Neil elogia os modelos do beisebol, que preveem o desempenho dos jogadores. Os dados são públicos e medem o próprio jogo. Quando o modelo erra, o erro aparece na partida seguinte, e alguém o corrige.
+
+Outros modelos não têm nada disso. Para reconhecê-los, ela propõe três perguntas:
+
+| | A pergunta | Um sinal de alerta |
+|---|---|---|
+| **Opacidade** | Eu sei como funciona? | “O cálculo é confidencial” |
+| **Escala** | Quantas pessoas atinge? | O mesmo modelo em todo o país |
+| **Dano** | Prejudica a vida de alguém? | Perder o emprego ou a vaga |
+
+: {tbl-colwidths="[20,38,42]"}
+
+O modelo do jantar é um pouco opaco, mas só atinge uma família. Quando as três coisas se juntam, O'Neil fala em **arma de destruição em massa**, a expressão que dá título ao livro dela.
+
+## A pista que o modelo não viu
+
+Volte à professora. O modelo fazia a previsão a partir das notas dos **anos anteriores**. E se elas estivessem infladas?
+
+Dos 25 alunos de Sarah Wysocki, 14 vinham de uma mesma escola. Ela estava sob suspeita, porque os testes de 2010 tinham um número incomum de respostas apagadas e refeitas. Se houve fraude, a previsão ficou alta demais, e a professora seguinte pagou a conta.
+
+Ela recorreu e perdeu. A comissão respondeu que investigar fraude não cabia no recurso e que a nota continuava válida. A rede de ensino disse que confiava na avaliação e que diferenças tão grandes entre a nota do modelo e a da sala de aula eram raras.
+
+Não sabemos se o modelo errou. O ponto é outro: a professora tinha uma hipótese razoável e nenhum lugar onde testá-la.
+
+## O outro lado
+
+A Mathematica, instituto que criou o modelo de Washington, contestou O'Neil. O sistema usava **várias medidas**, e não só o modelo. Avaliadores de fora também assistiam às aulas, e uma divergência constante seria notada. O método, segundo o instituto, foi descrito em relatórios públicos, com o programa disponível para baixar.
+
+Vale lembrar que quem responde é parte interessada. Mas o último argumento merece atenção, porque mostra que a palavra “opaco” esconde perguntas diferentes. O método podia ser público, e ainda assim a professora não conseguir conferir a **própria** nota.
+
+Suponha também que o sistema tenha melhorado as escolas na média. Isso é importante. Mas responde a quem pode ter sido demitido por engano?
+
+## Por que a caixa é preta
+
+Chamamos de **caixa-preta** o sistema de que vemos a entrada e a saída, mas não o caminho. A pesquisadora Jenna Burrell separou três motivos para isso:
+
+![Uma caixa pode ser preta por três motivos diferentes.](figuras/2-4-caixa-preta.svg){fig-alt="Dados entram numa caixa-preta e sai uma decisão. A caixa pode ser preta por três motivos: é segredo, falta formação para entender ou ela é complexa demais até para especialistas." width="92%"}
+
+Separar os motivos é útil porque cada um pede um remédio:
+
+| O motivo | Um remédio possível | O que ele não resolve |
+|---|---|---|
+| **É segredo** | Auditoria por alguém de fora, com sigilo | A pessoa afetada continua sem ver |
+| **Falta formação** | Explicação em linguagem comum | Simplificar pode esconder um erro |
+| **É complexa demais** | Usar um modelo mais simples | Às vezes, ele erra mais |
+
+: {tbl-colwidths="[25,39,36]"}
+
+Publicar o código abre a primeira caixa e deixa as outras duas fechadas.
+
+O segredo pode ter razões legítimas. A empresa teme que os clientes trapaceiem e que os concorrentes copiem. Mas ele pesa menos quando a decisão é sobre o emprego de alguém. Em Houston, em 2017, professores avaliados por um modelo parecido foram à Justiça. A fórmula era segredo comercial, e ninguém conseguia refazer a conta. O juiz rejeitou parte dos pedidos, mas deixou o processo seguir num ponto: quem não pode conferir a nota não tem como se defender. No acordo, a rede desistiu de demitir com base em notas que não se podem verificar.
+
+## Mostrar tudo também esconde
+
+A solução seria, então, publicar tudo? Lembre as políticas de privacidade da [seção 2.3](2-3-consentimento-de-verdade.qmd). Estava tudo lá, e ninguém leu.
+
+Transparência não é despejar informação. Quarenta páginas de termos técnicos parecem transparentes. Transparente é dizer o que pesou **na sua** decisão, o que o sistema não consegue fazer e com quem falar para contestar. Floridi e Matteo Turilli observam que a transparência não é um fim em si. Ela **torna possíveis** outras práticas, como cobrar e corrigir. Malfeita, atrapalha.
+
+A opacidade é um dos seis problemas éticos que Floridi e colegas veem nos algoritmos:
+
+| O problema | Em uma frase |
+|---|---|
+| **Prova inconclusiva** | Achou uma coincidência e agiu como se fosse causa |
+| **Prova inacessível** | Ninguém consegue examinar |
+| **Prova enganosa** | Os dados já vieram distorcidos |
+| **Resultado injusto** | Um grupo perde mais do que outro |
+| **Efeito transformador** | Muda o que as pessoas veem e escolhem |
+| **Falta de rastro** | Não se acha quem responde |
+
+: {tbl-colwidths="[35,65]"}
+
+No caso da professora, a prova era inacessível para ela e pode ter sido enganosa. Um problema escondeu o outro.
+
+## Acertar pelo motivo errado
+
+Alguém pode dizer: se o modelo acerta, que diferença faz saber por quê?
+
+Pesquisadores treinaram um modelo para separar fotos de lobos e de *huskies*, cães muito parecidos com eles. Mostraram dez respostas a 27 alunos de pós-graduação que já tinham estudado aprendizado de máquina. Oito estavam certas. Dez alunos disseram confiar no modelo.
+
+Depois, mostraram **que partes da foto** tinham pesado em cada resposta. O modelo olhava para o fundo, e não para o animal. Nas fotos de treino, todos os lobos estavam na neve, e nenhum *husky* estava. Era um detector de neve. Só três alunos continuaram confiando.
+
+O defeito foi posto de propósito, para o teste. Mas a pergunta serve para qualquer modelo: qual é a “neve” aqui? Na escolha de candidatos a um emprego, pode ser o nome da escola. O modelo do banco, na [seção 1.3](1-3-por-que-a-ia-levanta-questoes-eticas.qmd), usava o bairro.
+
+## Explicar para quem?
+
+A mesma decisão pede explicações diferentes:
+
+| Quem pergunta | O que precisa saber |
+|---|---|
+| **A pessoa afetada** | Por que eu? O que posso fazer? |
+| **Quem usa o sistema** | Quando devo desconfiar do resultado? |
+| **Quem criou o modelo** | Ele aprendeu a coisa certa? |
+| **Quem fiscaliza** | Ele trata grupos de forma desigual? |
+
+: {tbl-colwidths="[35,65]"}
+
+Para a pessoa afetada, uma forma simples é a explicação **contrafactual**: dizer o que precisaria ser diferente. O exemplo é de um artigo de 2017:
+
+> “O empréstimo foi negado porque a sua renda anual era de 30 mil libras. Se fosse de 45 mil, o empréstimo teria sido oferecido.”
+
+Ela não abre a caixa e, mesmo assim, ajuda a entender, a contestar um dado errado e a saber o que mudar.
+
+Veja como funciona numa loja fictícia, que aprova o crediário de quem faz **60 pontos ou mais**. Todos começam com 50. Cada parcela atrasada no ano tira 15. Ter mais da metade da renda comprometida com dívidas tira 20. Ser cliente há mais de dois anos soma 20.
+
+| | A situação | A conta | A explicação |
+|---|---|---|---|
+| **Ana** | 1 atraso, 30% em dívidas, cliente há 3 anos | 50 − 15 + 20 = **55** | Sem a parcela atrasada, teria 70 |
+| **Bruno** | Nenhum atraso, 60% em dívidas, cliente há 5 anos | 50 − 20 + 20 = **50** | Se devesse até metade da renda, teria 70 |
+| **Carla** | Nenhum atraso, 10% em dívidas, cliente há 6 meses | **50** | Se fosse cliente há mais de 2 anos, teria 70 |
+
+: {tbl-colwidths="[12,33,26,29]"}
+
+Os três foram negados, por motivos diferentes. Ana e Bruno podem fazer alguma coisa. Carla nunca atrasou nada e só pode esperar.
+
+A explicação não diz se a regra é **justa**. “Se morasse em outro bairro” também é uma contrafactual correta. Mas só podemos discutir a regra que barrou Carla porque ela está à vista.
+
+## Explicar depois ou nascer claro?
+
+Há dois caminhos. Um é usar um segundo programa para explicar a caixa-preta, como no caso da neve. Essa explicação é uma aproximação e pode errar o motivo. O outro é usar, desde o começo, um modelo legível, como a regra da loja.
+
+A cientista da computação Cynthia Rudin defende o segundo para decisões graves. Para ela, é um mito que o modelo mais complicado sempre acerta mais. Em dados de tabela, a diferença costuma ser pequena. Em imagem e texto, os modelos complexos costumam ganhar. Por isso a escolha depende do problema, e precisa ser feita e justificada por alguém.
+
+## O que diz a lei: a sua nota de crédito
+
+Lojas e bancos consultam uma nota, o *score*, que estima a chance de cada pessoa pagar as contas. Consumidores foram à Justiça contra ela. Em 2014, o Superior Tribunal de Justiça (STJ) decidiu que a nota é **permitida** e **não precisa** do seu consentimento. Mais tarde, a LGPD incluiu a proteção do crédito entre as hipóteses do art. 7º (inciso X).
+
+Mas há limites:
+
+- **Você pode pedir** as informações suas que entraram na conta e as fontes delas (Súmula 550).
+- **A empresa pode guardar** a fórmula, que é segredo empresarial.
+- **Não pode entrar** informação sensível ou excessiva. O relator deu um exemplo: o time de futebol.
+- **Pode haver indenização** se o crédito for negado por um dado errado ou velho.
+
+É como receber os ingredientes sem a receita. Dá para achar um ingrediente estragado. Não dá para conferir se o bolo foi bem feito.
+
+Na seção anterior, a proteção vinha do seu “sim”. Aqui não há “sim”, e ela precisa vir da transparência. E se você quiser que alguém **refaça** a decisão? É o assunto da [seção 3.1](3-1-meus-direitos-diante-do-algoritmo.qmd).
+
+## Para discutir
+
+1. Dê uma nota de 0 a 2 para a opacidade, a escala e o dano da lista de vídeos sugeridos para você. E para o sorteio de vagas numa creche? Um sistema fácil de entender é sempre justo?
+2. A empresa diz que, se abrir a fórmula, os clientes vão trapacear. Em que casos esse argumento vale?
+3. A regra da loja é injusta com Carla? Quem costuma não ter histórico?
+4. “Prezada Carla, seu pedido foi negado por política interna de crédito.” Reescreva em até cinco linhas.
+
+::: {.callout-tip collapse="true"}
+## Pistas para pensar
+- Na pergunta 2, imagine o que os clientes fariam se soubessem a regra. Pagar as contas em dia seria trapaça?
+- Na pergunta 3, pense em quem está começando: jovens, pessoas que mudaram de cidade ou de país.
+- Na pergunta 4, inclua o motivo, o que precisaria ser diferente e quem responde.
+:::
+
+## Resumo
+
+- Um modelo é uma simplificação, com escolhas de quem o fez.
+- Opacidade, escala e dano, juntos, tornam um modelo perigoso.
+- A caixa pode ser preta por segredo, por falta de formação ou por complexidade, e cada motivo pede um remédio.
+- Acertar não prova que o motivo é bom.
+- Uma boa explicação serve a quem recebe a decisão: ajuda a entender, contestar e agir.
+
+## Para saber mais
+
+O capítulo 1 de O'Neil explica o que é um modelo. Floridi, no capítulo 7, trata dos problemas éticos dos algoritmos. Os dois estão nas [Referências](../referencias.qmd).
+
+## Fontes
+
+- O'NEIL, C. *Algoritmos de destruição em massa*, introdução e cap. 1. O jantar, o beisebol e as três perguntas, a partir de um resumo da edição em inglês. A sobremesa e o mapa são deste livro.
+- THE WASHINGTON POST. *“Creative … motivating” and fired*, mar. 2012. O caso da professora, lido numa [cópia da reportagem](https://nycrubberroomreporter.blogspot.com/2012/03/creative-motivating-and-fired.html).
+- MATHEMATICA. *Beware hyped claims of WMD*. [Texto](https://www.mathematica.org/blogs/beware-hyped-claims-of-wmd). A resposta a O'Neil.
+- *Houston Federation of Teachers v. Houston ISD*, decisão de 4 maio 2017; EDUCATION WEEK, 26 out. 2017. O caso de Houston e o acordo.
+- BURRELL, J. How the machine “thinks”. *Big Data & Society*, 2016. [Resumo](https://www.ischool.berkeley.edu/research/publications/2016/how-machine-thinks-understanding-opacity-machine-learning-algorithms). Os três motivos. Os remédios são deste livro.
+- TSAMADOS, A. et al. The ethics of algorithms: key problems and solutions. *AI & Society*, 2021. Os seis problemas, em tradução livre, e a citação de TURILLI e FLORIDI, 2009.
+- RIBEIRO, M. T.; SINGH, S.; GUESTRIN, C. “Why should I trust you?”. *KDD*, 2016. [Texto](https://arxiv.org/pdf/1602.04938). Lobos e *huskies*.
+- WACHTER, S.; MITTELSTADT, B.; RUSSELL, C. *Counterfactual explanations without opening the black box*, 2017. [Texto](https://arxiv.org/pdf/1711.00399). O exemplo do empréstimo, em tradução livre.
+- RUDIN, C. Stop explaining black box machine learning models for high stakes decisions. *Nature Machine Intelligence*, 2019. [Texto](https://ar5iv.labs.arxiv.org/html/1811.10154). A frase sobre imagem e texto é deste livro.
+- MIGALHAS, nov. 2014, sobre os REsp 1.419.697 e 1.457.199. [Texto](https://www.migalhas.com.br/quentes/211128/sistema-scoring-e-licito-mas-deve-respeitar-privacidade-e-transparencia); STJ, Súmula 550, 2015. A nota de crédito.
