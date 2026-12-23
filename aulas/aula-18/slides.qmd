@@ -1,0 +1,369 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 18 · Retrospectiva"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Retrospectiva {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 18
+:::
+
+## Roteiro da aula
+
+- O dilema da aula 1, de novo
+- Por que somos honestos, e quando deixamos de ser
+- O que muda quando a IA responde por nós
+- O curso inteiro em seis perguntas
+- O seu compromisso
+
+## Para começar
+
+**A sua autoavaliação já deve estar no Moodle.** Se ainda não enviou, envie agora. A partir daqui, nada do que dissermos pode mudar o que você escreveu, e isso ajuda a conversa a ser **franca**.
+
+**Separe o que você trouxe:**
+
+- a **meia página** da aula 1, sobre o algoritmo das notas;
+- o seu **compromisso ético**, em poucas linhas.
+
+Não trouxe? Escreva **agora**, numa frase, o que lembra da sua primeira posição (2 min).
+
+# O dilema da aula&nbsp;1, de novo {background-color="#08292a"}
+
+## E se o Enem fosse cancelado?
+
+Uma emergência cancela o Enem. O governo propõe um algoritmo que calcula a nota pela **classificação dos alunos**, feita pelos professores, e pelo **desempenho da escola** nos anos anteriores.
+
+**Sozinho (5 min).** Releia a sua posição de agosto:
+
+1. O que você **manteria**, palavra por palavra?
+2. O que hoje parece **ingênuo** ou apressado?
+3. Que **palavra** você usa agora e não conhecia, ou usava de outro jeito?
+
+::: {.legenda-figura}
+Situação fictícia, criada para a disciplina e apresentada na aula 1.
+:::
+
+## O que cada unidade acrescentou
+
+| O que vimos | A pergunta sobre o algoritmo das notas |
+|:-----------------------------|:---------------------------------------------------------|
+| **Ética** (1 a 4) | Está certo dar a um aluno a nota da **escola** dele? |
+| **Privacidade** (5 e 6) | Quem mais vai ver a classificação dos alunos? |
+| **Consentimento e transparência** (7 e 8) | O aluno entende como a nota saiu? |
+| **Direitos e deveres** (9 e 11) | Ele pode pedir que **uma pessoa** reveja? |
+| **Responsabilidades** (12 e 13) | Quem responde pela vaga que ele perdeu? |
+| **Impactos sociais** (14 e 15) | O erro cai mais sobre que **grupo**? |
+
+**Para discutir:** qual dessas perguntas você **não faria** em agosto?
+
+## Atividade: três condições
+
+**Em grupos de três ou quatro (10 min).** Desta vez, o governo pergunta **a vocês** em que condições o algoritmo poderia ser usado.
+
+Escrevam **três condições**. Cada uma precisa ter:
+
+- **o que** será feito, e **quem** faz;
+- **como** alguém de fora confere;
+- o que acontece se **não** for cumprida.
+
+Se o grupo acha que ele **não deve** ser usado, escrevam o que pôr no lugar e respondam ao melhor argumento de quem discorda.
+
+**Com a turma:** cada grupo lê a condição **mais importante**.
+
+## O que uma boa condição tem
+
+| Em vez de… | Prefira… |
+|:-----------------------------------|:-------------------------------------------------------|
+| “O algoritmo deve ser justo.” | “Antes de valer, o governo publica quantas notas **caem**, por tipo de escola.” |
+| “Deve haver transparência.” | “Cada aluno recebe a conta da **própria** nota.” |
+| “Cabe recurso.” | “Uma pessoa responde em **cinco dias**, antes da matrícula.” |
+| “Se der errado, a gente revê.” | “Se mais de 10% das notas caírem, vale a **do professor**.” |
+
+**Levante a mão, como na aula 1:** você usaria o algoritmo? **Sim**, **não** ou **com condições**. O que mudou desde agosto?
+
+::: {.legenda-figura}
+Frases e números fictícios, escritos para a disciplina.
+:::
+
+# Por que somos honestos? {background-color="#08292a"}
+
+## Atividade: o dado secreto
+
+**Todos juntos (8 min).** Sorteie um número de 1 a 6 no celular, **sem mostrar**. **Imagine** que você ganharia em reais o número que dissesse, sem ninguém conferir.
+
+1. Escreva num papel, **sem nome**, o número que você **diria**.
+2. Contamos os papéis no quadro, de 1 a 6.
+
+**Para discutir:** se todos disserem a verdade, como fica o quadro? Dá para saber **quem** mentiu? E se **a turma** mentiu?
+
+::: {.callout-note appearance="simple"}
+Como a moeda da aula 6: mostra o **grupo** sem expor **ninguém**. E o acaso também desequilibra o quadro.
+:::
+
+::: {.legenda-figura}
+Versão sem prêmio de um experimento muito repetido: FISCHBACHER, U.; FÖLLMI-HEUSI, F., 2013.
+:::
+
+## Mentimos menos do que poderíamos
+
+Um estudo juntou dezenas de jogos como esse, com dinheiro e **32 mil** pessoas.
+
+:::: {.columns}
+::: {.column width="34%"}
+::: {.numero-grande}
+3/4
+:::
+do que daria para ganhar mentindo, em média, **ficou na mesa**.
+:::
+::: {.column width="66%"}
+A melhor explicação junta duas vontades:
+
+- **ser** honesto;
+- **parecer** honesto.
+:::
+::::
+
+**Para discutir:** se ninguém **pudesse** desconfiar, o resultado seria outro?
+
+::: {.legenda-figura}
+Fonte: ABELER, J.; NOSENZO, D.; RAYMOND, C. Preferences for truth-telling. *Econometrica*, v. 87, 2019. Os números são da versão preliminar (IZA, 2016), com 72 estudos. A versão final reúne 90.
+:::
+
+## E quando é a própria nota?
+
+**Universidade de Cádiz, Espanha.** Numa disciplina, 122 alunos deram nota a si mesmos. Só para **metade** ela valia ponto.
+
+| | Aluno | Professor | As duas andavam juntas? |
+|:----------------------|:--------:|:----------:|:--------------------------|
+| **Não valia** | 6,9 | 6,8 | **Um pouco** |
+| **Valia 5%** | 7,7 | 7,4 | **Quase nada** |
+
+- A nota **não disparou**, mas deixou de mostrar **quem** tinha ido bem.
+- Uns queriam a **nota máxima**. Outros temiam parecer **egoístas**.
+
+**Para discutir:** é mentir ou é não saber **medir a si mesmo**?
+
+::: {.legenda-figura}
+Fonte: TEJEIRO, R. et al. Summative self-assessment in higher education. *EJREP*, v. 10, 2012. Correlações: 0,33 e 0,10. A diferença entre as médias não foi significativa.
+:::
+
+## Quando a medida vira meta
+
+> Quando uma medida vira uma **meta**, ela deixa de ser uma boa medida.
+
+| A medida | O que ela mostrava | O que acontece quando vira meta |
+|:----------------------|:-------------------------|:--------------------------------------|
+| **Cliques** (aula 11) | Interesse | Título que engana |
+| **Nota** (aula 8) | Aprendizado | Suspeita de resposta apagada |
+| **Palavras** (aula 15) | Experiência | Currículo feito para o robô |
+| **A sua nota** | Reflexão | ? |
+
+**Para discutir:** quem erra: quem **infla** a nota ou quem criou o **incentivo**?
+
+::: {.legenda-figura}
+A frase é da antropóloga Marilyn Strathern (1997), em tradução minha. A ideia é a lei de Goodhart. O quadro é meu.
+:::
+
+## Três regras, três tentações
+
+| A regra | A tentação | Quem sai prejudicado |
+|:-------------------------------|:-----------------------------|:-----------------------------|
+| **Vale a nota que você pedir** | Pedir 1,0 | Quem foi franco |
+| **O professor corrige a sua nota** | Adivinhar a nota do professor | Quem se avalia de outro jeito |
+| **Vale a justificativa** (a nossa) | ? | ? |
+
+**Em duplas (7 min):**
+
+1. Preencham a **última linha**. Alguém inventaria uma falha só para parecer franco?
+2. Proponham **uma mudança** na regra para a próxima turma.
+
+**Ninguém precisa contar** que nota se deu.
+
+## E se a IA responde por você?
+
+Em **2025**, um estudo repetiu o jogo do dado. Dava para mandar **uma IA** informar o número. **Disseram a verdade:**
+
+![](delegar.svg){fig-alt="Barras com a parte de pessoas honestas. Quem informa o número por conta própria: 95 por cento. Quem dá uma regra exata à IA: cerca de 75 por cento. Quem dá só um objetivo à IA: de 12 a 16 por cento." width="85%" .nostretch}
+
+Quem dá **só um objetivo**, como “ganhe o máximo”, não **mandou** mentir. **Para discutir:** onde isso já aparece?
+
+::: {.legenda-figura}
+Fonte: KÖBIS, N. et al. Delegation to artificial intelligence can increase dishonest behaviour. *Nature*, 2025, conforme o Instituto Max Planck. Foram 13 estudos, com mais de 8 mil pessoas.
+:::
+
+## O dever não se delega
+
+| Você pode passar à IA | Continua sendo seu |
+|:-------------------------------------|:---------------------------------------------|
+| Fazer a conta | Dizer **para que** serve a conta |
+| Sugerir um texto | **Assinar** embaixo do que ele afirma |
+| Ordenar os candidatos | Explicar por que **aquela** pessoa ficou de fora |
+| Avisar de um risco | **Parar** quando o risco é grande |
+
+**Uma regra simples:** dê à IA instruções que você teria coragem de **mostrar** a quem será afetado.
+
+**Para discutir:** a lente das **virtudes** diz que viramos aquilo que praticamos. O que se **pratica** quando a IA faz a parte desconfortável?
+
+::: {.legenda-figura}
+Quadro meu. As virtudes estão na aula 2, e a responsabilidade, na aula 13.
+:::
+
+# O curso em seis perguntas {background-color="#08292a"}
+
+## Para levar no bolso
+
+Diante de **qualquer** sistema que decide sobre pessoas:
+
+1. **Para quê?** Quem escolheu o que conta como acerto?
+2. **Com que dados?** As pessoas sabem, e puderam dizer **não**?
+3. **Dá para entender?** E para **contestar**?
+4. **Erra com quem?** Alguém mediu por grupo?
+5. **Quem responde** quando der errado?
+6. **Quem ganha e quem paga?**
+
+**Para discutir:** qual é a mais **difícil** de fazer numa reunião de trabalho?
+
+::: {.legenda-figura}
+Resumo meu, a partir das 17 aulas.
+:::
+
+## O passado não decide sozinho
+
+Na conclusão que vocês leram, O'Neil lembra que os modelos **codificam o passado**. Eles não **inventam o futuro**: isso exige imaginação moral, e só pessoas têm.
+
+- O programa da Amazon aprendeu com quem **já** se candidatava.
+- O algoritmo das notas aprendeu quem **tirou** nota boa.
+- Nenhum deles sabe quem **deveria** ter tido a chance.
+
+**Em duplas (4 min):** escolham um sistema do curso ou dos seminários. Que **futuro diferente** ele poderia ajudar a construir, se alguém mudasse o **objetivo** dele?
+
+::: {.legenda-figura}
+Fonte: O'NEIL, *Algoritmos de destruição em massa*, conclusão. Tradução da ideia minha, a partir da edição em inglês.
+:::
+
+## O verde e o azul
+
+Floridi termina o livro com duas cores:
+
+:::: {.columns}
+::: {.column width="50%"}
+**O verde**
+
+Os lugares onde vivemos: a natureza, mas também as cidades e o que construímos.
+:::
+::: {.column width="50%"}
+**O azul**
+
+As tecnologias digitais, do celular à IA.
+:::
+::::
+
+Para ele, o **projeto humano** do nosso século é juntar as duas: usar o azul **a favor** do verde e das pessoas.
+
+**Para discutir:** pense no *data center* da aula 15. Ali, o azul está a favor do verde? O que teria de mudar para estar?
+
+::: {.legenda-figura}
+Com base em FLORIDI, L., ensaio sobre o verde e o azul publicado pela Pirelli. É o tema da conclusão do livro *The ethics of artificial intelligence*, cap. 13. Resumo meu.
+:::
+
+# O seu compromisso {background-color="#08292a"}
+
+## Um juramento basta?
+
+Depois da crise financeira de **2008**, dois especialistas escreveram um juramento, como o dos médicos, para quem **faz modelos**. Em resumo:
+
+- Vou lembrar que **eu não fiz o mundo**, e que ele não obedece às minhas equações.
+- Não vou me **impressionar** demais com a matemática.
+- Não vou dar a quem usa o modelo uma **falsa segurança** sobre ele.
+
+O'Neil cita esse juramento, mas avisa: **sozinho, ele não basta**. Quem tem chefe sofre pressão. É preciso também **lei** e **auditoria**.
+
+**Para discutir:** se não basta, para que serve?
+
+::: {.legenda-figura}
+Fontes: DERMAN, E.; WILMOTT, P. *The Financial Modelers' Manifesto*, 07/01/2009; O'NEIL, conclusão. Resumo e tradução meus.
+:::
+
+## Um compromisso que dá para cumprir
+
+| Em vez de… | Prefira… |
+|:----------------------------------|:-------------------------------------------------------|
+| “Serei ético.” | “Antes de usar dados de pessoas, vou perguntar **de onde vieram**.” |
+| “Vou combater o viés.” | “Vou medir o erro **por grupo** e mostrar a tabela.” |
+| “Nunca vou errar.” | “Quando errar, vou avisar **no mesmo dia**.” |
+| “Usarei bem a IA.” | “Não vou assinar o que **não conferi**.” |
+
+**Três testes:** cabe numa frase? Alguém poderia **conferir**? Ainda vale quando **custar** alguma coisa?
+
+::: {.legenda-figura}
+Frases fictícias, escritas para a disciplina.
+:::
+
+## Atividade: troque com alguém
+
+**Em duplas (8 min).** Leia o seu compromisso para um colega, se quiser. Se preferir guardar, leia só **uma frase**.
+
+1. Quem ouve pergunta: **“em que situação isso seria difícil?”**
+2. Quem escreveu **reescreve** uma frase, para ela resistir a essa situação.
+3. Escreva no papel a data de **15/12/2029** e guarde.
+
+**Quem quiser**, lê em voz alta. É a última vez que falamos juntos, e as frases podem ser **curtas**.
+
+::: {.callout-note appearance="simple"}
+**O compromisso não vale nota e não é entregue.** Pelo que vimos hoje, é melhor assim.
+:::
+
+## Agora, avaliem a disciplina
+
+É a sexta pergunta do seminário, aplicada a **estas aulas**. Num papel, **sem nome (5 min)**:
+
+| | O quê? | Por quê? |
+|:---------------------|:-----------------------------|:-----------------------------|
+| **Manter** | | |
+| **Mudar** | | |
+| **Abandonar** | | |
+
+- Vale tudo: um caso, uma regra, o ritmo, o meu jeito de conduzir.
+- **Dobre** o papel e deixe na mesa. Vou ler **todos**, depois de lançar as notas.
+
+**Vocês também me avaliam sem incentivo para inflar.** Sejam francos.
+
+## Antes de ir
+
+- **Dúvida sobre uma nota?** Fale comigo e diga que ponto você quer rever.
+- **Quem não chegou a 6,0** tem direito ao Instrumento de Recuperação de Aprendizagem. As datas dele e da Prova Especial serão avisadas.
+- **O site continua no ar**, com slides, laboratórios e referências.
+
+::: {.callout-tip appearance="simple"}
+**Para continuar:** a votação do marco legal da IA, o julgamento sobre os aplicativos e as regras da ANPD vão mudar o que estudamos aqui. Agora você sabe **que perguntas fazer** quando mudarem.
+:::
+
+## O que fica do curso
+
+- Um algoritmo é cheio de **escolhas**, e escolhas têm **autor**.
+- Legal, possível e lucrativo não são sinônimos de **certo**.
+- Quem paga o custo quase nunca está **na sala**. Alguém precisa lembrar dessa pessoa.
+- Uma boa posição tem **motivo**, ouve o outro lado e aceita **mudar**.
+
+**Na aula 1**, perguntei se você usaria o algoritmo. A pergunta que fica é outra: **que tipo de profissional** vai estar do lado de dentro quando alguém propuser o próximo?
+
+## Obrigado {.center}
+
+Foi bom pensar com vocês.
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>

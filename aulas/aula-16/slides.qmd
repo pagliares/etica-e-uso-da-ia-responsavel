@@ -1,0 +1,119 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 16 · Seminários I"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Seminários I {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 16
+:::
+
+## Como vai ser hoje
+
+| Horário | O que acontece |
+|:--------------------|:--------------------------------------------------------|
+| **19h00 a 19h10** | Combinados e preparação do primeiro grupo |
+| **19h10 a 20h20** | Apresentações e perguntas |
+| **20h20 a 20h35** | Conversa: o que os casos têm em comum |
+| **20h35 a 20h40** | Autoavaliação e próxima aula |
+
+O tempo de cada grupo depende de **quantos** apresentam hoje:
+
+| Grupos no dia | Apresentação | Perguntas |
+|:-------------:|:------------:|:---------:|
+| 4 | 12 min | 5 min |
+| 5 | 10 min | 4 min |
+| 6 | 8 min | 3 min |
+
+## Para quem apresenta
+
+- Os slides já devem estar no **Moodle**. O próximo grupo fica **pronto**, ao lado do projetor.
+- Mostro um cartão quando faltarem **2 minutos** e outro no **fim**.
+- **Todos falam**, e qualquer um pode responder.
+- Se o caso mudou, digam **a data** em que conferiram.
+- Não sabem? Digam **“não encontramos”** e onde procuraram.
+- Usaram IA? Mostrem a **declaração** de uso.
+
+::: {.callout-note appearance="simple"}
+Ficar nervoso é normal e **não tira ponto**. Avalio a análise.
+:::
+
+## Para quem assiste
+
+**Anote, para cada grupo**, uma linha com três coisas:
+
+| Grupo e sistema | Quem ganha e quem paga | Minha pergunta |
+|:--------------------------|:--------------------------|:--------------------------|
+| 1. | | |
+| 2. | | |
+| 3. | | |
+
+- Vamos usar a **segunda coluna** na conversa do fim.
+- Se ninguém perguntar, eu escolho uma linha e peço que alguém **leia** a sua pergunta.
+- Discordar de um argumento **não é atacar** quem o defende. Vale o combinado da aula 1.
+
+## Uma boa pergunta
+
+| Em vez de… | Prefira… |
+|:----------------------------------|:------------------------------------------------------------|
+| “Vocês não acham isso errado?” | “**Quem** perde se a recomendação de vocês for seguida?” |
+| “E a LGPD?” | “A pessoa consegue pedir revisão? **A quem?**” |
+| “Gostei muito.” | “Que **fato novo** faria vocês mudarem de posição?” |
+| “Isso não funciona.” | “Como vocês **mediriam** se deu certo?” |
+
+Pergunta boa **ajuda** o grupo a mostrar o que pensou. Ela não é uma armadilha.
+
+::: {.legenda-figura}
+Frases fictícias, escritas para a disciplina.
+:::
+
+## Apresentações {.center}
+
+**Celulares no silencioso. Atenção no grupo.**
+
+Anote: quem ganha, quem paga e a sua pergunta.
+
+## O que os casos têm em comum?
+
+**Com a turma (15 min).** Olhem a segunda coluna das anotações:
+
+1. Quem **paga** apareceu em mais de um caso? Que pessoas são essas?
+2. Que **princípio** da aula 4 entrou em conflito mais vezes?
+3. Que pergunta **ninguém** conseguiu responder por falta de informação pública?
+4. Algum grupo recomendou **abandonar** o sistema? O que o convenceu?
+
+::: {.callout-tip appearance="simple"}
+**Guarde as anotações.** Na próxima aula, comparamos os casos das duas noites.
+:::
+
+## Para casa
+
+No mínimo **1h40**, até 12/12: a sua **autoavaliação**.
+
+- **Reunir as evidências** (40 min): a prévia da aula 11, os exercícios, as suas anotações e a sua parte no seminário.
+- **Escrever a justificativa**, em cerca de uma página, com a nota de 0 a 1,0 (1h).
+
+A entrega é pelo **Moodle**, até o início da aula de **quarta, 15/12**.
+
+::: {.callout-important appearance="simple"}
+**Avalio a qualidade e a coerência da justificativa, e não a nota que você se deu.** Se você ainda vai apresentar no dia 13, deixe um espaço para contar como foi.
+:::
+
+## Até segunda, 13/12 {.center}
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>

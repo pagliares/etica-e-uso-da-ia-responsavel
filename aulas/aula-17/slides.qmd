@@ -1,0 +1,107 @@
+---
+title: "Ética e uso da IA responsável"
+subtitle: "Bacharelado em Ciência de Dados · 2027/02"
+pagetitle: "Aula 17 · Seminários II"
+author:
+  - name: "Prof. Rodrigo Martins Pagliares"
+    affiliation: "Instituto de Ciências Sociais Aplicadas (ICSA) · UNIFAL-MG"
+title-slide-attributes:
+  data-background-image: ../../recursos/capa/capa-orbitas.svg
+  data-background-size: cover
+  data-background-color: "#08292a"
+format:
+  revealjs:
+    slide-number: true
+    history: false
+    footer: "[← Página da aula](index.html) · [Slides em PDF](slides.pdf) · [Site da disciplina](../../index.html)"
+    css: ../../recursos/slides.css
+---
+
+# Seminários II {.titulo-aula background-color="#08292a"}
+
+::: {.aula-numero}
+Aula 17
+:::
+
+## Como vai ser hoje
+
+| Horário | O que acontece |
+|:--------------------|:--------------------------------------------------------|
+| **19h00 a 19h10** | Combinados e preparação do primeiro grupo |
+| **19h10 a 20h20** | Apresentações e perguntas |
+| **20h20 a 20h35** | Conversa: os casos das duas noites |
+| **20h35 a 20h40** | O que falta para a última aula |
+
+O tempo de cada grupo segue a mesma regra da semana passada:
+
+| Grupos no dia | Apresentação | Perguntas |
+|:-------------:|:------------:|:---------:|
+| 4 | 12 min | 5 min |
+| 5 | 10 min | 4 min |
+| 6 | 8 min | 3 min |
+
+## Os combinados
+
+:::: {.columns}
+::: {.column width="50%"}
+**Quem apresenta**
+
+- Slides no **Moodle**, e o próximo grupo pronto
+- Todos falam
+- Cartão aos **2 minutos** e no fim
+- Declaração de uso de IA
+:::
+::: {.column width="50%"}
+**Quem assiste**
+
+- Anota quem **ganha** e quem **paga**
+- Escreve **uma pergunta** por grupo
+- Discorda do argumento, e não da pessoa
+:::
+::::
+
+::: {.callout-tip appearance="simple"}
+**Hoje, anote também:** o grupo recomenda **manter**, **mudar** ou **abandonar**?
+:::
+
+## Apresentações {.center}
+
+**Celulares no silencioso. Atenção no grupo.**
+
+Anote: quem ganha, quem paga, a recomendação e a sua pergunta.
+
+## O mapa dos seminários
+
+**Com a turma (15 min).** Montamos no quadro uma tabela com **todos** os sistemas das duas noites:
+
+| | Manter | Mudar | Abandonar |
+|:----------------------------------|:--------------:|:--------------:|:--------------:|
+| **O dano é fácil de reverter** | ? | ? | ? |
+| **O dano é difícil de reverter** | ? | ? | ? |
+
+1. Onde ficou a maioria? Há uma casa **vazia**? Por quê?
+2. Dois sistemas parecidos caíram em colunas **diferentes**? O que mudou de um para o outro?
+3. Depois de ouvir todos, algum grupo **trocaria** a própria recomendação?
+
+::: {.legenda-figura}
+Quadro meu. “Reverter” quer dizer devolver à pessoa o que ela perdeu: o dinheiro, o emprego, a liberdade.
+:::
+
+## Falta pouco: até quarta
+
+A última aula é na **quarta, 15/12, às 19h**. São só dois dias.
+
+- **Enviar a autoavaliação** pelo Moodle, até o **início** da aula.
+- **Ler** a conclusão de O'Neil (1h).
+- **Escrever um compromisso ético pessoal**, em poucas linhas, e levar (40 min).
+- **Levar também** a meia página da aula 1, sobre o algoritmo das notas. Se perdeu, escreva em uma frase o que lembra dela.
+
+::: {.callout-tip appearance="simple"}
+**O compromisso é seu, e não vale nota.** Um começo possível: “Quando eu trabalhar com dados de pessoas, eu vou…” Escreva algo que daria para **conferir** daqui a dois anos.
+:::
+
+## Até quarta, 15/12 {.center}
+
+Obrigado aos grupos das duas noites.
+
+Site da disciplina: <https://pagliares.github.io/etica-e-uso-da-ia-responsavel/>
