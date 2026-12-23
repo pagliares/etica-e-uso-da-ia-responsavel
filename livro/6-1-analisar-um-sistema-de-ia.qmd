@@ -5,11 +5,11 @@ subtitle: "Capítulo 6 · Da análise ao compromisso"
 
 [Em construção]{.selo .selo-construcao} Esta seção acompanha as aulas [11](../aulas/aula-11/index.qmd), [16](../aulas/aula-16/index.qmd) e [17](../aulas/aula-17/index.qmd).
 
-Uma universidade compra um sistema chamado Farol. Todo semestre, ele dá a cada aluno uma nota de 0 a 100: o risco de abandonar o curso. A reitoria está animada. “Vamos ajudar antes que seja tarde.”
+Os postos de saúde de uma cidade compram um sistema chamado Pontual. Para cada consulta marcada, ele dá uma nota de 0 a 100: o risco de a pessoa **faltar**. A Secretaria de Saúde está animada. “Cada falta é um horário perdido, e há gente na fila.”
 
-Um aluno descobre que a nota dele é 82. Ele está com as contas em dia, foi bem nas provas e não pensa em sair. Quem mais viu esse número? E o que vão fazer com ele?
+Uma paciente descobre que a nota dela é 82. Ela não pensa em faltar. Quem mais viu esse número? E o que vão fazer com ele?
 
-O Farol é fictício, criado para este livro. Os sistemas parecidos com ele não são. Nos capítulos anteriores, vimos um assunto de cada vez. Agora vamos usar todos ao mesmo tempo, num sistema só, do começo ao fim.
+O Pontual é fictício, criado para este livro. Sistemas parecidos existem, e a pergunta 3 traz um estudo sobre eles. Nos capítulos anteriores, vimos um assunto de cada vez. Agora vamos usar todos ao mesmo tempo, num sistema só, do começo ao fim.
 
 As perguntas são as seis do [seminário](../projeto/index.qmd). Elas servem também para uma reunião de trabalho ou para uma notícia que você leu hoje.
 
@@ -19,7 +19,7 @@ Metade de uma boa análise está na escolha do que analisar. Três testes ajudam
 
 | O teste | Não passa | Passa |
 |---|---|---|
-| **Tem nome** | “A IA na educação” | “O Farol, usado por uma universidade para prever abandono” |
+| **Tem nome** | “A IA na saúde” | “O Pontual, usado nos postos de uma cidade para prever faltas” |
 | **Tem fontes** | Só a página do fabricante | Duas ou três fontes que não dependem uma da outra |
 | **Tem conflito** | Todo mundo já concorda | Duas pessoas sensatas podem discordar |
 
@@ -27,7 +27,7 @@ Metade de uma boa análise está na escolha do que analisar. Três testes ajudam
 
 O terceiro é o mais esquecido. Se a resposta já está pronta antes de começar, você não vai analisar. Vai só ilustrar.
 
-Depois, transforme o tema numa **pergunta central**. “O Farol é ruim?” pede um sim ou um não. “**Em que condições** uma universidade poderia usar o Farol?” obriga a pensar.
+Depois, transforme o tema numa **pergunta central**. “O Pontual é ruim?” pede um sim ou um não. “**Em que condições** uma cidade poderia usar o Pontual?” obriga a pensar.
 
 ## Onde procurar
 
@@ -48,101 +48,103 @@ Três cuidados: anote a **data** de tudo, porque os sistemas mudam. Vá à fonte
 
 “Não encontramos essa informação” é um resultado. Muitas vezes, é o mais importante da análise.
 
-Agora, ao Farol. Todos os fatos e números a seguir são fictícios.
+Agora, ao Pontual. Todos os fatos e números a seguir são fictícios.
 
 ## 1. O que o sistema faz, e quem é afetado?
 
-Comece pelo que o sistema **faz**, e não pelo que promete. A propaganda diz que o Farol “reduz o abandono”. O que ele faz é calcular uma nota. Quem pode reduzir o abandono são as pessoas que a recebem.
+Comece pelo que o sistema **faz**, e não pelo que promete. A propaganda diz que o Pontual “acaba com as faltas”. O que ele faz é calcular uma nota. O resto depende do que as pessoas fazem com ela.
 
 E o que fizeram com a nota? O grupo descobriu dois usos:
 
-- **O anunciado:** quem passa de 70 recebe um convite para conversar com a tutoria.
-- **O que apareceu depois:** um setor começou a consultar a nota ao distribuir bolsas de pesquisa. Afinal, para que dar bolsa a quem vai embora?
+- **O anunciado:** quem passa de 70 recebe uma ligação para confirmar ou remarcar a consulta.
+- **O que apareceu depois:** para não perder tempo, a agenda passou a marcar **duas pessoas no mesmo horário** quando a nota de uma delas é alta. Se uma falta, ninguém percebe. Se as duas vêm, uma espera.
 
-A mesma nota, no primeiro uso, traz ajuda. No segundo, tira uma chance, e talvez empurre a pessoa para fora. É o círculo da [seção 5.2](5-2-trabalho-e-credito.qmd).
+A mesma nota, no primeiro uso, traz ajuda. No segundo, traz espera para quem já tinha dificuldade de chegar. Cansada de esperar, a pessoa pode faltar à próxima consulta, e a nota dela sobe. É um círculo parecido com o da [seção 5.2](5-2-trabalho-e-credito.qmd).
 
-**Afetados:** os 8 mil alunos, e não só os marcados. Também os tutores, que recebem a lista, e os professores, se ela chegar a eles. Os alunos que trabalham merecem atenção especial, como veremos.
+**Afetados:** todos os pacientes, e não só os marcados. Também os atendentes, que ouvem as reclamações, e os médicos, que atendem com mais pressa. Os pacientes que moram longe merecem atenção especial, como veremos.
 
 ## 2. Que dados ele usa, e as pessoas sabem?
 
-| O dado | De onde veio | O aluno sabe que serve para isto? |
+| O dado | De onde veio | A pessoa sabe que serve para isto? |
 |---|---|---|
-| Notas e faltas | Sistema acadêmico | Talvez |
-| Horário de acesso à plataforma | Registro automático | Provavelmente não |
-| Renda da família | Pedido de auxílio | Não |
-| Consultas no apoio psicológico | Serviço de saúde | Não |
+| Faltas anteriores | Agenda do posto | Talvez |
+| Endereço | Cadastro | Provavelmente não |
+| Benefício social que recebe | Assistência social | Não |
+| Consultas de saúde mental | Prontuário | Não |
 
 : {tbl-colwidths="[34,28,38]"}
 
-A tabela já diz muito. Os dois últimos foram entregues por outro motivo, num momento difícil. Pela ideia de **contexto** da [seção 2.1](2-1-privacidade-e-vigilancia.qmd), mudaram de lugar. E o último é um dado de saúde, que a lei protege mais.
+A tabela já diz muito. Os dois últimos foram registrados por outro motivo, muitas vezes num momento difícil. Pela ideia de **contexto** da [seção 2.1](2-1-privacidade-e-vigilancia.qmd), mudaram de lugar. E o último é um dado de saúde, que a lei protege mais.
 
-Há um efeito escondido. Se os alunos souberem que procurar o psicólogo aumenta a nota de risco, alguns deixarão de procurar. O sistema criado para ajudar afastaria as pessoas da ajuda.
+Há um efeito escondido. Se as pessoas souberem que procurar um psicólogo aumenta a nota de risco, algumas deixarão de procurar. O sistema criado para melhorar o atendimento afastaria as pessoas dele.
 
 ## 3. Que princípios entram em conflito?
 
 É tentador listar os cinco princípios da [seção 1.4](1-4-principios-para-uma-ia-responsavel.qmd) e escrever uma frase sobre cada um. Isso não é análise. Análise é mostrar onde eles **brigam**:
 
-- **Beneficência e autonomia.** A universidade quer ajudar quem não pediu ajuda. Pode insistir?
-- **Beneficência e não maleficência.** Usar mais dados pode acertar mais e invadir mais.
+- **Beneficência e não maleficência.** Aproveitar cada horário ajuda quem está na fila e faz outra pessoa esperar.
+- **Beneficência e autonomia.** O posto quer evitar a falta. Pode decidir pela pessoa, sem contar a ela?
 - **Justiça.** Em quem o sistema erra?
 
-Para a última, é preciso medir. A universidade testou o Farol com os dados do ano anterior, sem avisar ninguém:
+Para a última, é preciso medir. A Secretaria testou o Pontual com as consultas do ano anterior, sem mudar a agenda de ninguém:
 
-| | Trabalham | Não trabalham | Todos |
+| | Moram longe | Moram perto | Todas |
 |---|:-:|:-:|:-:|
-| Alunos | 3.000 | 5.000 | 8.000 |
-| Marcados pelo sistema | 450 | 550 | 1.000 |
-| Abandonaram o curso | 700 | 500 | 1.200 |
-| Marcados que abandonaram | 300 | 300 | 600 |
+| Consultas | 3.000 | 5.000 | 8.000 |
+| A pessoa faltou | 1.000 | 500 | 1.500 |
+| A pessoa veio | 2.000 | 4.500 | 6.500 |
+| Veio, mas tinha sido marcada como risco | 400 | 225 | 625 |
 
-: {tbl-colwidths="[37,21,23,19]"}
+: {tbl-colwidths="[43,20,20,17]"}
 
-Faça as contas antes de continuar. De cada cem alunos que abandonaram, quantos o Farol tinha marcado, em cada grupo?
+Faça as contas antes de continuar. De cada cem pessoas que vieram, quantas o Pontual tinha marcado por engano, em cada grupo?
 
-Entre os que não trabalham, 60 (300 de 500). Entre os que trabalham, só **43** (300 de 700). A propaganda falaria em “seis acertos em cada dez marcados”, e seria verdade. Mas o sistema deixa passar justamente mais gente do grupo que mais abandona.
+Entre as que moram perto, 5 (225 de 4.500). Entre as que moram longe, **20** (400 de 2.000). São quatro vezes mais. Com o horário duplo, é esse grupo que mais viria à consulta para esperar sem motivo.
 
-O grupo levantou uma hipótese. Quem trabalha estuda de madrugada, em blocos curtos, e o modelo aprendeu com o padrão dos outros. É só uma hipótese, e o texto deve dizer isso.
+O grupo levantou uma hipótese. Quem mora longe depende de um ônibus que atrasa, e muitas “faltas” antigas foram atrasos de quinze minutos. É só uma hipótese, e o texto deve dizer isso.
 
-Repare que o erro que dói muda com o uso. Na tutoria, o pior é **não** ser marcado e ficar sem ajuda. Na bolsa, o pior é ser marcado por engano.
+Fora da ficção, isso já foi medido. Pesquisadores usaram os dados de uma clínica nos Estados Unidos em que os pacientes negros faltavam mais. Com as agendas que costumam ser recomendadas, eles esperariam cerca de **30% mais** do que os outros. Quando o programa passou a cuidar também da espera do grupo mais prejudicado, a diferença sumiu, com um custo parecido.
+
+Repare que o erro que dói muda com o uso. Na ligação, o pior é **não** ser marcado e ficar sem o lembrete. No horário duplo, o pior é ser marcado por engano.
 
 ## 4. Que direitos a LGPD dá?
 
 Evite copiar a lista da lei. Escolha os direitos que resolvem um problema **deste** caso:
 
-- **Finalidade** (art. 6º, I): a renda informada para pedir auxílio pode ser usada para prever abandono? E para negar bolsa? O segundo uso é muito mais difícil de defender.
-- **Dado sensível** (arts. 5º, II, e 11): o registro do apoio psicológico precisa de uma justificativa própria e forte.
-- **Acesso e correção** (art. 18): o aluno da nota 82 pode perguntar o que a universidade tem sobre ele.
-- **Explicação e revisão** (art. 20): se a nota sozinha tira alguém da disputa pela bolsa, ele pode pedir a revisão. Se uma pessoa analisa o caso de verdade, o artigo já não se aplica do mesmo modo. É a discussão da [seção 3.1](3-1-meus-direitos-diante-do-algoritmo.qmd).
+- **Finalidade** (art. 6º, I): o benefício social foi registrado para a assistência. Pode ser usado para prever faltas? E para fazer alguém esperar? O segundo uso é muito mais difícil de defender.
+- **Dado sensível** (arts. 5º, II, e 11): a consulta de saúde mental precisa de uma justificativa própria e forte.
+- **Acesso e correção** (art. 18): a paciente da nota 82 pode perguntar o que o posto tem sobre ela e corrigir uma falta que foi só um atraso.
+- **Explicação e revisão** (art. 20): se a agenda dobra o horário sozinha, a decisão é só da máquina, e a paciente pode pedir a revisão. Se um atendente analisa o caso de verdade, o artigo já não se aplica do mesmo modo. É a discussão da [seção 3.1](3-1-meus-direitos-diante-do-algoritmo.qmd).
 
-E o consentimento? Uma universidade pública pode tratar dados para cumprir a sua função, sem pedir autorização a cada um. Mas precisa **informar**. Não precisar do “sim” não é o mesmo que poder esconder.
+E o consentimento? Um serviço público de saúde pode tratar dados para cumprir a sua função, sem pedir autorização a cada um. Mas precisa **informar**. Não precisar do “sim” não é o mesmo que poder esconder.
 
 ## 5. Quem responde se o sistema errar?
 
-Em vez de “a universidade”, procure pessoas e decisões:
+Em vez de “a prefeitura”, procure pessoas e decisões:
 
 | Quem | O que decidiu |
 |---|---|
-| A **reitoria** | Comprar, e para quê |
+| A **Secretaria de Saúde** | Comprar, e para quê |
 | A **empresa** | Que dados o modelo usa e o que informa sobre os erros |
-| O **setor de bolsas** | Dar à nota um uso que ninguém tinha previsto |
-| O **tutor** | Como conversar com quem foi marcado |
+| A **coordenação da agenda** | Dar à nota um uso que ninguém tinha anunciado |
+| O **atendente** | O que dizer a quem reclama da espera |
 
-: {tbl-colwidths="[30,70]"}
+: {tbl-colwidths="[36,64]"}
 
-Pela lei, a universidade é a **controladora**, e a empresa, a **operadora**. As duas podem responder ([seção 4.2](4-2-quem-responde-quando-a-ia-erra.qmd)). Cuidado com a zona de amortecimento: quando algo der errado, o dedo vai apontar para o tutor, que é quem está mais perto.
+Pela lei, o município é o **controlador**, e a empresa, a **operadora**. Os dois podem responder ([seção 4.2](4-2-quem-responde-quando-a-ia-erra.qmd)). Cuidado com a zona de amortecimento: quando a sala de espera lotar, a bronca vai cair no atendente, que é quem está mais perto.
 
-E falta uma linha na tabela: **quem pode desligar o Farol?** O grupo procurou e não achou.
+E falta uma linha na tabela: **quem pode desligar o Pontual?** O grupo procurou e não achou.
 
 ## 6. Manter, mudar ou abandonar?
 
 É aqui que muitas análises desistem. “O sistema tem pontos positivos e negativos, e é preciso equilíbrio.” A frase é verdadeira para tudo e não ajuda ninguém. Uma recomendação diz **o que fazer** e decorre do que veio antes:
 
-> **Mudar.** A universidade pode usar o Farol para convidar alunos à tutoria, com quatro condições:
+> **Mudar.** A cidade pode usar o Pontual para lembrar e ajudar os pacientes, com quatro condições:
 >
-> 1. A nota não será usada para bolsas nem para nenhuma decisão que prejudique o aluno. O acesso do setor de bolsas será cortado já.
-> 2. Os dados do apoio psicológico e da renda saem do modelo.
-> 3. Todo aluno será avisado, poderá ver a própria nota e poderá recusar o convite.
-> 4. A cada semestre, a universidade publica quantos alunos que abandonaram não tinham sido marcados, separando quem trabalha de quem não trabalha.
+> 1. A nota não será usada para marcar duas pessoas no mesmo horário nem para nada que prejudique o paciente. Essa função será desligada já.
+> 2. Os dados de saúde mental e de benefício social saem do modelo.
+> 3. Todo paciente será avisado, poderá ver a própria nota e corrigir uma falta registrada por engano.
+> 4. A cada semestre, a Secretaria publica quantas pessoas que vieram tinham sido marcadas como risco, separando quem mora longe de quem mora perto.
 >
 > Se, em um ano, a diferença entre os grupos não cair, ou se a condição 1 for descumprida, o sistema deve ser **abandonado**.
 
@@ -152,15 +154,15 @@ Compare cada condição com as cinco perguntas anteriores. Nenhuma apareceu do n
 
 A recomendação ainda não está pronta. Falta responder ao **melhor** argumento contrário, e não ao mais fraco.
 
-A reitoria poderia dizer: “Sem a renda, o sistema acerta menos. Alunos pobres que receberiam ajuda vão ficar sem ela. A sua privacidade vai custar o diploma de alguém.” É um argumento forte, e quem o faz também se importa com os alunos.
+A Secretaria poderia dizer: “Sem o horário duplo, perdemos quase uma consulta em cada cinco. São 1.500 por ano, com gente doente na fila. A espera de alguns minutos vale menos do que a consulta que outra pessoa não teve.” É um argumento forte, e quem o faz também se importa com os pacientes.
 
-Uma resposta possível: a universidade pode oferecer a tutoria a **todos** que recebem auxílio, sem calcular a nota de ninguém. A ajuda chega, e o dado não vira previsão. Outra pessoa pode responder que a tutoria não tem vagas para tanta gente, e a conversa continua.
+Uma resposta possível: os horários de quem desmarca podem ir para uma lista de pessoas que **aceitam** ser chamadas em cima da hora. A fila anda, e ninguém espera sem ter escolhido. Outra pessoa pode responder que muitos faltam sem avisar, e a conversa continua.
 
-E há a pergunta da [seção 5.1](5-1-vies-e-justica-algoritmica.qmd), que nenhuma nota responde. **Por que** tantos alunos que trabalham abandonam o curso? Talvez uma disciplina oferecida em outro horário faça mais do que o Farol inteiro.
+E há a pergunta da [seção 5.1](5-1-vies-e-justica-algoritmica.qmd), que nenhuma nota responde. **Por que** tantas pessoas que moram longe faltam? Talvez mudar o horário do ônibus, ou abrir o posto à noite, faça mais do que o Pontual inteiro.
 
 ## Do texto à apresentação
 
-- Comece pela **pessoa**, e não pela tecnologia. O aluno da nota 82 explica mais do que três slides sobre aprendizado de máquina.
+- Comece pela **pessoa**, e não pela tecnologia. A paciente da nota 82 explica mais do que três slides sobre aprendizado de máquina.
 - Separe **fato**, **hipótese** e **opinião**, e avise quando passar de um para o outro.
 - Mostre **um** conflito a fundo em vez de cinco pela superfície.
 - Diga o que **não** conseguiram descobrir.
@@ -168,16 +170,16 @@ E há a pergunta da [seção 5.1](5-1-vies-e-justica-algoritmica.qmd), que nenhu
 
 ## Para discutir
 
-1. Você recomendaria manter, mudar ou abandonar o Farol? Que fato o faria mudar de ideia?
-2. O aluno da nota 82 deveria receber o convite da tutoria? Como você escreveria a mensagem?
-3. Um professor pede a lista de alunos marcados da turma dele, para ajudar. O que pode dar errado?
+1. Você recomendaria manter, mudar ou abandonar o Pontual? Que fato o faria mudar de ideia?
+2. A paciente da nota 82 deveria receber a ligação? O que o atendente deveria dizer, e o que não deveria?
+3. Um médico pede para ver a nota de cada paciente antes da consulta, para ajudar. O que pode dar errado?
 4. Escolha um sistema que você usa toda semana. Qual das seis perguntas você não consegue responder? Por quê?
 
 ::: {.callout-tip collapse="true"}
 ## Pistas para pensar
 - Na pergunta 1, escreva a condição de um jeito que alguém de fora consiga conferir.
-- Na pergunta 2, uma mensagem que diz “você tem 82% de risco” pode ajudar ou desanimar. Compare com uma que só oferece a conversa.
-- Na pergunta 3, pense no que o professor passa a esperar de cada aluno.
+- Na pergunta 2, “o sistema acha que você vai faltar” pode ofender. Compare com “precisa de ajuda para chegar?”.
+- Na pergunta 3, pense no que o médico passa a esperar de cada paciente.
 :::
 
 ## Resumo
@@ -194,6 +196,7 @@ As regras, as datas e os critérios do seminário estão na página [Seminário]
 
 ## Fontes
 
-- O Farol, a universidade, os números e as falas são fictícios. As seis perguntas são as do seminário da disciplina.
+- O Pontual, a cidade, os números e as falas são fictícios. As seis perguntas são as do seminário da disciplina.
+- SAMORANI, M. et al. Overbooked and overlooked: machine learning and racial bias in medical appointment scheduling. *Manufacturing & Service Operations Management*, v. 24, 2022. [Resumo](https://ideas.repec.org/a/inm/ormsom/v24y2022i6p2825-2842.html). A clínica, os 30% e o conserto.
 - BRASIL. *LGPD*, Lei nº 13.709/2018, arts. 5º, 6º, 7º, 11, 18, 20, 23 e 42. [Texto](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm).
 - BRASIL. *Lei de Acesso à Informação*, Lei nº 12.527/2011, art. 11: o prazo é de até 20 dias, com mais 10 se o órgão justificar.

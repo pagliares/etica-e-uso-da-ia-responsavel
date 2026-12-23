@@ -239,5 +239,12 @@ Situação: **decidido** (vale para o semestre) ou **em avaliação** (pode muda
 
 **Em avaliação.** A seção 6.1 é nova. A 6.2 usa os mesmos casos dos slides da aula 18.
 
-- **6.1:** a análise de exemplo usa um sistema fictício, o Farol, que prevê abandono de curso. Ele não está entre os temas sugeridos do seminário, para não fazer o trabalho de nenhum grupo.
+- **6.1:** a análise de exemplo usava um sistema fictício que prevê abandono de curso. Foi trocada no mesmo dia (ver a entrada seguinte).
 - **6.2:** retoma o dilema da seção 1.1 e fecha o livro. Se o texto da 1.1 mudar, conferir a abertura.
+
+## 2026-12-23 · Troca do exemplo da seção 6.1 e correção dos 340 mil votos
+
+**Em avaliação.** Surgiram ao montar o checklist de revisão do livro.
+
+- **6.1:** o exemplo anterior, um sistema que prevê abandono de curso, era o mesmo caso do exercício 1 e antecipava a resposta. O novo, o Pontual, prevê faltas a consultas em postos de saúde. Foi comparado com os três exercícios, os temas do seminário, os dois laboratórios e os casos de revisão da aula 9. As questões da prova não estão no repositório.
+- **3.2 e aula 11:** os 340 mil votos não são a soma do efeito direto. São cerca de 60 mil de quem viu a mensagem e 280 mil por influência entre amigos.
